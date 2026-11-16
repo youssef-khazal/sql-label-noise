@@ -35,7 +35,8 @@ def main() -> None:
     ap.add_argument("--batch", type=int, default=1)
     ap.add_argument("--accum", type=int, default=16)
     ap.add_argument("--seed", type=int, default=3407)
-    ap.add_argument("--splits", default="train,val", help="BIRD-Platinum splits to train on")
+    ap.add_argument("--splits", default="train", help="BIRD-Platinum splits to train on (the plan keeps 'val' out)")
+    ap.add_argument("--no-heldout", action="store_true", help="skip the loss on held-out questions")
     ap.add_argument("--longest-first", action="store_true", help="memory test: put the longest examples first, no shuffling")
     ap.add_argument("--count-only", action="store_true", help="only count tokens, no training")
     a = ap.parse_args()
@@ -59,21 +60,35 @@ def main() -> None:
 
     model, tok = FastLanguageModel.from_pretrained(a.base, max_seq_length=a.max_len, load_in_4bit=True)
 
-    rows = [json.loads(l) for l in open(ROOT / a.data, encoding="utf-8")]
-    rows = [r for r in rows if r["platinum_split"] in a.splits.split(",")]
-    examples, lengths, dropped = [], [], []
-    for r in rows:
+    def encode(r: dict) -> dict:
         user, answer = r["messages"][0]["content"], r["messages"][1]["content"]
         prefix = tok.apply_chat_template([{"role": "user", "content": user}], tokenize=False,
                                          add_generation_prompt=True, enable_thinking=False)
         p_ids = tok(prefix, add_special_tokens=False).input_ids
         a_ids = tok(answer + "<|im_end|>\n", add_special_tokens=False).input_ids
-        n = len(p_ids) + len(a_ids)
+        return {"input_ids": p_ids + a_ids, "attention_mask": [1] * (len(p_ids) + len(a_ids)),
+                "labels": [-100] * len(p_ids) + a_ids}
+
+    rows = [json.loads(l) for l in open(ROOT / a.data, encoding="utf-8")]
+    rows = [r for r in rows if r["platinum_split"] in a.splits.split(",")]
+    examples, lengths, dropped = [], [], []
+    for r in rows:
+        e = encode(r)
+        n = len(e["input_ids"])
         lengths.append(n)
         if n > a.max_len:
             dropped.append({"question_id": r["question_id"], "db_id": r["db_id"], "tokens": n})
             continue
-        examples.append({"input_ids": p_ids + a_ids, "attention_mask": [1] * n, "labels": [-100] * len(p_ids) + a_ids})
+        examples.append(e)
+
+    # Held-out questions (BIRD-Platinum 'val', never trained on): loss against the original answers
+    # and against the corrected answers, after each epoch. Reported, never used for a choice.
+    heldout = {}
+    if not a.no_heldout and "val" not in a.splits.split(","):
+        for key, f in (("heldout_original", "data/train_B_original.jsonl"), ("heldout_corrected", "data/train_C_corrected.jsonl")):
+            ev = [encode(json.loads(l)) for l in open(ROOT / f, encoding="utf-8") if json.loads(l)["platinum_split"] == "val"]
+            heldout[key] = Dataset.from_list([e for e in ev if len(e["input_ids"]) <= a.max_len])
+        log("held-out sets: " + ", ".join(f"{k} {len(v)}" for k, v in heldout.items()))
     s = sorted(lengths)
     log(f"examples {len(rows)} | tokens median {s[len(s)//2]}, 90th pct {s[int(.9*len(s))]}, max {s[-1]}")
     for lim in (2048, 4096, 6144, 8192, 12288):
@@ -110,13 +125,14 @@ def main() -> None:
         output_dir=str(out_dir), per_device_train_batch_size=a.batch, gradient_accumulation_steps=a.accum,
         num_train_epochs=a.epochs, max_steps=a.max_steps, learning_rate=a.lr, lr_scheduler_type="cosine",
         warmup_steps=0.05, optim="adamw_8bit", weight_decay=0.0, bf16=True, logging_steps=5,
-        save_strategy="no", seed=a.seed, data_seed=a.seed, report_to="none", dataloader_num_workers=0,
+        save_strategy="no", seed=a.seed,
+        eval_strategy="epoch" if heldout else "no", per_device_eval_batch_size=1, prediction_loss_only=True, data_seed=a.seed, report_to="none", dataloader_num_workers=0,
         )
     if a.longest_first:
         examples.sort(key=lambda e: -len(e["input_ids"]))
         Trainer._get_train_sampler = lambda self, *args, **kw: __import__("torch").utils.data.SequentialSampler(self.train_dataset)
         log(f"longest-first: first example has {len(examples[0]['input_ids'])} tokens")
-    trainer = Trainer(model=model, args=targs, train_dataset=Dataset.from_list(examples),
+    trainer = Trainer(model=model, args=targs, train_dataset=Dataset.from_list(examples), eval_dataset=heldout or None,
                       data_collator=DataCollatorForSeq2Seq(tok, padding=True, label_pad_token_id=-100),
                       callbacks=[Progress()])
     torch.cuda.reset_peak_memory_stats()
