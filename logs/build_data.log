@@ -1,0 +1,33 @@
+2462 questions, 0 already built
+2462 questions, 0 already built
+  0 / 2462 built, 0 s
+  100 / 2462 built, 158 s
+  200 / 2462 built, 244 s
+  300 / 2462 built, 280 s
+  400 / 2462 built, 403 s
+  500 / 2462 built, 523 s
+  600 / 2462 built, 664 s
+  700 / 2462 built, 720 s
+  800 / 2462 built, 1119 s
+  900 / 2462 built, 1122 s
+  1000 / 2462 built, 1237 s
+  1100 / 2462 built, 1239 s
+  1200 / 2462 built, 1291 s
+  1300 / 2462 built, 1399 s
+  1400 / 2462 built, 1523 s
+  1500 / 2462 built, 1551 s
+  1600 / 2462 built, 1625 s
+  1700 / 2462 built, 1664 s
+  1800 / 2462 built, 1926 s
+  1900 / 2462 built, 1959 s
+  2000 / 2462 built, 2001 s
+  2100 / 2462 built, 2147 s
+  2200 / 2462 built, 2213 s
+  2300 / 2462 built, 2481 s
+  2400 / 2462 built, 2541 s
+all 2462 built; writing outputs
+done
+2026-11-16 21:47 fix: SQL comments (--, /* */) are now removed before joining a query onto one line; the 5 affected questions (['7316', '7336', '7628', '8915', '9038']) were redone in the cache and the outputs rewritten
+2462 questions, 2462 already built
+all 2462 built; writing outputs
+done

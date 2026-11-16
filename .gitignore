@@ -1,0 +1,9 @@
+data/raw/
+data/build_cache.jsonl
+data/*.jsonl
+data/comment_qids.json
+__pycache__/
+unsloth_compiled_cache/
+outputs/
+*.gguf
+!data/labels_check.jsonl

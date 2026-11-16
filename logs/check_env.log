@@ -1,0 +1,22 @@
+Python 3.12.16 at C:\Users\Youssef\miniconda3\envs\sqlft\python.exe
+PyTorch 2.11.0+cu128 | CUDA build 12.8
+GPU visible: True
+GPU: NVIDIA GeForce RTX 4060 Laptop GPU
+GPU memory free 6.94 GB of 8.00 GB
+🦥 Unsloth: Will patch your computer to enable 2x faster free finetuning.
+W1116 21:51:46.257000 7088 site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+[unsloth_zoo.log|WARNING]Unsloth: Triton 3.9.0 has no block pointers, which torch 2.11.0+cu128's flex_decoding needs; short queries use the main flex kernel instead. Install the Triton your torch pins to get flex_decoding back.
+Unsloth: xformers is installed but cannot load with torch 2.11.0+cu128, so PyTorch attention is used instead.
+To install a matching xformers, run `unsloth install-kernels xformers`, or `pip uninstall xformers` to hide this. UNSLOTH_ENABLE_LOGGING=1 shows the full error.
+🦥 Unsloth Zoo will now patch everything to make training faster!
+==((====))==  Unsloth 2026.11.5: Fast Qwen3 patching. Transformers: 5.17.0.
+   \\   /|    NVIDIA GeForce RTX 4060 Laptop GPU. Num GPUs = 1. Max memory: 7.996 GB. Platform: Windows.
+O^O/ \_/ \    Torch: 2.11.0+cu128. CUDA: 8.9. CUDA Toolkit: 12.8. Triton: 3.9.0
+\        /    Bfloat16 = TRUE. FA [Xformers = None. FA2 = False]
+ "-____-"     Free license: http://github.com/unslothai/unsloth
+Unsloth: Fast downloading is enabled - ignore downloading bars which are red colored!
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   4%|4         | 17/398 [00:00<00:02, 168.62it/s]Loading weights:   9%|8         | 34/398 [00:00<00:03, 96.86it/s] Loading weights:  12%|#1        | 46/398 [00:00<00:04, 74.91it/s]Loading weights:  17%|#6        | 66/398 [00:00<00:04, 82.03it/s]Loading weights:  20%|##        | 80/398 [00:00<00:03, 91.41it/s]Loading weights:  25%|##5       | 100/398 [00:00<00:02, 112.64it/s]Loading weights:  30%|##9       | 118/398 [00:01<00:02, 127.86it/s]Loading weights:  34%|###3      | 135/398 [00:01<00:01, 133.34it/s]Loading weights:  39%|###8      | 154/398 [00:01<00:01, 146.57it/s]Loading weights:  43%|####2     | 170/398 [00:01<00:01, 147.63it/s]Loading weights:  47%|####6     | 187/398 [00:01<00:01, 150.15it/s]Loading weights:  51%|#####1    | 203/398 [00:01<00:01, 152.52it/s]Loading weights:  55%|#####5    | 220/398 [00:01<00:01, 155.34it/s]Loading weights:  59%|#####9    | 236/398 [00:01<00:01, 151.35it/s]Loading weights:  63%|######3   | 252/398 [00:01<00:00, 148.82it/s]Loading weights:  67%|######7   | 268/398 [00:02<00:00, 151.19it/s]Loading weights:  71%|#######1  | 284/398 [00:02<00:00, 136.39it/s]Loading weights:  75%|#######5  | 300/398 [00:02<00:00, 140.63it/s]Loading weights:  79%|#######9  | 315/398 [00:02<00:00, 142.88it/s]Loading weights:  83%|########2 | 330/398 [00:02<00:00, 134.59it/s]Loading weights:  87%|########6 | 346/398 [00:02<00:00, 135.84it/s]Loading weights:  91%|######### | 361/398 [00:02<00:00, 133.55it/s]Loading weights:  94%|#########4| 375/398 [00:03<00:00, 86.01it/s] Loading weights: 100%|##########| 398/398 [00:03<00:00, 126.02it/s]
+Qwen3-4B loaded in 4-bit in 9 s; GPU memory used 3.32 GB
+Both `max_new_tokens` (=40) and `max_length`(=40960) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+Model answer: SELECT COUNT(*) FROM users;
+ALL CHECKS PASSED

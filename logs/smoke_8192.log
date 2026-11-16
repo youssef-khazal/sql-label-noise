@@ -1,0 +1,24 @@
+Python 3.12.16 at C:\Users\Youssef\miniconda3\envs\sqlft\python.exe
+args {"data": "data\\train_C_corrected.jsonl", "run": "smoke_8192", "base": "unsloth/Qwen3-4B", "max_len": 8192, "max_steps": 50, "epochs": 2.0, "lr": 0.0002, "rank": 16, "batch": 1, "accum": 4, "seed": 3407, "splits": "train,val", "longest_first": true, "count_only": false}
+examples 2462 | tokens median 1765, 90th pct 4171, max 21061
+  longer than 2048: 1077
+  longer than 4096: 264
+  longer than 6144: 142
+  longer than 8192: 112
+  longer than 12288: 112
+dropped (> 8192): 112 {"works_cycles": 112}
+first example prompt ends with: 'SELECT COUNT(*) FROM movies AS m JOIN ratings AS r ON m.movie_id = r.movie_id GROUP BY m.movie_id, m.movie_title ORDER BY COUNT(*) DESC LIMIT 1)"}<|im_end|>\n'
+longest-first: first example has 7759 tokens
+step 5/50 {"loss": 1.19393, "grad_norm": 1.30239, "learning_rate": 0.0002, "epoch": 0.00851} | peak GPU 5.14 GB | 352 s
+step 10/50 {"loss": 0.46811, "grad_norm": 0.42386, "learning_rate": 0.00019, "epoch": 0.01702} | peak GPU 5.14 GB | 546 s
+step 15/50 {"loss": 0.28888, "grad_norm": 0.53259, "learning_rate": 0.00017, "epoch": 0.02553} | peak GPU 5.14 GB | 687 s
+step 20/50 {"loss": 0.36522, "grad_norm": 0.5096, "learning_rate": 0.00015, "epoch": 0.03404} | peak GPU 5.14 GB | 815 s
+step 25/50 {"loss": 0.33821, "grad_norm": 0.70336, "learning_rate": 0.00012, "epoch": 0.04255} | peak GPU 5.14 GB | 938 s
+step 30/50 {"loss": 0.26211, "grad_norm": 1.07868, "learning_rate": 8e-05, "epoch": 0.05106} | peak GPU 5.14 GB | 1060 s
+step 35/50 {"loss": 0.39319, "grad_norm": 0.4721, "learning_rate": 5e-05, "epoch": 0.05957} | peak GPU 5.14 GB | 1172 s
+step 40/50 {"loss": 0.39826, "grad_norm": 0.61439, "learning_rate": 3e-05, "epoch": 0.06809} | peak GPU 5.14 GB | 1279 s
+step 45/50 {"loss": 0.35908, "grad_norm": 0.65191, "learning_rate": 1e-05, "epoch": 0.0766} | peak GPU 5.14 GB | 1385 s
+step 50/50 {"loss": 0.29546, "grad_norm": 0.49992, "learning_rate": 0.0, "epoch": 0.08511} | peak GPU 5.14 GB | 1479 s
+step 50/50 {"train_runtime": 1478.4589, "train_samples_per_second": 0.135, "train_steps_per_second": 0.034, "total_flos": 2.161444155561984e+16, "train_loss": 0.43625, "epoch": 0.08511} | peak GPU 5.14 GB | 1480 s
+trained 50 steps in 24.7 min, peak GPU 5.14 GB, loss 0.4362
+saved adapter to C:\Youssef\GitHub\sql-label-noise\outputs\smoke_8192\adapter
