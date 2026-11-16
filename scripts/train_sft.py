@@ -82,7 +82,8 @@ def main() -> None:
         examples.append(e)
 
     # Held-out questions (BIRD-Platinum 'val', never trained on): loss against the original answers
-    # and against the corrected answers, after each epoch. Reported, never used for a choice.
+    # and against the corrected answers, before training (the untrained model) and after each epoch.
+    # Reported, never used for a choice.
     heldout = {}
     if not a.no_heldout and "val" not in a.splits.split(","):
         for key, f in (("heldout_original", "data/train_B_original.jsonl"), ("heldout_corrected", "data/train_C_corrected.jsonl")):
@@ -126,7 +127,7 @@ def main() -> None:
         num_train_epochs=a.epochs, max_steps=a.max_steps, learning_rate=a.lr, lr_scheduler_type="cosine",
         warmup_steps=0.05, optim="adamw_8bit", weight_decay=0.0, bf16=True, logging_steps=5,
         save_strategy="no", seed=a.seed,
-        eval_strategy="epoch" if heldout else "no", per_device_eval_batch_size=1, prediction_loss_only=True, data_seed=a.seed, report_to="none", dataloader_num_workers=0,
+        eval_strategy="epoch" if heldout else "no", eval_on_start=bool(heldout), per_device_eval_batch_size=1, prediction_loss_only=True, data_seed=a.seed, report_to="none", dataloader_num_workers=0,
         )
     if a.longest_first:
         examples.sort(key=lambda e: -len(e["input_ids"]))
