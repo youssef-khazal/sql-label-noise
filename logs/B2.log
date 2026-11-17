@@ -47,3 +47,4 @@ step 155/248 {"loss": 0.11339, "grad_norm": 0.19393, "learning_rate": 7e-05, "ep
 step 160/248 {"loss": 0.13549, "grad_norm": 0.2318, "learning_rate": 6e-05, "epoch": 1.2915} | peak GPU 5.18 GB | 6973 s
 step 165/248 {"loss": 0.12343, "grad_norm": 0.2267, "learning_rate": 6e-05, "epoch": 1.33198} | peak GPU 5.18 GB | 7165 s
 step 170/248 {"loss": 0.12102, "grad_norm": 0.23963, "learning_rate": 5e-05, "epoch": 1.37247} | peak GPU 5.18 GB | 7363 s
+step 175/248 {"loss": 0.1362, "grad_norm": 0.34042, "learning_rate": 5e-05, "epoch": 1.41296} | peak GPU 5.18 GB | 7563 s

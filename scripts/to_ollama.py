@@ -7,7 +7,9 @@ training; hiding the GPU with CUDA_VISIBLE_DEVICES crashes a torchao import chec
 Qwen/Qwen3-4B, merge the LoRA adapter into it (nothing to merge for A) and save it as safetensors in
 outputs/<run>/merged; (2) write a Modelfile that is configs/qwen3_8b.modelfile (the chat template and
 sampling parameters of the qwen3:8b model the previous project used) with only the FROM line changed;
-(3) `ollama create qwen3-4b-<run> --quantize q4_K_M` (the same quantisation as qwen3:8b).
+(3) convert to GGUF (16-bit) with llama.cpp's converter and quantise to Q4_K_M with llama-quantize
+(the same format as qwen3:8b; tools set up by scripts/setup_llamacpp.py); (4) `ollama create
+qwen3-4b-<run>` from that file. The 16-bit GGUF is deleted after quantisation (it can be rebuilt).
 A, B and C therefore differ only by training. The name starts with "qwen3" so that the harness passes
 the reasoning switch (off) exactly as before. Already created models are skipped.
 Log: logs/to_ollama.log.
@@ -15,6 +17,7 @@ Log: logs/to_ollama.log.
 
 from __future__ import annotations
 
+import json
 import subprocess
 import sys
 import time
@@ -61,6 +64,21 @@ def merge(run: str) -> Path:
     return out
 
 
+def to_gguf(run: str, merged: Path) -> Path:
+    tools = json.loads((ROOT / "tools" / "llama_cpp.json").read_text(encoding="utf-8"))
+    q4 = ROOT / "outputs" / run / f"{run}-Q4_K_M.gguf"
+    if q4.exists():
+        return q4
+    f16 = ROOT / "outputs" / run / f"{run}-f16.gguf"
+    t = time.time()
+    subprocess.check_call([sys.executable, str(Path(tools["source"]) / "convert_hf_to_gguf.py"), str(merged),
+                           "--outtype", "f16", "--outfile", str(f16)])
+    subprocess.check_call([tools["quantize"], str(f16), str(q4), "Q4_K_M"])
+    f16.unlink()
+    log(f"{run}: GGUF Q4_K_M written in {time.time() - t:.0f} s (llama.cpp {tools['tag']})")
+    return q4
+
+
 def main() -> None:
     (ROOT / "logs").mkdir(exist_ok=True)
     if not TEMPLATE_FROM.exists():
@@ -74,13 +92,13 @@ def main() -> None:
         if exists(name):
             log(f"{run}: {name} already in Ollama, skipped")
             continue
-        merged = merge(run)
+        gguf = to_gguf(run, merge(run))
         mf = list(lines)
-        mf[froms[0]] = f"FROM {merged.as_posix()}"
+        mf[froms[0]] = f"FROM {gguf.as_posix()}"
         mf_path = ROOT / "outputs" / run / "Modelfile"
         mf_path.write_text("\n".join(mf) + "\n", encoding="utf-8")
         t = time.time()
-        code = subprocess.call(["ollama", "create", name, "--quantize", "q4_K_M", "-f", str(mf_path)])
+        code = subprocess.call(["ollama", "create", name, "-f", str(mf_path)])
         log(f"{run}: ollama create {name} {'done' if code == 0 else f'FAILED (exit {code})'} in {time.time() - t:.0f} s")
         if code != 0:
             sys.exit(code)
