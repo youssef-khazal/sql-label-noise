@@ -3,3 +3,11 @@
 2026-11-17 18:31:36     scripts/run_baseline.py --split dev -> FAILED (exit 1) in 15.8 min
 2026-11-17 18:31:36 qwen3-4b-a: STOPPED at a failed step; the next model starts
 2026-11-17 18:31:36 all models finished
+2026-11-17 22:50:54 qwen3-4b-a: start
+2026-11-17 22:50:54   qwen3-4b-a, original key (files *_a_dev*)
+2026-11-17 22:50:54     scripts/run_baseline.py --split dev -> ok in 0.0 min
+2026-11-18 00:01:54     scripts/run_samples.py --split dev -> ok in 71.0 min
+2026-11-18 00:12:34     scripts/run_judge.py --source baseline_a --split dev -> ok in 10.7 min
+2026-11-18 00:12:43     scripts/extract_features.py --split dev --sources baseline_a -> ok in 0.1 min
+2026-11-18 00:12:44     scripts/fit_abstention.py --source baseline_a -> ok in 0.0 min
+2026-11-18 00:12:44   qwen3-4b-a, fixed key (files *_a_fix_dev*)

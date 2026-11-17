@@ -43,14 +43,41 @@ def step(split: str, env: dict, *args: str) -> None:
 
 
 def carry_over(tag: str) -> None:
-    """The harness's prepare_fixed.py with this model's run names (code unchanged)."""
+    """The harness's prepare_fixed.py with this model's run names (code unchanged) for answers and
+    attempts. Its judge step maps judge files to answer files through a fixed dictionary of the previous
+    project's runs, so the same rule is applied here for the verdicts: a verdict is kept for a question
+    whose wording and hint are unchanged, and compared with the outcome of the carried-over answer on the
+    corrected key (only answers that ran, as in prepare_fixed.py)."""
+    import json
     sys.path.insert(0, str(H / "scripts"))
     sys.path.insert(0, str(H / "src"))
     import prepare_fixed
+    from sqlagent.db import questions
     prepare_fixed.ANSWERS = [(f"baseline{tag}", f"baseline{tag}_fix", True)]
     prepare_fixed.SAMPLES = [(f"samples{tag}", f"samples{tag}_fix")]
-    prepare_fixed.JUDGES = [(f"judge_baseline{tag}{tag}", f"judge_baseline{tag}_fix{tag}_fix")]
+    prepare_fixed.JUDGES = []
     prepare_fixed.main()
+    res = H / "results"
+    for split in ("dev", "test"):
+        sp = res / f"judge_baseline{tag}{tag}_{split}.jsonl"
+        dp = res / f"judge_baseline{tag}_fix{tag}_fix_{split}.jsonl"
+        fp = res / f"baseline{tag}_fix_{split}.jsonl"
+        if not sp.exists() or dp.exists() or not fp.exists():
+            continue
+        orig = {q["question_id"]: q for q in questions(split, fixed=False)}
+        fixed = {q["question_id"]: q for q in questions(split, fixed=True)}
+        w = prepare_fixed.w
+        keep = {i for i in orig if w(orig[i]["question"]) == w(fixed[i]["question"])
+                and w(orig[i]["evidence"]) == w(fixed[i]["evidence"])}
+        fx = {json.loads(l)["question_id"]: json.loads(l) for l in fp.read_text(encoding="utf-8").splitlines()}
+        out = []
+        for line in sp.read_text(encoding="utf-8").splitlines():
+            r = json.loads(line)
+            qid = r["question_id"]
+            if qid in keep and qid in fx and fx[qid]["outcome"] in ("correct", "wrong"):
+                out.append(dict(r, outcome=fx[qid]["outcome"], carried_over=True))
+        dp.write_text("".join(json.dumps(r) + "\n" for r in out), encoding="utf-8")
+        print(f"judge_baseline{tag}_fix{tag}_fix_{split}: {len(out)} verdicts carried over")
 
 
 def evaluate(model: str, tag: str, split: str) -> None:
@@ -86,8 +113,8 @@ def main() -> None:
         try:
             evaluate(model, tag, a.split)
             log(a.split, f"{model}: done in {(time.time() - t) / 3600:.2f} h")
-        except RuntimeError:
-            log(a.split, f"{model}: STOPPED at a failed step; the next model starts")
+        except Exception as e:  # noqa: BLE001  (one model's failure must not stop the others)
+            log(a.split, f"{model}: STOPPED ({type(e).__name__}: {str(e)[:200]}); the next model starts")
     log(a.split, "all models finished")
 
 

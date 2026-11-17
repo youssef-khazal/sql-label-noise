@@ -27,6 +27,11 @@ def log(msg: str) -> None:
 
 
 def main() -> None:
+    if len(sys.argv) > 2:   # one process per model, so that each one's GPU memory is fully released
+        import subprocess
+        for run in sys.argv[1:]:
+            subprocess.call([sys.executable, __file__, run])
+        return
     from unsloth import FastLanguageModel
     from sqlagent.db import execute, questions, schema_text
     from sqlagent.oneshot import ask

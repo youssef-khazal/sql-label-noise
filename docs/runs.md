@@ -51,3 +51,11 @@ harness/results/.
   are the 8B reference of question 3. No harness code changed.
 - **17 Nov, evening.** Predictions written (`docs/predictions.md`) knowing A's one-shot development
   results only (not its attempts, verdicts or checker).
+- **18 Nov, 00:30.** Conversion check, model A (`logs/hf_check.log`): training-time model 83 correct /
+  118 silent / 65 visible of 266, Ollama model 85 / 129 / 52; same outcome on 180 questions, identical
+  query on 55. Accuracy matches; the difference in visible errors is mostly replies that are not valid
+  JSON without Ollama's JSON mode. Conversion judged sound. The C1 check crashed (the first model's GPU
+  memory was not released in the same process); it now runs one process per model.
+- **18 Nov, 00:30.** The harness's prepare_fixed.py carries verdicts over through a fixed dictionary of the
+  previous project's run names, so it failed for the new names after carrying answers and attempts over.
+  `evaluate.py` now applies the same rule for the verdicts itself (prepare_fixed.py unchanged).
