@@ -54,3 +54,16 @@ step 190/248 {"loss": 0.1311, "grad_norm": 0.30377, "learning_rate": 3e-05, "epo
 step 195/248 {"loss": 0.13957, "grad_norm": 0.25506, "learning_rate": 2e-05, "epoch": 1.5749} | peak GPU 5.18 GB | 8379 s
 step 200/248 {"loss": 0.1275, "grad_norm": 0.32257, "learning_rate": 2e-05, "epoch": 1.61538} | peak GPU 5.18 GB | 8545 s
 step 205/248 {"loss": 0.11914, "grad_norm": 0.27362, "learning_rate": 2e-05, "epoch": 1.65587} | peak GPU 5.18 GB | 8736 s
+step 210/248 {"loss": 0.14248, "grad_norm": 0.26564, "learning_rate": 1e-05, "epoch": 1.69636} | peak GPU 5.18 GB | 8924 s
+step 215/248 {"loss": 0.13209, "grad_norm": 0.29776, "learning_rate": 1e-05, "epoch": 1.73684} | peak GPU 5.18 GB | 9110 s
+step 220/248 {"loss": 0.11058, "grad_norm": 0.23354, "learning_rate": 1e-05, "epoch": 1.77733} | peak GPU 5.18 GB | 9309 s
+step 225/248 {"loss": 0.13683, "grad_norm": 0.22523, "learning_rate": 1e-05, "epoch": 1.81781} | peak GPU 5.18 GB | 9512 s
+step 230/248 {"loss": 0.11223, "grad_norm": 0.25443, "learning_rate": 0.0, "epoch": 1.8583} | peak GPU 5.18 GB | 9694 s
+step 235/248 {"loss": 0.12612, "grad_norm": 0.33553, "learning_rate": 0.0, "epoch": 1.89879} | peak GPU 5.18 GB | 9893 s
+step 240/248 {"loss": 0.11653, "grad_norm": 0.17688, "learning_rate": 0.0, "epoch": 1.93927} | peak GPU 5.19 GB | 10105 s
+step 245/248 {"loss": 0.12643, "grad_norm": 0.27888, "learning_rate": 0.0, "epoch": 1.97976} | peak GPU 5.19 GB | 10290 s
+step 248/248 {"eval_heldout_original_loss": 0.14897, "eval_heldout_original_runtime": 249.0573, "eval_heldout_original_samples_per_second": 1.502, "eval_heldout_original_steps_per_second": 1.502, "epoch": 2.0} | peak GPU 5.19 GB | 10619 s
+step 248/248 {"eval_heldout_corrected_loss": 0.37129, "eval_heldout_corrected_runtime": 250.5227, "eval_heldout_corrected_samples_per_second": 1.493, "eval_heldout_corrected_steps_per_second": 1.493, "epoch": 2.0} | peak GPU 5.19 GB | 10869 s
+step 248/248 {"train_runtime": 10868.2688, "train_samples_per_second": 0.364, "train_steps_per_second": 0.023, "total_flos": 1.6458802340818944e+17, "train_loss": 0.19179, "epoch": 2.0} | peak GPU 5.19 GB | 10869 s
+trained 248 steps in 181.2 min, peak GPU 5.19 GB, loss 0.1918
+saved adapter to C:\Youssef\GitHub\sql-label-noise\outputs\B2\adapter
