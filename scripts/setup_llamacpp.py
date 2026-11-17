@@ -60,7 +60,7 @@ def main() -> None:
     quant = next(bins.rglob("llama-quantize.exe"))
     info = {"tag": tag, "source": str(src), "quantize": str(quant)}
     (TOOLS / "llama_cpp.json").write_text(json.dumps(info, indent=1), encoding="utf-8")
-    (ROOT / "logs" / "llama_cpp_version.txt").write_text(ff"llama.cpp {tag} (source zip; binaries {asset['name']})\n", encoding="utf-8")
+    (ROOT / "logs" / "llama_cpp_version.txt").write_text(f"llama.cpp {tag} (source zip; binaries {asset['name']})\n", encoding="utf-8")
     print("ready:", json.dumps(info), flush=True)
 
 
