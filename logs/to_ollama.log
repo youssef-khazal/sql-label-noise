@@ -13,3 +13,13 @@
 2026-11-17 10:49:47 C2: GGUF Q4_K_M written in 80 s (llama.cpp b12466)
 2026-11-17 10:49:53 C2: ollama create qwen3-4b-c2 done in 6 s
 2026-11-17 10:49:53 ollama list saved to logs/ollama_list.txt
+2026-11-17 18:10:42 B2: merged and saved in 22 s
+2026-11-17 18:11:50 B2: GGUF Q4_K_M written in 68 s (llama.cpp b12466)
+2026-11-17 18:11:56 B2: ollama create qwen3-4b-b2 done in 6 s
+2026-11-17 18:12:16 C3: merged and saved in 20 s
+2026-11-17 18:13:24 C3: GGUF Q4_K_M written in 68 s (llama.cpp b12466)
+2026-11-17 18:13:29 C3: ollama create qwen3-4b-c3 done in 6 s
+2026-11-17 18:13:49 B3: merged and saved in 20 s
+2026-11-17 18:14:57 B3: GGUF Q4_K_M written in 68 s (llama.cpp b12466)
+2026-11-17 18:15:03 B3: ollama create qwen3-4b-b3 done in 6 s
+2026-11-17 18:15:03 ollama list saved to logs/ollama_list.txt

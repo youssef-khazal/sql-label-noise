@@ -1,0 +1,5 @@
+2026-11-17 18:15:47 qwen3-4b-a: start
+2026-11-17 18:15:47   qwen3-4b-a, original key (files *_a_dev*)
+2026-11-17 18:31:36     scripts/run_baseline.py --split dev -> FAILED (exit 1) in 15.8 min
+2026-11-17 18:31:36 qwen3-4b-a: STOPPED at a failed step; the next model starts
+2026-11-17 18:31:36 all models finished

@@ -1,0 +1,14 @@
+=== 2026-11-17 18:15:04
+ollama version is 0.40.13
+qwen3-4b-a: capabilities ['completion', 'tools', 'thinking']
+  q1471 9.2 s correct: SELECT COUNT(CASE WHEN Currency = 'EUR' THEN 1 END) * 1.0 / COUNT(CASE WHEN Currency = 'CZK' THEN 1 END) AS ratio FROM customers WHERE Currency IN ('EUR', 'CZK'
+  q1472 3.2 s wrong: SELECT CustomerID, Consumption FROM yearmonth WHERE Date BETWEEN '201201' AND '201212' ORDER BY Consumption ASC LIMIT 1;
+  q1473 3.5 s correct: SELECT AVG(Consumption) / 12 AS AverageMonthlyConsumption FROM yearmonth WHERE Date BETWEEN '201301' AND '201312' AND CustomerID IN (SELECT CustomerID FROM cust
+qwen3-4b-c1: capabilities ['completion', 'tools', 'thinking']
+  q1471 6.7 s correct: SELECT CAST(SUM(CASE WHEN Currency = 'EUR' THEN 1 ELSE 0 END) AS REAL) / SUM(CASE WHEN Currency = 'CZK' THEN 1 ELSE 0 END) AS ratio FROM customers
+  q1472 3.2 s wrong: SELECT T1.CustomerID FROM customers AS T1 INNER JOIN yearmonth AS T2 ON T1.CustomerID = T2.CustomerID WHERE T2.Date BETWEEN '201201' AND '201212' AND T1.Segment
+  q1473 3.2 s wrong: SELECT AVG(CASE WHEN SUBSTR(`Date`, 1, 4) = '2013' THEN Consumption ELSE NULL END) AS avg_consumption FROM yearmonth WHERE CustomerID IN (SELECT CustomerID FROM
+qwen3-4b-b1: capabilities ['completion', 'tools', 'thinking']
+  q1471 6.6 s correct: SELECT CAST(SUM(CASE WHEN Currency = 'EUR' THEN 1 ELSE 0 END) AS REAL) / SUM(CASE WHEN Currency = 'CZK' THEN 1 ELSE 0 END) FROM customers
+  q1472 3.1 s wrong: SELECT T1.CustomerID FROM customers AS T1 INNER JOIN yearmonth AS T2 ON T1.CustomerID = T2.CustomerID WHERE T2.Date LIKE '2012%' AND T1.Segment = 'LAM' ORDER BY
+  q1473 3.1 s wrong: SELECT AVG(T2.Consumption) FROM customers AS T1 INNER JOIN yearmonth AS T2 ON T1.CustomerID = T2.CustomerID WHERE T1.Segment = 'SME' AND T2.Date LIKE '2013%'

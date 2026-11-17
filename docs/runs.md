@@ -40,3 +40,14 @@ harness/results/.
 - **17 Nov.** The corrected key is handled exactly as in the previous project: the harness's
   prepare_fixed.py (code unchanged, its lists of runs set by evaluate.py) keeps the stored answer of every
   question whose text did not change; only reworded questions are answered again.
+- **17 Nov, evening.** Ollama's `qwen3:4b` is now the July 2025 "thinking" model (context 262,144,
+  reasoning cannot be turned off: 64 of 266 answers without a query), not the Qwen3-4B used here, so the
+  planned conversion check against it is void (`harness/results/baseline_official4b_dev.jsonl`, kept,
+  not used). Replaced by `scripts/hf_check.py`: the same development questions answered by the model as
+  trained (Unsloth 4-bit base plus adapter, no merge, no GGUF), compared with the Ollama model, for A and C1.
+- **17 Nov, evening.** The harness's one-shot script compares any tagged run with the 8B's file
+  `results/baseline_<split>.jsonl`; the 8B's stored files of the previous project (one-shot answers on both
+  keys, attempts, verdicts, features) were copied into `harness/results/` under their original names. They
+  are the 8B reference of question 3. No harness code changed.
+- **17 Nov, evening.** Predictions written (`docs/predictions.md`) knowing A's one-shot development
+  results only (not its attempts, verdicts or checker).
