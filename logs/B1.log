@@ -1,0 +1,69 @@
+Python 3.12.16 at C:\Users\Youssef\miniconda3\envs\sqlft\python.exe
+args {"data": "data/train_B_original.jsonl", "run": "B1", "base": "unsloth/Qwen3-4B", "max_len": 8192, "max_steps": -1, "epochs": 2.0, "lr": 0.0002, "rank": 16, "batch": 1, "accum": 16, "seed": 3407, "splits": "train", "no_heldout": false, "longest_first": false, "count_only": false}
+held-out sets: heldout_original 374, heldout_corrected 374
+examples 2064 | tokens median 1762, 90th pct 4125, max 21013
+  longer than 2048: 897
+  longer than 4096: 212
+  longer than 6144: 114
+  longer than 8192: 88
+  longer than 12288: 88
+dropped (> 8192): 88 {"works_cycles": 88}
+first example prompt ends with: '": "<query>"}<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{"sql": "SELECT movie_title FROM movies GROUP BY movie_title ORDER BY COUNT(movie_title) DESC LIMIT 1"}<|im_end|>\n'
+step 0/248 {"eval_heldout_original_loss": 1.31332, "eval_heldout_original_runtime": 249.3658, "eval_heldout_original_samples_per_second": 1.5, "eval_heldout_original_steps_per_second": 1.5, "epoch": 0} | peak GPU 4.11 GB | 250 s
+step 0/248 {"eval_heldout_corrected_loss": 1.27146, "eval_heldout_corrected_runtime": 249.8074, "eval_heldout_corrected_samples_per_second": 1.497, "eval_heldout_corrected_steps_per_second": 1.497, "epoch": 0} | peak GPU 4.12 GB | 500 s
+step 5/248 {"loss": 1.18234, "grad_norm": 1.78268, "learning_rate": 6e-05, "epoch": 0.04049} | peak GPU 5.18 GB | 723 s
+step 10/248 {"loss": 0.64936, "grad_norm": 0.59778, "learning_rate": 0.00014, "epoch": 0.08097} | peak GPU 5.18 GB | 904 s
+step 15/248 {"loss": 0.35096, "grad_norm": 0.35577, "learning_rate": 0.0002, "epoch": 0.12146} | peak GPU 5.18 GB | 1086 s
+step 20/248 {"loss": 0.24993, "grad_norm": 0.2872, "learning_rate": 0.0002, "epoch": 0.16194} | peak GPU 5.18 GB | 1247 s
+step 25/248 {"loss": 0.23538, "grad_norm": 0.28199, "learning_rate": 0.0002, "epoch": 0.20243} | peak GPU 5.18 GB | 1424 s
+step 30/248 {"loss": 0.25299, "grad_norm": 0.24157, "learning_rate": 0.0002, "epoch": 0.24291} | peak GPU 5.18 GB | 1632 s
+step 35/248 {"loss": 0.22285, "grad_norm": 0.23895, "learning_rate": 0.0002, "epoch": 0.2834} | peak GPU 5.18 GB | 1827 s
+step 40/248 {"loss": 0.20791, "grad_norm": 0.19121, "learning_rate": 0.00019, "epoch": 0.32389} | peak GPU 5.18 GB | 2012 s
+step 45/248 {"loss": 0.18709, "grad_norm": 0.21277, "learning_rate": 0.00019, "epoch": 0.36437} | peak GPU 5.18 GB | 2175 s
+step 50/248 {"loss": 0.16362, "grad_norm": 0.17959, "learning_rate": 0.00019, "epoch": 0.40486} | peak GPU 5.18 GB | 2359 s
+step 55/248 {"loss": 0.2034, "grad_norm": 0.21875, "learning_rate": 0.00019, "epoch": 0.44534} | peak GPU 5.18 GB | 2536 s
+step 60/248 {"loss": 0.20552, "grad_norm": 0.22917, "learning_rate": 0.00018, "epoch": 0.48583} | peak GPU 5.18 GB | 2710 s
+step 65/248 {"loss": 0.19947, "grad_norm": 0.22543, "learning_rate": 0.00018, "epoch": 0.52632} | peak GPU 5.18 GB | 2897 s
+step 70/248 {"loss": 0.19931, "grad_norm": 0.24288, "learning_rate": 0.00017, "epoch": 0.5668} | peak GPU 5.18 GB | 3108 s
+step 75/248 {"loss": 0.15209, "grad_norm": 0.27783, "learning_rate": 0.00017, "epoch": 0.60729} | peak GPU 5.18 GB | 3299 s
+step 80/248 {"loss": 0.16675, "grad_norm": 0.23029, "learning_rate": 0.00016, "epoch": 0.64777} | peak GPU 5.18 GB | 3494 s
+step 85/248 {"loss": 0.16406, "grad_norm": 0.22302, "learning_rate": 0.00016, "epoch": 0.68826} | peak GPU 5.18 GB | 3656 s
+step 90/248 {"loss": 0.1724, "grad_norm": 0.207, "learning_rate": 0.00015, "epoch": 0.72874} | peak GPU 5.18 GB | 3872 s
+step 95/248 {"loss": 0.17979, "grad_norm": 0.2506, "learning_rate": 0.00015, "epoch": 0.76923} | peak GPU 5.18 GB | 4064 s
+step 100/248 {"loss": 0.17122, "grad_norm": 0.25776, "learning_rate": 0.00014, "epoch": 0.80972} | peak GPU 5.18 GB | 4289 s
+step 105/248 {"loss": 0.16047, "grad_norm": 0.22219, "learning_rate": 0.00013, "epoch": 0.8502} | peak GPU 5.18 GB | 4505 s
+step 110/248 {"loss": 0.17588, "grad_norm": 0.23587, "learning_rate": 0.00013, "epoch": 0.89069} | peak GPU 5.18 GB | 4696 s
+step 115/248 {"loss": 0.17781, "grad_norm": 0.27078, "learning_rate": 0.00012, "epoch": 0.93117} | peak GPU 5.18 GB | 4884 s
+step 120/248 {"loss": 0.17517, "grad_norm": 0.30228, "learning_rate": 0.00012, "epoch": 0.97166} | peak GPU 5.18 GB | 5057 s
+step 124/248 {"eval_heldout_original_loss": 0.15969, "eval_heldout_original_runtime": 248.074, "eval_heldout_original_samples_per_second": 1.508, "eval_heldout_original_steps_per_second": 1.508, "epoch": 1.0} | peak GPU 5.18 GB | 5424 s
+step 124/248 {"eval_heldout_corrected_loss": 0.3307, "eval_heldout_corrected_runtime": 249.9535, "eval_heldout_corrected_samples_per_second": 1.496, "eval_heldout_corrected_steps_per_second": 1.496, "epoch": 1.0} | peak GPU 5.18 GB | 5674 s
+step 125/248 {"loss": 0.14286, "grad_norm": 0.19414, "learning_rate": 0.00011, "epoch": 1.0081} | peak GPU 5.18 GB | 5712 s
+step 130/248 {"loss": 0.16292, "grad_norm": 0.25551, "learning_rate": 0.0001, "epoch": 1.04858} | peak GPU 5.18 GB | 5903 s
+step 135/248 {"loss": 0.13512, "grad_norm": 0.19852, "learning_rate": 0.0001, "epoch": 1.08907} | peak GPU 5.18 GB | 6078 s
+step 140/248 {"loss": 0.13963, "grad_norm": 0.3021, "learning_rate": 9e-05, "epoch": 1.12955} | peak GPU 5.18 GB | 6264 s
+step 145/248 {"loss": 0.14911, "grad_norm": 0.25564, "learning_rate": 8e-05, "epoch": 1.17004} | peak GPU 5.18 GB | 6442 s
+step 150/248 {"loss": 0.12381, "grad_norm": 0.22517, "learning_rate": 8e-05, "epoch": 1.21053} | peak GPU 5.18 GB | 6619 s
+step 155/248 {"loss": 0.128, "grad_norm": 0.25459, "learning_rate": 7e-05, "epoch": 1.25101} | peak GPU 5.18 GB | 6789 s
+step 160/248 {"loss": 0.11223, "grad_norm": 0.20906, "learning_rate": 6e-05, "epoch": 1.2915} | peak GPU 5.18 GB | 6974 s
+step 165/248 {"loss": 0.10728, "grad_norm": 0.20665, "learning_rate": 6e-05, "epoch": 1.33198} | peak GPU 5.18 GB | 7151 s
+step 170/248 {"loss": 0.1258, "grad_norm": 0.23017, "learning_rate": 5e-05, "epoch": 1.37247} | peak GPU 5.18 GB | 7338 s
+step 175/248 {"loss": 0.11586, "grad_norm": 0.29992, "learning_rate": 5e-05, "epoch": 1.41296} | peak GPU 5.18 GB | 7552 s
+step 180/248 {"loss": 0.12203, "grad_norm": 0.22275, "learning_rate": 4e-05, "epoch": 1.45344} | peak GPU 5.18 GB | 7713 s
+step 185/248 {"loss": 0.12165, "grad_norm": 0.24901, "learning_rate": 3e-05, "epoch": 1.49393} | peak GPU 5.18 GB | 7887 s
+step 190/248 {"loss": 0.11133, "grad_norm": 0.19603, "learning_rate": 3e-05, "epoch": 1.53441} | peak GPU 5.18 GB | 8104 s
+step 195/248 {"loss": 0.12056, "grad_norm": 0.25719, "learning_rate": 2e-05, "epoch": 1.5749} | peak GPU 5.18 GB | 8291 s
+step 200/248 {"loss": 0.11612, "grad_norm": 0.32671, "learning_rate": 2e-05, "epoch": 1.61538} | peak GPU 5.18 GB | 8490 s
+step 205/248 {"loss": 0.13342, "grad_norm": 0.29816, "learning_rate": 2e-05, "epoch": 1.65587} | peak GPU 5.18 GB | 8679 s
+step 210/248 {"loss": 0.13337, "grad_norm": 0.30968, "learning_rate": 1e-05, "epoch": 1.69636} | peak GPU 5.19 GB | 8858 s
+step 215/248 {"loss": 0.12388, "grad_norm": 0.23227, "learning_rate": 1e-05, "epoch": 1.73684} | peak GPU 5.19 GB | 9047 s
+step 220/248 {"loss": 0.13128, "grad_norm": 0.25126, "learning_rate": 1e-05, "epoch": 1.77733} | peak GPU 5.19 GB | 9251 s
+step 225/248 {"loss": 0.11739, "grad_norm": 0.26542, "learning_rate": 1e-05, "epoch": 1.81781} | peak GPU 5.19 GB | 9463 s
+step 230/248 {"loss": 0.12394, "grad_norm": 0.28395, "learning_rate": 0.0, "epoch": 1.8583} | peak GPU 5.19 GB | 9648 s
+step 235/248 {"loss": 0.11647, "grad_norm": 0.21847, "learning_rate": 0.0, "epoch": 1.89879} | peak GPU 5.19 GB | 9846 s
+step 240/248 {"loss": 0.13302, "grad_norm": 0.243, "learning_rate": 0.0, "epoch": 1.93927} | peak GPU 5.19 GB | 10045 s
+step 245/248 {"loss": 0.11368, "grad_norm": 0.23592, "learning_rate": 0.0, "epoch": 1.97976} | peak GPU 5.19 GB | 10230 s
+step 248/248 {"eval_heldout_original_loss": 0.14885, "eval_heldout_original_runtime": 248.0356, "eval_heldout_original_samples_per_second": 1.508, "eval_heldout_original_steps_per_second": 1.508, "epoch": 2.0} | peak GPU 5.19 GB | 10570 s
+step 248/248 {"eval_heldout_corrected_loss": 0.37532, "eval_heldout_corrected_runtime": 249.9113, "eval_heldout_corrected_samples_per_second": 1.497, "eval_heldout_corrected_steps_per_second": 1.497, "epoch": 2.0} | peak GPU 5.19 GB | 10820 s
+step 248/248 {"train_runtime": 10818.6226, "train_samples_per_second": 0.365, "train_steps_per_second": 0.023, "total_flos": 1.6458802340818944e+17, "train_loss": 0.19015, "epoch": 2.0} | peak GPU 5.19 GB | 10820 s
+trained 248 steps in 180.3 min, peak GPU 5.19 GB, loss 0.1902
+saved adapter to C:\Youssef\GitHub\sql-label-noise\outputs\B1\adapter
