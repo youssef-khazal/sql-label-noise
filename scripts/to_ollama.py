@@ -2,7 +2,8 @@
 
     python scripts/to_ollama.py A C1 B1 ...
 
-For each run: (1) on the processor only (the GPU may be training), load the original 16-bit
+For each run: (1) on the processor (device_map="cpu"; the GPU may be
+training; hiding the GPU with CUDA_VISIBLE_DEVICES crashes a torchao import check on Windows), load the original 16-bit
 Qwen/Qwen3-4B, merge the LoRA adapter into it (nothing to merge for A) and save it as safetensors in
 outputs/<run>/merged; (2) write a Modelfile that is configs/qwen3_8b.modelfile (the chat template and
 sampling parameters of the qwen3:8b model the previous project used) with only the FROM line changed;
@@ -14,14 +15,10 @@ Log: logs/to_ollama.log.
 
 from __future__ import annotations
 
-import os
-
-os.environ["CUDA_VISIBLE_DEVICES"] = ""  # processor only: never touch the GPU
-
-import subprocess  # noqa: E402
-import sys  # noqa: E402
-import time  # noqa: E402
-from pathlib import Path  # noqa: E402
+import subprocess
+import sys
+import time
+from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "Qwen/Qwen3-4B"
