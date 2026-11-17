@@ -48,3 +48,9 @@ step 160/248 {"loss": 0.13549, "grad_norm": 0.2318, "learning_rate": 6e-05, "epo
 step 165/248 {"loss": 0.12343, "grad_norm": 0.2267, "learning_rate": 6e-05, "epoch": 1.33198} | peak GPU 5.18 GB | 7165 s
 step 170/248 {"loss": 0.12102, "grad_norm": 0.23963, "learning_rate": 5e-05, "epoch": 1.37247} | peak GPU 5.18 GB | 7363 s
 step 175/248 {"loss": 0.1362, "grad_norm": 0.34042, "learning_rate": 5e-05, "epoch": 1.41296} | peak GPU 5.18 GB | 7563 s
+step 180/248 {"loss": 0.12652, "grad_norm": 0.22336, "learning_rate": 4e-05, "epoch": 1.45344} | peak GPU 5.18 GB | 7739 s
+step 185/248 {"loss": 0.117, "grad_norm": 0.22086, "learning_rate": 3e-05, "epoch": 1.49393} | peak GPU 5.18 GB | 7973 s
+step 190/248 {"loss": 0.1311, "grad_norm": 0.30377, "learning_rate": 3e-05, "epoch": 1.53441} | peak GPU 5.18 GB | 8188 s
+step 195/248 {"loss": 0.13957, "grad_norm": 0.25506, "learning_rate": 2e-05, "epoch": 1.5749} | peak GPU 5.18 GB | 8379 s
+step 200/248 {"loss": 0.1275, "grad_norm": 0.32257, "learning_rate": 2e-05, "epoch": 1.61538} | peak GPU 5.18 GB | 8545 s
+step 205/248 {"loss": 0.11914, "grad_norm": 0.27362, "learning_rate": 2e-05, "epoch": 1.65587} | peak GPU 5.18 GB | 8736 s

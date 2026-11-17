@@ -1,2 +1,15 @@
 2026-11-17 10:38:34 A: merged and saved in 21 s
 2026-11-17 10:38:35 A: ollama create qwen3-4b-a FAILED (exit 1) in 0 s
+2026-11-17 10:42:18 A: merged model already saved
+2026-11-17 10:43:58 A: GGUF Q4_K_M written in 100 s (llama.cpp b12466)
+2026-11-17 10:44:05 A: ollama create qwen3-4b-a done in 7 s
+2026-11-17 10:44:44 C1: merged and saved in 39 s
+2026-11-17 10:46:11 C1: GGUF Q4_K_M written in 86 s (llama.cpp b12466)
+2026-11-17 10:46:17 C1: ollama create qwen3-4b-c1 done in 6 s
+2026-11-17 10:46:39 B1: merged and saved in 21 s
+2026-11-17 10:47:59 B1: GGUF Q4_K_M written in 80 s (llama.cpp b12466)
+2026-11-17 10:48:05 B1: ollama create qwen3-4b-b1 done in 6 s
+2026-11-17 10:48:26 C2: merged and saved in 21 s
+2026-11-17 10:49:47 C2: GGUF Q4_K_M written in 80 s (llama.cpp b12466)
+2026-11-17 10:49:53 C2: ollama create qwen3-4b-c2 done in 6 s
+2026-11-17 10:49:53 ollama list saved to logs/ollama_list.txt

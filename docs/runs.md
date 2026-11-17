@@ -1,0 +1,42 @@
+# Runs, and changes to the plan
+
+Every training and evaluation run, with its variables and files, and every departure from
+`docs/plan.md`, dated, with what was known at that point.
+
+## Training (scripts/train_all.py, settings of plan section 3)
+
+| Run | Data | Seed | Started | Hours | Log |
+|---|---|---|---|---|---|
+| smoke_8192 | C, longest first, 50 steps, accumulation 4 | 3407 | 16 Nov 22:49 | 0.4 | memory test only, not a model of the study |
+| C1 | train_C_corrected (train part) | 3407 | 16 Nov 23:28 | 3.03 | logs/C1.log |
+| B1 | train_B_original (train part) | 3407 | 17 Nov 02:29 | 3.02 | logs/B1.log |
+| C2 | train_C_corrected | 1 | 17 Nov 05:30 | 3.03 | logs/C2.log |
+| B2, C3, B3 | | 1, 2, 2 | 17 Nov from 08:32 | | |
+
+## Conversion to Ollama (scripts/to_ollama.py)
+
+Adapter merged into the 16-bit Qwen/Qwen3-4B on the processor, GGUF Q4_K_M with llama.cpp b12466
+(`scripts/setup_llamacpp.py`), Modelfile = qwen3:8b's template and parameters
+(`configs/qwen3_8b.modelfile`), Ollama names `qwen3-4b-<run>`. Model A: same path, no adapter.
+
+## Evaluation (scripts/evaluate.py, harness unchanged)
+
+Per model, `SQLAGENT_MODEL=qwen3-4b-<run> SQLAGENT_TAG=_<run>`, then the same with `SQLAGENT_DATA=fixed`:
+run_baseline, run_samples, run_judge --source baseline_<run>[_fix], extract_features --sources
+baseline_<run>[_fix], fit_abstention --source baseline_<run>[_fix] (--apply on test). Files in
+harness/results/.
+
+## Changes and precisions (dated)
+
+- **17 Nov, before any evaluation.** Held-out loss is computed before training and after each epoch
+  (plan section 5.7); known before the predictions are written (B: loss vs original answers falls to
+  0.15, vs corrected rises to 0.38 in epoch 2; C: 0.19-0.20 vs both). The predictions say so.
+- **17 Nov.** Ollama's importer no longer offers Q4_K_M from safetensors (only int4, int8, nvfp4, mxfp4,
+  mxfp8), so the GGUF files are made with llama.cpp, as the plan's first version said ("convert to GGUF").
+- **17 Nov.** The checker of a one-shot answer in the previous project also used agreement with the
+  agent's answer (`other_agrees`). The fine-tuned models are not all run as agents (plan section 4), so this
+  feature is constant (zero) for them and drops out. For the comparison with the 8B (question 3), the 8B's
+  one-shot checker is refitted the same way from its stored results (processor only).
+- **17 Nov.** The corrected key is handled exactly as in the previous project: the harness's
+  prepare_fixed.py (code unchanged, its lists of runs set by evaluate.py) keeps the stored answer of every
+  question whose text did not change; only reworded questions are answered again.

@@ -1,0 +1,1 @@
+llama.cpp b12466 (source zip; binaries llama-b12466-bin-win-cpu-x64.zip)

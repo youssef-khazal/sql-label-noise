@@ -1,0 +1,7 @@
+NAME                  ID              SIZE      MODIFIED               
+qwen3-4b-c2:latest    b551037c6811    2.5 GB    Less than a second ago    
+qwen3-4b-b1:latest    3fb0e0ce0b7c    2.5 GB    About a minute ago        
+qwen3-4b-c1:latest    f4866b286d83    2.5 GB    3 minutes ago             
+qwen3-4b-a:latest     aa87f9619888    2.5 GB    5 minutes ago             
+qwen2.5-coder:7b      dae161e27b0e    4.7 GB    6 days ago                
+qwen3:8b              500a1f067a9f    5.2 GB    3 weeks ago               
