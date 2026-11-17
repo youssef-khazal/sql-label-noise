@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import io
 import json
+import re
 import subprocess
 import sys
 import urllib.request
@@ -28,8 +29,23 @@ def get(url: str) -> bytes:
 
 def main() -> None:
     TOOLS.mkdir(exist_ok=True)
-    rel = json.loads(get("https://api.github.com/repos/ggml-org/llama.cpp/releases/latest"))
+    # The newest release that ships Windows CPU binaries (some releases have none); converter and
+    # binaries are taken from that same release so that they match.
+    releases = json.loads(get("https://api.github.com/repos/ggml-org/llama.cpp/releases?per_page=40"))
+    pattern = re.compile(r"win.*(cpu.*x64|x64.*cpu).*\.zip$", re.I)
+    rel = asset = None
+    for r in releases:
+        hits = [a for a in r.get("assets", []) if pattern.search(a["name"])]
+        if hits:
+            rel, asset = r, hits[0]
+            break
+    if rel is None:
+        print("no release with Windows CPU binaries; asset names of the newest releases:")
+        for r in releases[:3]:
+            print(r["tag_name"], [a["name"] for a in r.get("assets", [])])
+        sys.exit(1)
     tag = rel["tag_name"]
+    print(f"using llama.cpp {tag} ({rel.get('published_at', '')}), binaries {asset['name']}", flush=True)
     src, bins = TOOLS / f"llama.cpp-{tag}", TOOLS / f"llama-bin-{tag}"
     if not (src / "convert_hf_to_gguf.py").exists():
         print(f"downloading llama.cpp source {tag}", flush=True)
@@ -38,14 +54,13 @@ def main() -> None:
         z.extractall(TOOLS)
         (TOOLS / top).rename(src)
     if not any(bins.rglob("llama-quantize.exe")):
-        asset = next(a for a in rel["assets"] if a["name"].endswith("bin-win-cpu-x64.zip"))
         print(f"downloading {asset['name']}", flush=True)
         zipfile.ZipFile(io.BytesIO(get(asset["browser_download_url"]))).extractall(bins)
     subprocess.check_call([sys.executable, "-m", "pip", "install", "--no-deps", "-q", str(src / "gguf-py")])
     quant = next(bins.rglob("llama-quantize.exe"))
     info = {"tag": tag, "source": str(src), "quantize": str(quant)}
     (TOOLS / "llama_cpp.json").write_text(json.dumps(info, indent=1), encoding="utf-8")
-    (ROOT / "logs" / "llama_cpp_version.txt").write_text(f"llama.cpp {tag} (source zip and bin-win-cpu-x64 release)\n", encoding="utf-8")
+    (ROOT / "logs" / "llama_cpp_version.txt").write_text(ff"llama.cpp {tag} (source zip; binaries {asset['name']})\n", encoding="utf-8")
     print("ready:", json.dumps(info), flush=True)
 
 
