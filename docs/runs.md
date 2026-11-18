@@ -59,3 +59,14 @@ harness/results/.
 - **18 Nov, 00:30.** The harness's prepare_fixed.py carries verdicts over through a fixed dictionary of the
   previous project's run names, so it failed for the new names after carrying answers and attempts over.
   `evaluate.py` now applies the same rule for the verdicts itself (prepare_fixed.py unchanged).
+- **18 Nov, 15:10. Development databases finished for all seven models** (`results/summary_dev.json`,
+  `scripts/summary.py dev`). The checkers (`harness/results/abstention_baseline_<run>[_fix]_<run>[_fix].json`)
+  and their thresholds are committed here, before any test run, and are applied unchanged. Seen on the
+  development databases, before the test run, and stated so that the test results can be read against it:
+  visible errors do not fall with fine-tuning (A 19.5%, B 19.2%, C 23.1%, original key), because the
+  fine-tuned models write BIRD's T1/T2 aliases and often attach a column to the wrong alias ("no such column
+  T2.x"); the share of answers whose five attempts all agree falls from 70% (A) to about 34%; the checker's
+  AUROC rises (A 0.68, B 0.76, C 0.71); on the corrected key C is 5.4 points above B. Several predictions
+  (P1, P7, P8, P9) point the other way on these databases. Nothing in the plan, the predictions, the
+  models or the checkers is changed because of this.
+- **18 Nov.** `scripts/run_heldout.py` written for plan section 5.4 (held-out BIRD-Platinum questions).

@@ -1,0 +1,202 @@
+{"question_id": 1471, "db_id": "debit_card_specializing", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The query is counting customers, but the question is about the ratio of customers who pay in EUR to those who pay in CZK. However, the query is not considering the actual transactions made by each cus"}
+{"question_id": 1472, "db_id": "debit_card_specializing", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1473, "db_id": "debit_card_specializing", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The query is missing the WHERE clause that filters for the year 2013"}
+{"question_id": 1476, "db_id": "debit_card_specializing", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The yearmonth table is not the correct table to use for this question. The question is about gas consumption, which is stored in the transactions_1k table, not the yearmonth table."}
+{"question_id": 1480, "db_id": "debit_card_specializing", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1481, "db_id": "debit_card_specializing", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is not correct because it is not filtering for customers who paid in CZK. The 'Consumption' column in the yearmonth table is not the amount paid in CZK, but the total consumption. The 'Curre"}
+{"question_id": 1483, "db_id": "debit_card_specializing", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is checking for dates that are both August and November, but the LIKE condition is not correct"}
+{"question_id": 1484, "db_id": "debit_card_specializing", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1486, "db_id": "debit_card_specializing", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is not correct. The 'Currency' column is in the 'customers' table, but the 'transactions_1k' table has a 'Price' column, which is the price per unit, not the currency. The 'Currency' column "}
+{"question_id": 1490, "db_id": "debit_card_specializing", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The query is missing the condition that the customer has to have at least one consumption record"}
+{"question_id": 1493, "db_id": "debit_card_specializing", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1498, "db_id": "debit_card_specializing", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1501, "db_id": "debit_card_specializing", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is missing the condition that the GasStationID must be present in the transactions_1k table"}
+{"question_id": 1505, "db_id": "debit_card_specializing", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1506, "db_id": "debit_card_specializing", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "JOIN condition is wrong: GasStationID is not the same as ProductID"}
+{"question_id": 1507, "db_id": "debit_card_specializing", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The query is not correct. The GasStationID is not unique per chain. So, the subquery may return multiple GasStationID values. But the question is to find the time of the transactions that took place i"}
+{"question_id": 1509, "db_id": "debit_card_specializing", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1514, "db_id": "debit_card_specializing", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The query does not account for the fact that the 'Currency' is not directly linked to the 'Time' and 'Date' in the 'transactions_1k' table. The 'Currency' is stored in the 'customers' table, which is "}
+{"question_id": 1515, "db_id": "debit_card_specializing", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query does not consider the customer's segment, but the gas station's segment"}
+{"question_id": 1521, "db_id": "debit_card_specializing", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1524, "db_id": "debit_card_specializing", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is missing the condition that the amount is 548.4, but the price is 548.4. The amount is not the same as the price."}
+{"question_id": 1525, "db_id": "debit_card_specializing", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1526, "db_id": "debit_card_specializing", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is not correct. The 'yearmonth' table is not joined on the correct date, and the 'consumption' is not calculated correctly."}
+{"question_id": 1529, "db_id": "debit_card_specializing", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is trying to join the transactions_1k table with the yearmonth table, but the yearmonth table is not related to the gas stations. The question is about the amount spent by a customer at gas "}
+{"question_id": 1531, "db_id": "debit_card_specializing", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is missing the average price per item, which is total_price / total_amount"}
+{"question_id": 1533, "db_id": "debit_card_specializing", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is missing a condition that the consumption is for the same customer and the same product"}
+{"question_id": 1312, "db_id": "student_club", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1317, "db_id": "student_club", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1323, "db_id": "student_club", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The query counts the number of attendance records per event, but the question is about the number of students attending. Since multiple students can attend the same event, the count of attendance reco"}
+{"question_id": 1331, "db_id": "student_club", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1334, "db_id": "student_club", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1338, "db_id": "student_club", "outcome": "wrong", "says_correct": false, "confidence": 70.0, "problem": "The query is missing the condition that the expense is associated with the October Meeting on October 8, 2019. The query joins the event table, but the event_date is not checked for the correct date. "}
+{"question_id": 1339, "db_id": "student_club", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is missing the condition that the expense is for an event in September or October. The expense_date is not the date of the event, but the date the expense was made. The question is about eve"}
+{"question_id": 1344, "db_id": "student_club", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1346, "db_id": "student_club", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1350, "db_id": "student_club", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1351, "db_id": "student_club", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1352, "db_id": "student_club", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1356, "db_id": "student_club", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1357, "db_id": "student_club", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1359, "db_id": "student_club", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The query is not correct. The budget table has a field called 'amount' which is the total amount for the budget category. However, the question is asking for the ratio of the amount spent in the Adver"}
+{"question_id": 1361, "db_id": "student_club", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1362, "db_id": "student_club", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1368, "db_id": "student_club", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1375, "db_id": "student_club", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1376, "db_id": "student_club", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1378, "db_id": "student_club", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1380, "db_id": "student_club", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The budget table has a 'category' column, but the question is about 'spent' for 'Food' in the 'expense' table"}
+{"question_id": 1381, "db_id": "student_club", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1392, "db_id": "student_club", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1394, "db_id": "student_club", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1398, "db_id": "student_club", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1399, "db_id": "student_club", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1403, "db_id": "student_club", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1404, "db_id": "student_club", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is joining event and expense on T1.link_to_budget = T2.event_id, but the expense table's link_to_budget is a foreign key to budget.budget_id, not event.event_id. So the join is incorrect."}
+{"question_id": 1405, "db_id": "student_club", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is missing the 'event_name' filter, which is 'April Speaker'"}
+{"question_id": 1409, "db_id": "student_club", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1410, "db_id": "student_club", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1411, "db_id": "student_club", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1422, "db_id": "student_club", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1427, "db_id": "student_club", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is missing the condition that the event's status is 'Planning' or 'Open' (since the budget is not yet spent)"}
+{"question_id": 1432, "db_id": "student_club", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The query counts the percentage of members with t-shirt size 'Medium' who received exactly $50 in income, but the question asks for the percentage of members with t-shirt size 'Medium' who received $5"}
+{"question_id": 1435, "db_id": "student_club", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1457, "db_id": "student_club", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The query returns members who spent more than the average expense, but the question asks for members who spent more than the average on each expense. The current query does not account for the per-exp"}
+{"question_id": 1460, "db_id": "student_club", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1464, "db_id": "student_club", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 847, "db_id": "formula_1", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 850, "db_id": "formula_1", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The query returns races that are held on circuits in Germany, but the question is about races held on circuits in Germany. However, the query is correct in that it joins the races and circuits tables "}
+{"question_id": 854, "db_id": "formula_1", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 857, "db_id": "formula_1", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The query returns multiple rows, but the correct answer should be a single row"}
+{"question_id": 859, "db_id": "formula_1", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 861, "db_id": "formula_1", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is looking for the driver's number in the qualifying race where the Q3 time is '0:01:54', but the question is about the driver who finished 0:01:54 in the Q3 of qualifying race No.903. The q"}
+{"question_id": 865, "db_id": "formula_1", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 866, "db_id": "formula_1", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is incorrect because the time format is not matching. The time is stored as a TEXT field, and the query is looking for '0:01:27' but the actual format may be different, such as '0:01.27' or "}
+{"question_id": 868, "db_id": "formula_1", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 869, "db_id": "formula_1", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 872, "db_id": "formula_1", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 875, "db_id": "formula_1", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 877, "db_id": "formula_1", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 880, "db_id": "formula_1", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The query is using the wrong table. The fastestLapSpeed is in the results table, but the query is using the results table's fastestLapSpeed, which is not the correct column. The correct column is fast"}
+{"question_id": 881, "db_id": "formula_1", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is incorrect because the 'time' column in the 'results' table is not the correct column to check for race completion status. The 'statusId' column in the 'results' table is the correct one t"}
+{"question_id": 884, "db_id": "formula_1", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 892, "db_id": "formula_1", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is not correct. The driverStandings table contains points for each race, but the question asks for the total points scored by the driver. The query sums the points for each driver, but the d"}
+{"question_id": 894, "db_id": "formula_1", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is not correct. The best lap time is the minimum milliseconds, but the query is not filtering for the correct lap. The lapTimes table has multiple laps per driver and race, so the query need"}
+{"question_id": 895, "db_id": "formula_1", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is missing the year filter for the 2009 Malaysian Grand Prix"}
+{"question_id": 898, "db_id": "formula_1", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The query is not correct because the age calculation is wrong. The correct way to calculate age is to subtract the year of birth from the current year, but the query uses the difference between the ti"}
+{"question_id": 901, "db_id": "formula_1", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 902, "db_id": "formula_1", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is incorrect because it uses the position column from the results table, which is not the track number. The track number is the position in the race, but the question is about the track numb"}
+{"question_id": 906, "db_id": "formula_1", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query returns all the points for all races in 2007, but the question asks for the first race (i.e., the earliest year) and the points for that first race. The query is not filtering for the first "}
+{"question_id": 909, "db_id": "formula_1", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 910, "db_id": "formula_1", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 912, "db_id": "formula_1", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 928, "db_id": "formula_1", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 930, "db_id": "formula_1", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is not correct. The rank is not the correct column to use. The rank column is the position in the race, but the question is about the highest rank in the season, which is the position in the"}
+{"question_id": 931, "db_id": "formula_1", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 933, "db_id": "formula_1", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query returns multiple rows, but the question asks for the final rank, which is a single value"}
+{"question_id": 937, "db_id": "formula_1", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 940, "db_id": "formula_1", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 945, "db_id": "formula_1", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is looking for circuits in Australia with location Melbourne, but the question is about Adelaide, Australia. The location of the circuit in Adelaide is not Melbourne."}
+{"question_id": 948, "db_id": "formula_1", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 950, "db_id": "formula_1", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 951, "db_id": "formula_1", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query counts the number of Japanese constructors that have 0 points in exactly 2 races, but the question asks for the number of Japanese constructors that have 0 points in 2 races. The query is co"}
+{"question_id": 955, "db_id": "formula_1", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is not correct. The 'avg_time' is calculated as the average of the time in seconds, but the 'time' field is not in seconds. The 'time' field is in the format 'HH:MM:SS.mmm', which needs to b"}
+{"question_id": 960, "db_id": "formula_1", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 963, "db_id": "formula_1", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query counts French drivers who have at least one lap time less than 02:00.00, but the question asks for drivers who have all their lap times less than 02:00.00"}
+{"question_id": 964, "db_id": "formula_1", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 972, "db_id": "formula_1", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is incorrect because it uses STRFTIME on r.driverId instead of d.driverId"}
+{"question_id": 977, "db_id": "formula_1", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 978, "db_id": "formula_1", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 981, "db_id": "formula_1", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query returns multiple rows for the same driver, but the question asks for the year of the first qualifying race of the youngest driver. The query also includes multiple races for the same driver,"}
+{"question_id": 988, "db_id": "formula_1", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The query is missing the 'duration' column from the pitStops table, which is needed to calculate the average pit stop duration"}
+{"question_id": 989, "db_id": "formula_1", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 990, "db_id": "formula_1", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 994, "db_id": "formula_1", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is missing the 'constructorId' from the 'races' table, which is needed to filter the correct race"}
+{"question_id": 1001, "db_id": "formula_1", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1011, "db_id": "formula_1", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is incorrect because the time field is not directly comparable. The time field is stored as a string, and comparing strings like '1:35.347' and '1:35.347' would not work. The correct approac"}
+{"question_id": 340, "db_id": "card_games", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 341, "db_id": "card_games", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 344, "db_id": "card_games", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 346, "db_id": "card_games", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 347, "db_id": "card_games", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The artist is 'Stephen Daniel' but the query uses 'Stephen Daniele'"}
+{"question_id": 349, "db_id": "card_games", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 352, "db_id": "card_games", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query counts the number of set_translations entries for Chinese Simplified, but the question is about the percentage of cards in the cards table that have Chinese Simplified as their language. The"}
+{"question_id": 356, "db_id": "card_games", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 358, "db_id": "card_games", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 366, "db_id": "card_games", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 368, "db_id": "card_games", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 371, "db_id": "card_games", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 377, "db_id": "card_games", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 379, "db_id": "card_games", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 383, "db_id": "card_games", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 391, "db_id": "card_games", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 397, "db_id": "card_games", "outcome": "correct", "says_correct": false, "confidence": 70.0, "problem": "The query is missing the condition that the card has a normal layout, a 2003 frame version, a black border color, and is available in paper and mtgo"}
+{"question_id": 402, "db_id": "card_games", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 405, "db_id": "card_games", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 407, "db_id": "card_games", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "foreign_data is not the correct table to get the card types. The type is in the cards table, not foreign_data"}
+{"question_id": 408, "db_id": "card_games", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 412, "db_id": "card_games", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 414, "db_id": "card_games", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The query is not correct. The question is about the language of the set that has 180 cards, but the query is about the languages of the set translations. The correct answer is the language of the set,"}
+{"question_id": 415, "db_id": "card_games", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 416, "db_id": "card_games", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query counts cards that have power = '*' or NULL, but the question says 'cards without power' which is power IS NULL OR power = '*'"}
+{"question_id": 422, "db_id": "card_games", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "foreign_data.multiverseid is not the same as cards.multiverseId"}
+{"question_id": 424, "db_id": "card_games", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 440, "db_id": "card_games", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The name 'A Pedra Fellwar' is not present in the cards table"}
+{"question_id": 459, "db_id": "card_games", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 462, "db_id": "card_games", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The name 'Ancestor''s Chosen' is not in the sets table"}
+{"question_id": 465, "db_id": "card_games", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 466, "db_id": "card_games", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 468, "db_id": "card_games", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 472, "db_id": "card_games", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 473, "db_id": "card_games", "outcome": "wrong", "says_correct": false, "confidence": 70.0, "problem": "The query is incorrect because it uses T2.setCode instead of T1.code"}
+{"question_id": 474, "db_id": "card_games", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 477, "db_id": "card_games", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 479, "db_id": "card_games", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 480, "db_id": "card_games", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 484, "db_id": "card_games", "outcome": "wrong", "says_correct": false, "confidence": 70.0, "problem": "The query is incorrect because the set_translations table is not used to find the set code for 'Coldsnap'"}
+{"question_id": 486, "db_id": "card_games", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 518, "db_id": "card_games", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is incorrect because it assumes that each format has only one card with banned status, but in reality, there may be multiple cards per format. The JOIN condition is not correct, and the quer"}
+{"question_id": 522, "db_id": "card_games", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The query is not correct. The legalities table is not the right place to find the banned play format. The legalities table contains the status of the card in a format, but the banned play format is no"}
+{"question_id": 528, "db_id": "card_games", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 530, "db_id": "card_games", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is not correct. The legalities table is not joined with the cards table. The query is not filtering for banned cards correctly."}
+{"question_id": 195, "db_id": "toxicology", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 201, "db_id": "toxicology", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query counts the number of atoms in double-bond molecules, but the question asks for the percentage of carbon atoms in those molecules. The query does not account for the fact that each molecule m"}
+{"question_id": 207, "db_id": "toxicology", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is missing the other end of the bond, which is T2.atom_id"}
+{"question_id": 208, "db_id": "toxicology", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The query counts the number of atoms with element 'h' per molecule label, but the question asks for the label that is most common among atoms with hydrogen. The query returns the label with the most a"}
+{"question_id": 212, "db_id": "toxicology", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query counts the number of atoms per element in non-carcinogenic molecules, but the question asks for the element that is least numerous across all non-carcinogenic molecules. The current query re"}
+{"question_id": 213, "db_id": "toxicology", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 215, "db_id": "toxicology", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query counts atoms in single bonds, but it doesn't filter for molecules that have only single bonds. For example, a molecule with a double bond and a single bond would be counted for the single bo"}
+{"question_id": 220, "db_id": "toxicology", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The query is not correct. The query is trying to find the elements of the molecule TR000, but it's not considering all the atoms connected to the molecule. The query only considers atoms that are conn"}
+{"question_id": 226, "db_id": "toxicology", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is missing the 'connected' table, which is needed to associate atoms with bonds"}
+{"question_id": 228, "db_id": "toxicology", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 230, "db_id": "toxicology", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The query returns all elements of the molecule TR060, but the question asks for the elements of the toxicology and the label of molecule TR060. The query does not specify which elements are toxicologi"}
+{"question_id": 234, "db_id": "toxicology", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 236, "db_id": "toxicology", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 239, "db_id": "toxicology", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 240, "db_id": "toxicology", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The query is not correct. It is not considering all atoms in the molecule, but only those that are connected to another atom via a single bond."}
+{"question_id": 242, "db_id": "toxicology", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is checking for atoms with atom_id starting with 'TR000_21' to 'TR000_25', but the question says atoms from 21 to 25 refers to SUBSTR(atom_id, 7, 2) between '21' and '25'."}
+{"question_id": 243, "db_id": "toxicology", "outcome": "wrong", "says_correct": false, "confidence": 70.0, "problem": "The query is trying to find bonds that have both phosphorus and nitrogen as their atom elements, but the WHERE clause is checking for both elements at the same time, which is impossible. The correct c"}
+{"question_id": 244, "db_id": "toxicology", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is missing the condition that the molecule must have the maximum number of double bonds, and the label is not checked for '+'"}
+{"question_id": 247, "db_id": "toxicology", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is checking for atoms that are not in the connected table, but the connected table contains pairs of atoms. So, an atom that is not in the connected table is not connected to any other atom."}
+{"question_id": 248, "db_id": "toxicology", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is missing the other atom in the triple bond"}
+{"question_id": 249, "db_id": "toxicology", "outcome": "correct", "says_correct": false, "confidence": 60.0, "problem": "The query is joining on T1.atom_id = T2.atom_id2, but the bond_id is 'TR144_8_19' which is a bond between two atoms. The query is only getting one of the atoms (atom_id2) connected to the bond, but th"}
+{"question_id": 253, "db_id": "toxicology", "outcome": "correct", "says_correct": false, "confidence": 70.0, "problem": "The query returns elements of atoms connected by triple bonds, but the question asks for the elements of all atoms involved in triple bonds. However, the query may return duplicate elements if the sam"}
+{"question_id": 260, "db_id": "toxicology", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The query counts atoms in triple bonds, but it doesn't account for atoms that are part of a triple bond in a molecule that contains phosphorus or bromine. It also doesn't consider atoms that are not p"}
+{"question_id": 263, "db_id": "toxicology", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query counts the percentage of chlorine atoms in single bonds, but the question asks for the percentage of chlorine atoms in single bond molecules. The query does not account for multiple atoms pe"}
+{"question_id": 268, "db_id": "toxicology", "outcome": "correct", "says_correct": false, "confidence": 70.0, "problem": "The query is missing the other atom connected to the bond, so it's not correct"}
+{"question_id": 273, "db_id": "toxicology", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The query counts the number of atoms with element 'cl' in carcinogenic molecules, but the question asks for the percentage of chlorine atoms in the entire molecule, not the number of molecules."}
+{"question_id": 281, "db_id": "toxicology", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is not correct. The 4th atom of each molecule is not necessarily the one that is connected to the first atom. The query may not correctly identify the 4th atom of each molecule."}
+{"question_id": 282, "db_id": "toxicology", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The query is grouping by T2.label, but the question asks for the ratio of hydrogen in molecule TR006, which is a single molecule. The label is not relevant to the ratio calculation, and grouping by la"}
+{"question_id": 327, "db_id": "toxicology", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query counts the number of atoms per molecule, but the question is about molecules that have more than 5 atoms. However, the query groups by T1.molecule_id, which is correct, but the condition COU"}
+{"question_id": 5, "db_id": "california_schools", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 11, "db_id": "california_schools", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 23, "db_id": "california_schools", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query uses the wrong column name for the difference in enrollment. The correct column names are 'Enrollment (K-12)' and 'Enrollment (Ages 5-17)'."}
+{"question_id": 32, "db_id": "california_schools", "outcome": "wrong", "says_correct": false, "confidence": 70.0, "problem": "The query is missing the WHERE clause for the ownership code 66, which is the 'County Code' column in the frpm table"}
+{"question_id": 39, "db_id": "california_schools", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 40, "db_id": "california_schools", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 46, "db_id": "california_schools", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 47, "db_id": "california_schools", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The query is using STRFTIME('%Y', OpenDate) = '1980' which is not correct. The correct condition is STRFTIME('%Y', OpenDate) = '1980' AND STRFTIME('%m', OpenDate) = '01' AND STRFTIME('%d', OpenDate) ="}
+{"question_id": 48, "db_id": "california_schools", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query counts merged schools in Orange County, but the question asks for the ratio of merged Unified School District schools to merged Elementary School District schools. The query is missing the c"}
+{"question_id": 62, "db_id": "california_schools", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is missing the condition that the percent (%) eligible free is for grades 1 through 12, and the query is using the wrong column name"}
+{"question_id": 85, "db_id": "california_schools", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is missing the condition that the school is administered by an administrator whose first name is Alusine. The query uses the correct join and filter, but the condition is not properly applie"}
+{"question_id": 87, "db_id": "california_schools", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is missing the condition that the school type is public intermediate/middle school or unified school"}

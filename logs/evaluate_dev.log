@@ -11,3 +11,109 @@
 2026-11-18 00:12:43     scripts/extract_features.py --split dev --sources baseline_a -> ok in 0.1 min
 2026-11-18 00:12:44     scripts/fit_abstention.py --source baseline_a -> ok in 0.0 min
 2026-11-18 00:12:44   qwen3-4b-a, fixed key (files *_a_fix_dev*)
+2026-11-18 00:39:46 qwen3-4b-a: start
+2026-11-18 00:39:46   qwen3-4b-a, original key (files *_a_dev*)
+2026-11-18 00:39:46     scripts/run_baseline.py --split dev -> ok in 0.0 min
+2026-11-18 00:39:46     scripts/run_samples.py --split dev -> ok in 0.0 min
+2026-11-18 00:39:47     scripts/run_judge.py --source baseline_a --split dev -> ok in 0.0 min
+2026-11-18 00:39:47     scripts/extract_features.py --split dev --sources baseline_a -> ok in 0.0 min
+2026-11-18 00:39:47     scripts/fit_abstention.py --source baseline_a -> ok in 0.0 min
+2026-11-18 00:39:47   qwen3-4b-a, fixed key (files *_a_fix_dev*)
+2026-11-18 00:39:47     stored answers carried over to the corrected key (unchanged text only)
+2026-11-18 00:44:02     scripts/run_baseline.py --split dev -> ok in 4.2 min
+2026-11-18 01:03:52     scripts/run_samples.py --split dev -> ok in 19.8 min
+2026-11-18 01:06:24     scripts/run_judge.py --source baseline_a_fix --split dev -> ok in 2.5 min
+2026-11-18 01:06:32     scripts/extract_features.py --split dev --sources baseline_a_fix -> ok in 0.1 min
+2026-11-18 01:06:32     scripts/fit_abstention.py --source baseline_a_fix -> ok in 0.0 min
+2026-11-18 01:06:32 qwen3-4b-a: done in 0.45 h
+2026-11-18 01:06:32 qwen3-4b-c1: start
+2026-11-18 01:06:32   qwen3-4b-c1, original key (files *_c1_dev*)
+2026-11-18 01:23:17     scripts/run_baseline.py --split dev -> ok in 16.8 min
+2026-11-18 02:39:23     scripts/run_samples.py --split dev -> ok in 76.1 min
+2026-11-18 02:54:54     scripts/run_judge.py --source baseline_c1 --split dev -> ok in 15.5 min
+2026-11-18 02:55:01     scripts/extract_features.py --split dev --sources baseline_c1 -> ok in 0.1 min
+2026-11-18 02:55:01     scripts/fit_abstention.py --source baseline_c1 -> ok in 0.0 min
+2026-11-18 02:55:01   qwen3-4b-c1, fixed key (files *_c1_fix_dev*)
+2026-11-18 02:57:12     stored answers carried over to the corrected key (unchanged text only)
+2026-11-18 03:02:05     scripts/run_baseline.py --split dev -> ok in 4.9 min
+2026-11-18 03:24:39     scripts/run_samples.py --split dev -> ok in 22.6 min
+2026-11-18 03:31:33     scripts/run_judge.py --source baseline_c1_fix --split dev -> ok in 6.9 min
+2026-11-18 03:31:42     scripts/extract_features.py --split dev --sources baseline_c1_fix -> ok in 0.1 min
+2026-11-18 03:31:42     scripts/fit_abstention.py --source baseline_c1_fix -> ok in 0.0 min
+2026-11-18 03:31:42 qwen3-4b-c1: done in 2.42 h
+2026-11-18 03:31:42 qwen3-4b-b1: start
+2026-11-18 03:31:42   qwen3-4b-b1, original key (files *_b1_dev*)
+2026-11-18 03:47:53     scripts/run_baseline.py --split dev -> ok in 16.2 min
+2026-11-18 05:00:01     scripts/run_samples.py --split dev -> ok in 72.1 min
+2026-11-18 05:13:20     scripts/run_judge.py --source baseline_b1 --split dev -> ok in 13.3 min
+2026-11-18 05:13:27     scripts/extract_features.py --split dev --sources baseline_b1 -> ok in 0.1 min
+2026-11-18 05:13:28     scripts/fit_abstention.py --source baseline_b1 -> ok in 0.0 min
+2026-11-18 05:13:28   qwen3-4b-b1, fixed key (files *_b1_fix_dev*)
+2026-11-18 05:16:03     stored answers carried over to the corrected key (unchanged text only)
+2026-11-18 05:20:10     scripts/run_baseline.py --split dev -> ok in 4.1 min
+2026-11-18 05:40:13     scripts/run_samples.py --split dev -> ok in 20.1 min
+2026-11-18 05:45:04     scripts/run_judge.py --source baseline_b1_fix --split dev -> ok in 4.8 min
+2026-11-18 05:45:12     scripts/extract_features.py --split dev --sources baseline_b1_fix -> ok in 0.1 min
+2026-11-18 05:45:12     scripts/fit_abstention.py --source baseline_b1_fix -> ok in 0.0 min
+2026-11-18 05:45:12 qwen3-4b-b1: done in 2.23 h
+2026-11-18 05:45:12 qwen3-4b-c2: start
+2026-11-18 05:45:12   qwen3-4b-c2, original key (files *_c2_dev*)
+2026-11-18 06:01:46     scripts/run_baseline.py --split dev -> ok in 16.6 min
+2026-11-18 07:16:18     scripts/run_samples.py --split dev -> ok in 74.5 min
+2026-11-18 07:28:05     scripts/run_judge.py --source baseline_c2 --split dev -> ok in 11.8 min
+2026-11-18 07:28:13     scripts/extract_features.py --split dev --sources baseline_c2 -> ok in 0.1 min
+2026-11-18 07:28:13     scripts/fit_abstention.py --source baseline_c2 -> ok in 0.0 min
+2026-11-18 07:28:13   qwen3-4b-c2, fixed key (files *_c2_fix_dev*)
+2026-11-18 07:30:22     stored answers carried over to the corrected key (unchanged text only)
+2026-11-18 07:34:42     scripts/run_baseline.py --split dev -> ok in 4.3 min
+2026-11-18 07:58:10     scripts/run_samples.py --split dev -> ok in 23.5 min
+2026-11-18 08:01:44     scripts/run_judge.py --source baseline_c2_fix --split dev -> ok in 3.6 min
+2026-11-18 08:01:52     scripts/extract_features.py --split dev --sources baseline_c2_fix -> ok in 0.1 min
+2026-11-18 08:01:53     scripts/fit_abstention.py --source baseline_c2_fix -> ok in 0.0 min
+2026-11-18 08:01:53 qwen3-4b-c2: done in 2.28 h
+2026-11-18 08:01:53 qwen3-4b-b2: start
+2026-11-18 08:01:53   qwen3-4b-b2, original key (files *_b2_dev*)
+2026-11-18 08:17:54     scripts/run_baseline.py --split dev -> ok in 16.0 min
+2026-11-18 09:29:31     scripts/run_samples.py --split dev -> ok in 71.6 min
+2026-11-18 09:41:29     scripts/run_judge.py --source baseline_b2 --split dev -> ok in 12.0 min
+2026-11-18 09:41:37     scripts/extract_features.py --split dev --sources baseline_b2 -> ok in 0.1 min
+2026-11-18 09:41:37     scripts/fit_abstention.py --source baseline_b2 -> ok in 0.0 min
+2026-11-18 09:41:37   qwen3-4b-b2, fixed key (files *_b2_fix_dev*)
+2026-11-18 09:43:41     stored answers carried over to the corrected key (unchanged text only)
+2026-11-18 09:47:48     scripts/run_baseline.py --split dev -> ok in 4.1 min
+2026-11-18 10:07:53     scripts/run_samples.py --split dev -> ok in 20.1 min
+2026-11-18 10:11:34     scripts/run_judge.py --source baseline_b2_fix --split dev -> ok in 3.7 min
+2026-11-18 10:11:41     scripts/extract_features.py --split dev --sources baseline_b2_fix -> ok in 0.1 min
+2026-11-18 10:11:42     scripts/fit_abstention.py --source baseline_b2_fix -> ok in 0.0 min
+2026-11-18 10:11:42 qwen3-4b-b2: done in 2.16 h
+2026-11-18 10:11:42 qwen3-4b-c3: start
+2026-11-18 10:11:42   qwen3-4b-c3, original key (files *_c3_dev*)
+2026-11-18 10:28:18     scripts/run_baseline.py --split dev -> ok in 16.6 min
+2026-11-18 11:43:40     scripts/run_samples.py --split dev -> ok in 75.4 min
+2026-11-18 11:55:15     scripts/run_judge.py --source baseline_c3 --split dev -> ok in 11.6 min
+2026-11-18 11:55:23     scripts/extract_features.py --split dev --sources baseline_c3 -> ok in 0.1 min
+2026-11-18 11:55:23     scripts/fit_abstention.py --source baseline_c3 -> ok in 0.0 min
+2026-11-18 11:55:23   qwen3-4b-c3, fixed key (files *_c3_fix_dev*)
+2026-11-18 11:57:58     stored answers carried over to the corrected key (unchanged text only)
+2026-11-18 12:02:20     scripts/run_baseline.py --split dev -> ok in 4.4 min
+2026-11-18 12:24:04     scripts/run_samples.py --split dev -> ok in 21.7 min
+2026-11-18 12:27:12     scripts/run_judge.py --source baseline_c3_fix --split dev -> ok in 3.1 min
+2026-11-18 12:27:21     scripts/extract_features.py --split dev --sources baseline_c3_fix -> ok in 0.1 min
+2026-11-18 12:27:21     scripts/fit_abstention.py --source baseline_c3_fix -> ok in 0.0 min
+2026-11-18 12:27:21 qwen3-4b-c3: done in 2.26 h
+2026-11-18 12:27:21 qwen3-4b-b3: start
+2026-11-18 12:27:21   qwen3-4b-b3, original key (files *_b3_dev*)
+2026-11-18 12:43:28     scripts/run_baseline.py --split dev -> ok in 16.1 min
+2026-11-18 13:58:58     scripts/run_samples.py --split dev -> ok in 75.5 min
+2026-11-18 14:10:15     scripts/run_judge.py --source baseline_b3 --split dev -> ok in 11.3 min
+2026-11-18 14:10:30     scripts/extract_features.py --split dev --sources baseline_b3 -> ok in 0.2 min
+2026-11-18 14:10:30     scripts/fit_abstention.py --source baseline_b3 -> ok in 0.0 min
+2026-11-18 14:10:30   qwen3-4b-b3, fixed key (files *_b3_fix_dev*)
+2026-11-18 14:15:33     stored answers carried over to the corrected key (unchanged text only)
+2026-11-18 14:19:53     scripts/run_baseline.py --split dev -> ok in 4.3 min
+2026-11-18 14:40:50     scripts/run_samples.py --split dev -> ok in 20.9 min
+2026-11-18 14:44:38     scripts/run_judge.py --source baseline_b3_fix --split dev -> ok in 3.8 min
+2026-11-18 14:44:53     scripts/extract_features.py --split dev --sources baseline_b3_fix -> ok in 0.3 min
+2026-11-18 14:44:54     scripts/fit_abstention.py --source baseline_b3_fix -> ok in 0.0 min
+2026-11-18 14:44:54 qwen3-4b-b3: done in 2.29 h
+2026-11-18 14:44:54 all models finished
