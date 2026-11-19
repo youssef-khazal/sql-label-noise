@@ -42,6 +42,27 @@ def step(split: str, env: dict, *args: str) -> None:
         raise RuntimeError(args)
 
 
+def carry_over_agent(tag: str) -> None:
+    """prepare_fixed.py (unchanged) for the agent's answers only."""
+    sys.path.insert(0, str(H / "scripts"))
+    sys.path.insert(0, str(H / "src"))
+    import prepare_fixed
+    prepare_fixed.ANSWERS = [(f"agent2{tag}", f"agent2{tag}_fix", True)]
+    prepare_fixed.SAMPLES = []
+    prepare_fixed.JUDGES = []
+    prepare_fixed.main()
+
+
+def evaluate_agent(model: str, tag: str, split: str) -> None:
+    """Agent version 2 of the previous project (secondary measure, plan section 4), both keys."""
+    for key in ("original", "fixed"):
+        env = dict(os.environ, SQLAGENT_MODEL=model, SQLAGENT_TAG=tag, SQLAGENT_DATA=key)
+        log(split, f"  {model}, agent v2, {key} key")
+        if key == "fixed":
+            carry_over_agent(tag)
+        step(split, env, "scripts/run_agent.py", "--version", "2", "--split", split)
+
+
 def carry_over(tag: str) -> None:
     """The harness's prepare_fixed.py with this model's run names (code unchanged) for answers and
     attempts. Its judge step maps judge files to answer files through a fixed dictionary of the previous
@@ -103,6 +124,7 @@ def main() -> None:
     ap.add_argument("--split", required=True, choices=["dev", "test"])
     ap.add_argument("--ollama", help="evaluate this Ollama model instead of run names")
     ap.add_argument("--tag", help="with --ollama: tag for the result files")
+    ap.add_argument("--agent", action="store_true", help="run agent version 2 instead of the one-shot pipeline")
     ap.add_argument("runs", nargs="*")
     a = ap.parse_args()
     (ROOT / "logs").mkdir(exist_ok=True)
@@ -111,7 +133,7 @@ def main() -> None:
         t = time.time()
         log(a.split, f"{model}: start")
         try:
-            evaluate(model, tag, a.split)
+            (evaluate_agent if a.agent else evaluate)(model, tag, a.split)
             log(a.split, f"{model}: done in {(time.time() - t) / 3600:.2f} h")
         except Exception as e:  # noqa: BLE001  (one model's failure must not stop the others)
             log(a.split, f"{model}: STOPPED ({type(e).__name__}: {str(e)[:200]}); the next model starts")

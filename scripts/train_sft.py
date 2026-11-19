@@ -37,12 +37,14 @@ def main() -> None:
     ap.add_argument("--seed", type=int, default=3407)
     ap.add_argument("--splits", default="train", help="BIRD-Platinum splits to train on (the plan keeps 'val' out)")
     ap.add_argument("--no-heldout", action="store_true", help="skip the loss on held-out questions")
+    ap.add_argument("--save-steps", type=int, default=0,
+                    help="save a checkpoint every N steps and resume from the last one if the run is restarted (0 = off)")
     ap.add_argument("--longest-first", action="store_true", help="memory test: put the longest examples first, no shuffling")
     ap.add_argument("--count-only", action="store_true", help="only count tokens, no training")
     a = ap.parse_args()
 
     (ROOT / "logs").mkdir(exist_ok=True)
-    log_f = open(ROOT / "logs" / f"{a.run}.log", "w", encoding="utf-8")
+    log_f = open(ROOT / "logs" / f"{a.run}.log", "a", encoding="utf-8")  # append: a resumed run keeps its history
 
     def log(msg: str) -> None:
         print(msg, flush=True)
@@ -126,7 +128,7 @@ def main() -> None:
         output_dir=str(out_dir), per_device_train_batch_size=a.batch, gradient_accumulation_steps=a.accum,
         num_train_epochs=a.epochs, max_steps=a.max_steps, learning_rate=a.lr, lr_scheduler_type="cosine",
         warmup_steps=0.05, optim="adamw_8bit", weight_decay=0.0, bf16=True, logging_steps=5,
-        save_strategy="no", seed=a.seed,
+        save_strategy="steps" if a.save_steps else "no", save_steps=a.save_steps or 500, save_total_limit=1, seed=a.seed,
         eval_strategy="epoch" if heldout else "no", eval_on_start=bool(heldout), per_device_eval_batch_size=1, prediction_loss_only=True, data_seed=a.seed, report_to="none", dataloader_num_workers=0,
         )
     if a.longest_first:
@@ -138,7 +140,10 @@ def main() -> None:
                       callbacks=[Progress()])
     torch.cuda.reset_peak_memory_stats()
     t0 = time.time()
-    res = trainer.train()
+    resume = a.save_steps > 0 and any(out_dir.glob("checkpoint-*"))
+    if resume:
+        log("resuming from the last checkpoint in " + str(out_dir))
+    res = trainer.train(resume_from_checkpoint=resume or None)
     secs = time.time() - t0
     summary |= {"train_seconds": round(secs), "final_loss": res.training_loss,
                 "peak_gpu_gb": round(torch.cuda.max_memory_allocated() / 2**30, 2),

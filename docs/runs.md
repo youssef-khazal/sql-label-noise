@@ -70,3 +70,7 @@ harness/results/.
   (P1, P7, P8, P9) point the other way on these databases. Nothing in the plan, the predictions, the
   models or the checkers is changed because of this.
 - **18 Nov.** `scripts/run_heldout.py` written for plan section 5.4 (held-out BIRD-Platinum questions).
+- **19 Nov.** Main results judged (`docs/predictions_results.md`); statistics in `results/stats.json`.
+  Extension planned with its own predictions (`docs/extension_plan.md`), committed before its runs.
+  `train_sft.py` gains `--save-steps` (checkpoints and resume, for the 13-hour D run); its log is now
+  appended to, so a resumed run keeps its history.
