@@ -1,1 +1,2 @@
 2026-11-18 00:31 A: training-time model {'wrong': 118, 'correct': 83, 'error': 65} | Ollama {'correct': 85, 'wrong': 129, 'error': 52} | same outcome 180/266 | identical query 55/266
+2026-11-19 12:12 C1: training-time model {'correct': 110, 'wrong': 105, 'error': 51} | Ollama {'correct': 105, 'wrong': 97, 'error': 64} | same outcome 180/266 | identical query 63/266
