@@ -68,7 +68,8 @@ def one(model: str, key: str, split: str) -> dict | None:
     if split == "test" and abt.exists():
         m = json.loads(abt.read_text())
         out["auroc_checker"] = m.get("auroc")
-        out["checker_20pct_wrong"] = m.get("at_cutoffs", {}).get("answer_20pct", {}).get("wrong_among_answered")
+        out["checker_20pct_wrong"] = m.get("at_frozen_cutoffs", {}).get("answer_20pct", {}).get("wrong_among_answered")
+        out["checker_20pct_answered"] = m.get("at_frozen_cutoffs", {}).get("answer_20pct", {}).get("answered")
     return out
 
 
@@ -85,13 +86,13 @@ def main() -> None:
     (ROOT / "results").mkdir(exist_ok=True)
     (ROOT / "results" / f"summary_{split}.json").write_text(json.dumps(res, indent=1), encoding="utf-8")
     cols = ["correct", "silent", "visible", "all5_agree_pct", "auroc_agreement", "auroc_verdict", "verdict_approves_pct",
-            "confidently_wrong_pct_of_silent", "auroc_checker", "checker_20pct_wrong"]
+            "confidently_wrong_pct_of_silent", "auroc_checker", "checker_20pct_wrong", "checker_20pct_answered"]
     for key in res:
         print(f"\n{split}, {key} key")
         print("model    " + " ".join(f"{c[:9]:>9}" for c in cols))
         for m, v in res[key].items():
             if v:
-                print(f"{m:8} " + " ".join(f"{v.get(c, ''):>9}" for c in cols))
+                print(f"{m:8} " + " ".join(f"{str(v.get(c, '')):>9}" for c in cols))
 
 
 if __name__ == "__main__":

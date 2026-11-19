@@ -1,0 +1,35 @@
+{
+ "model": "qwen3-4b-a",
+ "reasoning": false,
+ "split": "test",
+ "questions": 232,
+ "answered": 231,
+ "unscorable": 1,
+ "correct": 0.355,
+ "silent_errors": 0.355,
+ "visible_errors": 0.29,
+ "by_difficulty": {
+  "moderate": {
+   "wrong": 0.4132,
+   "correct": 0.3058,
+   "error": 0.281
+  },
+  "simple": {
+   "wrong": 0.339,
+   "correct": 0.5593,
+   "error": 0.1017
+  },
+  "challenging": {
+   "error": 0.5192,
+   "correct": 0.2308,
+   "wrong": 0.2308,
+   "unscorable": 0.0192
+  }
+ },
+ "median_seconds": 3.1,
+ "vs_main_baseline": {
+  "main_correct": 0.3853,
+  "fixed": 30,
+  "broken": 37
+ }
+}
