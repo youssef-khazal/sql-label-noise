@@ -23,3 +23,6 @@
 2026-11-17 18:14:57 B3: GGUF Q4_K_M written in 68 s (llama.cpp b12466)
 2026-11-17 18:15:03 B3: ollama create qwen3-4b-b3 done in 6 s
 2026-11-17 18:15:03 ollama list saved to logs/ollama_list.txt
+2026-11-19 23:53:49 omnisql: downloaded seeklhy/OmniSQL-7B
+2026-11-19 23:56:09 omnisql: GGUF Q4_K_M written in 139 s (llama.cpp b12466)
+2026-11-19 23:56:19 omnisql: ollama create omnisql-7b done

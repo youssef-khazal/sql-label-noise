@@ -74,3 +74,10 @@ harness/results/.
   Extension planned with its own predictions (`docs/extension_plan.md`), committed before its runs.
   `train_sft.py` gains `--save-steps` (checkpoints and resume, for the 13-hour D run); its log is now
   appended to, so a resumed run keeps its history.
+- **19-22 Nov.** D1 trained (`logs/D1.log`): 8,580 examples, 1,074 steps, 12.4 h of training, peak GPU
+  5.2 GB; held-out loss at the end 0.113 against original answers, 0.393 against corrected ones (B: 0.149 and
+  0.37). OmniSQL-7B downloaded, converted (llama.cpp b12466, Q4_K_M) and created in Ollama as `omnisql-7b`.
+- **22 Nov.** Evaluation order for the extension, run unattended in one block: D1 and OmniSQL on the
+  development databases (checkers fitted there), then on the test databases (`fit_abstention --apply` reads the
+  development checker unchanged), then the held-out check of D1, then the agent runs. The order is visible in
+  `logs/evaluate_dev.log`, `logs/evaluate_test.log` and the file times; the results are committed together.
