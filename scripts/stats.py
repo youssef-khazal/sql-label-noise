@@ -118,6 +118,11 @@ def main() -> None:
             out.append(compare([""], C_RUNS, key, splits, "C minus 8B"))
             out.append(compare([""], B_RUNS, key, splits, "B minus 8B"))
         out.append(gap_compare(splits))
+    # extension (docs/extension_plan.md): one run each, so no seed pairs
+    for key in ("fixed", "original"):
+        out.append(compare(B_RUNS, ["d1"], key, ["test"], "D minus B"))
+        out.append(compare(C_RUNS, ["d1"], key, ["test"], "D minus C"))
+        out.append(compare(C_RUNS, ["omnisql"], key, ["test"], "OmniSQL minus C"))
     (ROOT / "results" / "stats.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
     for r in out:
         if "correct" in r:

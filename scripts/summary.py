@@ -16,7 +16,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 R = ROOT / "harness" / "results"
-MODELS = ["a", "b1", "b2", "b3", "c1", "c2", "c3"]
+MODELS = ["a", "b1", "b2", "b3", "c1", "c2", "c3", "d1", "omnisql"]
 
 
 def lines(name):

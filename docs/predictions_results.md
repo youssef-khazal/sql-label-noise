@@ -35,3 +35,31 @@ fine-tuned model was evaluated), with the rule written in each prediction. Numbe
 - **P11:** the pull of the original labels is real (B reproduces the annotators' answer more often than C or
   A, and finds the corrected answer less often) but smaller than predicted. The models were given the
   corrected wording of each question, which favours the corrected answer for every model.
+
+## Extension (registered in `docs/extension_plan.md`, commit `d20f005`, before its runs)
+
+Judged 23 November 2026. Test databases; D and OmniSQL are one run each. **Held 5, failed 4.**
+
+| | Prediction | Result | Verdict |
+|---|---|---|---|
+| PD1 | Corrected key: D at least 3 points above B (46.6%) | D 54.1% (+7.5; CI 2.6 to 12.6) | **Held** |
+| PD2 | Corrected key: D's silent errors at least 2 points above C's (27.1%) | D 32.9% (+5.8; CI 0.1 to 11.3) | **Held** |
+| PD3 | Key alignment gap: D's at least B's (+1.2) | D -1.3 (52.8% original key, 54.1% corrected) | **Failed** |
+| PD4 | Held-out, references differ: D matches the original reference more often than B (31.3) | D 39 (corrected 57) | **Held** |
+| PD5 | Original key: D's visible errors at most B's (21.9%) | D 12.6% | **Held** |
+| PO1 | Corrected key: OmniSQL below C (46.8%) | OmniSQL 55.8% | **Failed** |
+| PO2 | OmniSQL's key alignment gap at least +2 | -4.7 (51.1% original, 55.8% corrected) | **Failed** |
+| PA1 | Corrected key: agent gain at least +3 for A, smaller for B1 and C1 | A +11.3 (35.5 to 46.8), C1 +8.2 (47.6 to 55.8), B1 -1.7 (48.1 to 46.3) | **Held** |
+| PA2 | Original key: agent visible errors plus no answer higher for B1 and C1 than A (16.9%) | C1 17.3%, B1 16.0% | **Failed** |
+
+What the extension adds:
+- **More noisy data (D) buys accuracy, not fewer silent errors.** D is the most accurate of the fine-tuned
+  models (54.1% corrected key) because its visible errors fall to 13%, but its silent errors (32.9%) are
+  above C's (27.1%) and B's (31.9%), and it is confident again: its verdict approves 85% of its answers and
+  22% of its silent errors are "confidently wrong" (A 24%, B and C about 4%). D also reproduces the original
+  annotators' answer on held-out questions most often of all models (39 of 153).
+- **OmniSQL-7B**, trained on 2.5 million examples, has the same profile: 55.8% correct, 10.8% visible,
+  33.3% silent, 30% of silent errors confidently wrong.
+- **C1 with the agent** is the best combination measured: 55.8% correct and 25.5% silent errors (corrected
+  key), the highest accuracy tied with OmniSQL and the fewest silent errors of any setup. B1 gains nothing
+  from the agent (-1.7 points).
