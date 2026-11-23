@@ -1,0 +1,21 @@
+{
+ "model": "qwen3-4b-b1",
+ "reasoning": false,
+ "split": "test",
+ "questions": 232,
+ "answered": 231,
+ "unscorable": 1,
+ "correct": 0.4459,
+ "silent_errors": 0.3939,
+ "visible_errors": 0.1082,
+ "no_answer": 0.0519,
+ "mean_steps": 4.13,
+ "median_seconds": 14.1,
+ "vs_baseline": {
+  "questions": 231,
+  "baseline_correct": 0.3853,
+  "agent_correct": 0.4459,
+  "fixed_by_agent": 40,
+  "broken_by_agent": 26
+ }
+}

@@ -26,3 +26,7 @@
 2026-11-19 23:53:49 omnisql: downloaded seeklhy/OmniSQL-7B
 2026-11-19 23:56:09 omnisql: GGUF Q4_K_M written in 139 s (llama.cpp b12466)
 2026-11-19 23:56:19 omnisql: ollama create omnisql-7b done
+2026-11-22 23:01:11 D1: merged and saved in 25 s
+2026-11-22 23:02:26 D1: GGUF Q4_K_M written in 75 s (llama.cpp b12466)
+2026-11-22 23:02:32 D1: ollama create qwen3-4b-d1 done in 6 s
+2026-11-22 23:02:33 ollama list saved to logs/ollama_list.txt

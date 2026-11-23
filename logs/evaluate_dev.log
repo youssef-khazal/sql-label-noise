@@ -117,3 +117,54 @@
 2026-11-18 14:44:54     scripts/fit_abstention.py --source baseline_b3_fix -> ok in 0.0 min
 2026-11-18 14:44:54 qwen3-4b-b3: done in 2.29 h
 2026-11-18 14:44:54 all models finished
+2026-11-22 23:03:04 qwen3-4b-d1: start
+2026-11-22 23:03:04   qwen3-4b-d1, original key (files *_d1_dev*)
+2026-11-22 23:19:18     scripts/run_baseline.py --split dev -> ok in 16.2 min
+2026-11-23 00:32:25     scripts/run_samples.py --split dev -> ok in 73.1 min
+2026-11-23 00:43:25     scripts/run_judge.py --source baseline_d1 --split dev -> ok in 11.0 min
+2026-11-23 00:43:33     scripts/extract_features.py --split dev --sources baseline_d1 -> ok in 0.1 min
+2026-11-23 00:43:33     scripts/fit_abstention.py --source baseline_d1 -> ok in 0.0 min
+2026-11-23 00:43:33   qwen3-4b-d1, fixed key (files *_d1_fix_dev*)
+2026-11-23 00:45:28     stored answers carried over to the corrected key (unchanged text only)
+2026-11-23 00:49:40     scripts/run_baseline.py --split dev -> ok in 4.2 min
+2026-11-23 01:10:12     scripts/run_samples.py --split dev -> ok in 20.5 min
+2026-11-23 01:13:15     scripts/run_judge.py --source baseline_d1_fix --split dev -> ok in 3.0 min
+2026-11-23 01:13:23     scripts/extract_features.py --split dev --sources baseline_d1_fix -> ok in 0.1 min
+2026-11-23 01:13:23     scripts/fit_abstention.py --source baseline_d1_fix -> ok in 0.0 min
+2026-11-23 01:13:23 qwen3-4b-d1: done in 2.17 h
+2026-11-23 01:13:23 all models finished
+2026-11-23 01:13:23 omnisql-7b: start
+2026-11-23 01:13:23   omnisql-7b, original key (files *_omnisql_dev*)
+2026-11-23 01:32:11     scripts/run_baseline.py --split dev -> ok in 18.8 min
+2026-11-23 02:56:51     scripts/run_samples.py --split dev -> ok in 84.7 min
+2026-11-23 03:09:39     scripts/run_judge.py --source baseline_omnisql --split dev -> ok in 12.8 min
+2026-11-23 03:09:48     scripts/extract_features.py --split dev --sources baseline_omnisql -> ok in 0.2 min
+2026-11-23 03:09:49     scripts/fit_abstention.py --source baseline_omnisql -> ok in 0.0 min
+2026-11-23 03:09:49   omnisql-7b, fixed key (files *_omnisql_fix_dev*)
+2026-11-23 03:11:50     stored answers carried over to the corrected key (unchanged text only)
+2026-11-23 03:16:50     scripts/run_baseline.py --split dev -> ok in 5.0 min
+2026-11-23 03:41:20     scripts/run_samples.py --split dev -> ok in 24.5 min
+2026-11-23 03:44:37     scripts/run_judge.py --source baseline_omnisql_fix --split dev -> ok in 3.3 min
+2026-11-23 03:44:46     scripts/extract_features.py --split dev --sources baseline_omnisql_fix -> ok in 0.2 min
+2026-11-23 03:44:47     scripts/fit_abstention.py --source baseline_omnisql_fix -> ok in 0.0 min
+2026-11-23 03:44:47 omnisql-7b: done in 2.52 h
+2026-11-23 03:44:47 all models finished
+2026-11-23 08:37:29 qwen3-4b-a: start
+2026-11-23 08:37:29   qwen3-4b-a, agent v2, original key
+2026-11-23 09:32:52     scripts/run_agent.py --version 2 --split dev -> ok in 55.4 min
+2026-11-23 09:32:52   qwen3-4b-a, agent v2, fixed key
+2026-11-23 09:53:46     scripts/run_agent.py --version 2 --split dev -> ok in 18.8 min
+2026-11-23 09:53:46 qwen3-4b-a: done in 1.27 h
+2026-11-23 09:53:46 qwen3-4b-c1: start
+2026-11-23 09:53:46   qwen3-4b-c1, agent v2, original key
+2026-11-23 10:51:41     scripts/run_agent.py --version 2 --split dev -> ok in 57.9 min
+2026-11-23 10:51:41   qwen3-4b-c1, agent v2, fixed key
+2026-11-23 11:10:16     scripts/run_agent.py --version 2 --split dev -> ok in 16.9 min
+2026-11-23 11:10:16 qwen3-4b-c1: done in 1.28 h
+2026-11-23 11:10:16 qwen3-4b-b1: start
+2026-11-23 11:10:16   qwen3-4b-b1, agent v2, original key
+2026-11-23 12:10:07     scripts/run_agent.py --version 2 --split dev -> ok in 59.9 min
+2026-11-23 12:10:07   qwen3-4b-b1, agent v2, fixed key
+2026-11-23 12:28:33     scripts/run_agent.py --version 2 --split dev -> ok in 16.8 min
+2026-11-23 12:28:33 qwen3-4b-b1: done in 1.30 h
+2026-11-23 12:28:33 all models finished

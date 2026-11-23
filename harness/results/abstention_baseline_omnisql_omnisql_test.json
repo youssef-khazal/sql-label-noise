@@ -1,0 +1,35 @@
+{
+ "source": "baseline_omnisql",
+ "model_fitted_on": "baseline_omnisql",
+ "split": "test",
+ "questions": 232,
+ "answers_that_ran": 206,
+ "wrong_among_all_that_ran": 0.427,
+ "auroc": 0.765,
+ "at_frozen_cutoffs": {
+  "answer_20pct": {
+   "cutoff": 0.8304,
+   "answered": 0.246,
+   "wrong_among_answered": 0.246,
+   "n": 57
+  },
+  "answer_30pct": {
+   "cutoff": 0.7509,
+   "answered": 0.397,
+   "wrong_among_answered": 0.228,
+   "n": 92
+  },
+  "answer_40pct": {
+   "cutoff": 0.6683,
+   "answered": 0.483,
+   "wrong_among_answered": 0.232,
+   "n": 112
+  },
+  "answer_50pct": {
+   "cutoff": 0.5058,
+   "answered": 0.616,
+   "wrong_among_answered": 0.28,
+   "n": 143
+  }
+ }
+}

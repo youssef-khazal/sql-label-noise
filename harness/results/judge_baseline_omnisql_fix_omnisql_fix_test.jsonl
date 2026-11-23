@@ -1,0 +1,206 @@
+{"question_id": 1149, "db_id": "thrombosis_prediction", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query does not correctly calculate the percentage difference between in-patients and outpatients who are male. It only calculates the ratio of in-patients to outpatients among males without consid", "carried_over": true}
+{"question_id": 1150, "db_id": "thrombosis_prediction", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1153, "db_id": "thrombosis_prediction", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1155, "db_id": "thrombosis_prediction", "outcome": "correct", "says_correct": false, "confidence": 85.0, "problem": "The reference solution incorrectly uses a string comparison for the LDH value instead of an integer comparison. The question specifies that LDH beyond normal range refers to LDH > '500', but since LDH", "carried_over": true}
+{"question_id": 1156, "db_id": "thrombosis_prediction", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1157, "db_id": "thrombosis_prediction", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1162, "db_id": "thrombosis_prediction", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1164, "db_id": "thrombosis_prediction", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1169, "db_id": "thrombosis_prediction", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query does not correctly calculate the ratio of male to female patients with abnormal uric acid counts. It incorrectly filters for specific UA values instead of counting all patients meeting the c", "carried_over": true}
+{"question_id": 1179, "db_id": "thrombosis_prediction", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1187, "db_id": "thrombosis_prediction", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1195, "db_id": "thrombosis_prediction", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1208, "db_id": "thrombosis_prediction", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1209, "db_id": "thrombosis_prediction", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1220, "db_id": "thrombosis_prediction", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1225, "db_id": "thrombosis_prediction", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1229, "db_id": "thrombosis_prediction", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1231, "db_id": "thrombosis_prediction", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1235, "db_id": "thrombosis_prediction", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1238, "db_id": "thrombosis_prediction", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1242, "db_id": "thrombosis_prediction", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1251, "db_id": "thrombosis_prediction", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1252, "db_id": "thrombosis_prediction", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1255, "db_id": "thrombosis_prediction", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1256, "db_id": "thrombosis_prediction", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1257, "db_id": "thrombosis_prediction", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1265, "db_id": "thrombosis_prediction", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1281, "db_id": "thrombosis_prediction", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1025, "db_id": "european_football_2", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1028, "db_id": "european_football_2", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1029, "db_id": "european_football_2", "outcome": "correct", "says_correct": false, "confidence": 85.0, "problem": "The query does not return the top 4 teams with the highest buildUpPlaySpeed. It only returns the maximum value of buildUpPlaySpeed for each team.", "carried_over": true}
+{"question_id": 1030, "db_id": "european_football_2", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1031, "db_id": "european_football_2", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The query calculates the age at present for players with a sprint speed of no less than 97 between 2013 and 2015. However, it does not account for leap years in its age calculation and assumes that th", "carried_over": true}
+{"question_id": 1032, "db_id": "european_football_2", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1035, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1036, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1039, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1040, "db_id": "european_football_2", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1042, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1044, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1048, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1057, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1068, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1076, "db_id": "european_football_2", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1078, "db_id": "european_football_2", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query does not correctly identify the older player between Aaron Lennon and Abdelaziz Barrada. It selects all players with the earliest birthday among those two names, which could include more tha", "carried_over": true}
+{"question_id": 1079, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1080, "db_id": "european_football_2", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1088, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1096, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1098, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1102, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1103, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1105, "db_id": "european_football_2", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1107, "db_id": "european_football_2", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1110, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1113, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1114, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1116, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1122, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1124, "db_id": "european_football_2", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The query does not consider the context of 'when their mates were doing attack moves'. It only filters players with an attacking work rate set to 'high', without comparing it against other players' ac", "carried_over": true}
+{"question_id": 1130, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1136, "db_id": "european_football_2", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1139, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1145, "db_id": "european_football_2", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1146, "db_id": "european_football_2", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The query does not ensure that the away team with the maximum goals is selected. It only finds the maximum number of goals scored by any away team and returns the name of the first team that matches t", "carried_over": true}
+{"question_id": 1147, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 717, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 719, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 723, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 724, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 726, "db_id": "superhero", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 730, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 732, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 733, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 736, "db_id": "superhero", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 737, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": "", "carried_over": true}
+{"question_id": 738, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 739, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 740, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 743, "db_id": "superhero", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 745, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": "", "carried_over": true}
+{"question_id": 747, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": "", "carried_over": true}
+{"question_id": 750, "db_id": "superhero", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 753, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 758, "db_id": "superhero", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query does not correctly filter for human superheroes. The reference solution uses a subquery to find the race_id corresponding to 'human', but it should directly join with the 'race' table and fi", "carried_over": true}
+{"question_id": 760, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 761, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 764, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 765, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 769, "db_id": "superhero", "outcome": "wrong", "says_correct": false, "confidence": 85.0, "problem": "The reference solution incorrectly joins the 'publisher' table with the 'superhero' table using a subquery instead of a direct join. This can lead to incorrect results if there are multiple publishers", "carried_over": true}
+{"question_id": 772, "db_id": "superhero", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 773, "db_id": "superhero", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 775, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 779, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 781, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 782, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 785, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 786, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 790, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": "", "carried_over": true}
+{"question_id": 791, "db_id": "superhero", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": "", "carried_over": true}
+{"question_id": 792, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 794, "db_id": "superhero", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 796, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 797, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 798, "db_id": "superhero", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 800, "db_id": "superhero", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 806, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 819, "db_id": "superhero", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The query does not correctly calculate the difference between superheroes with blue eyes and no eye color. It also incorrectly filters for weight_kg = 0 OR T1.weight_kg IS NULL, which is not aligned w", "carried_over": true}
+{"question_id": 822, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 824, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 825, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 829, "db_id": "superhero", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 531, "db_id": "codebase_community", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 532, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 539, "db_id": "codebase_community", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 537, "db_id": "codebase_community", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 544, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 547, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 549, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 555, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 557, "db_id": "codebase_community", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 563, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 567, "db_id": "codebase_community", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 568, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 571, "db_id": "codebase_community", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query does not correctly calculate the ratio of posts to votes for user No.24. It incorrectly joins on both `p.OwnerUserId = 24` and `v.UserId = 24`, which would only count votes that are also pos", "carried_over": true}
+{"question_id": 572, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": "", "carried_over": true}
+{"question_id": 573, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 576, "db_id": "codebase_community", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 578, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 581, "db_id": "codebase_community", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 586, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 587, "db_id": "codebase_community", "outcome": "wrong", "says_correct": false, "confidence": 75.0, "problem": "The query calculates the average view count for posts tagged as 'humor' but incorrectly partitions by a boolean condition rather than grouping by post ID. It also includes unnecessary columns and join", "carried_over": true}
+{"question_id": 598, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 629, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 633, "db_id": "codebase_community", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 639, "db_id": "codebase_community", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query does not filter posts by the 'Community' user and incorrectly joins the `posts` table with the `tags` table based on a LIKE condition that may not be accurate for tag matching. Additionally,", "carried_over": true}
+{"question_id": 640, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 665, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 669, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 671, "db_id": "codebase_community", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 678, "db_id": "codebase_community", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 685, "db_id": "codebase_community", "outcome": "wrong", "says_correct": false, "confidence": 85.0, "problem": "The query incorrectly uses the 'Title' column for filtering instead of the 'Body' column as per the question. The question specifies that the post is identified by its body text, not its title.", "carried_over": true}
+{"question_id": 687, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 694, "db_id": "codebase_community", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 704, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": "", "carried_over": true}
+{"question_id": 705, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 707, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 710, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 89, "db_id": "financial", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 92, "db_id": "financial", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 93, "db_id": "financial", "outcome": "correct", "says_correct": false, "confidence": 85.0, "problem": "The query incorrectly uses A11 for average salary. The question asks for the average salary of individual customers, not the district's average salary.", "carried_over": true}
+{"question_id": 98, "db_id": "financial", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query does not correctly answer the question. It lists only one account with the lowest approved amount in 1997 and a weekly issuance statement, but it should list all such accounts that have the ", "carried_over": true}
+{"question_id": 99, "db_id": "financial", "outcome": "wrong", "says_correct": false, "confidence": 85.0, "problem": "The query does not correctly answer the question. It lists only one account with the highest approved amount among those who have a loan validity more than 12 months and an account opening date in 199", "carried_over": true}
+{"question_id": 100, "db_id": "financial", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 112, "db_id": "financial", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 115, "db_id": "financial", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 116, "db_id": "financial", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 117, "db_id": "financial", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 136, "db_id": "financial", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 137, "db_id": "financial", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 138, "db_id": "financial", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 149, "db_id": "financial", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 186, "db_id": "financial", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 192, "db_id": "financial", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 194, "db_id": "financial", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": "", "carried_over": true}
+{"question_id": 1152, "db_id": "thrombosis_prediction", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": ""}
+{"question_id": 1166, "db_id": "thrombosis_prediction", "outcome": "wrong", "says_correct": false, "confidence": 85.0, "problem": "The query incorrectly identifies the youngest patient by using MAX(Birthday), which should be MIN(Birthday) to find the youngest. Additionally, it limits the result to one row, but there could be mult"}
+{"question_id": 1171, "db_id": "thrombosis_prediction", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": ""}
+{"question_id": 1185, "db_id": "thrombosis_prediction", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query does not correctly calculate the decrease rate for total cholesterol from November to December in 1981. It sums up the total cholesterol values for each month and then calculates the ratio, "}
+{"question_id": 1198, "db_id": "thrombosis_prediction", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": ""}
+{"question_id": 1201, "db_id": "thrombosis_prediction", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": ""}
+{"question_id": 1205, "db_id": "thrombosis_prediction", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": ""}
+{"question_id": 1239, "db_id": "thrombosis_prediction", "outcome": "correct", "says_correct": false, "confidence": 85.0, "problem": "The query incorrectly filters for HCT >= 52 instead of HCT > 52. Additionally, the reference solution does not explicitly state that the age should be calculated correctly based on the current date an"}
+{"question_id": 1241, "db_id": "thrombosis_prediction", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": ""}
+{"question_id": 1243, "db_id": "thrombosis_prediction", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": ""}
+{"question_id": 1247, "db_id": "thrombosis_prediction", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": ""}
+{"question_id": 1275, "db_id": "thrombosis_prediction", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": ""}
+{"question_id": 1058, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": ""}
+{"question_id": 1091, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": ""}
+{"question_id": 1092, "db_id": "european_football_2", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": ""}
+{"question_id": 1094, "db_id": "european_football_2", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query calculates the percentage difference in overall ratings for all records where the player names match 'Ariel Borysiuk' and 'Paulin Puel', but it does not ensure that we are comparing the most"}
+{"question_id": 1133, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": ""}
+{"question_id": 1134, "db_id": "european_football_2", "outcome": "correct", "says_correct": false, "confidence": 20.0, "problem": "The query does not correctly interpret the question. The question asks for the difference between the jumping scores of attributes with id 6 and 23, but the provided solution sums up all jumping value"}
+{"question_id": 1135, "db_id": "european_football_2", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query does not correctly answer the question as it returns duplicate player_api_ids and only four rows instead of four unique player attribute IDs."}
+{"question_id": 1141, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": ""}
+{"question_id": 1144, "db_id": "european_football_2", "outcome": "wrong", "says_correct": false, "confidence": 85.0, "problem": "The query does not correctly identify the players with the heaviest weight. It only considers the player_api_id of the single heaviest player and retrieves their finishing rate and curve score. The qu"}
+{"question_id": 1148, "db_id": "european_football_2", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": ""}
+{"question_id": 751, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": ""}
+{"question_id": 766, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": ""}
+{"question_id": 788, "db_id": "superhero", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": ""}
+{"question_id": 801, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": ""}
+{"question_id": 533, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": ""}
+{"question_id": 565, "db_id": "codebase_community", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": ""}
+{"question_id": 584, "db_id": "codebase_community", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": ""}
+{"question_id": 595, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": ""}
+{"question_id": 634, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": ""}
+{"question_id": 637, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": ""}
+{"question_id": 672, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": ""}
+{"question_id": 94, "db_id": "financial", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query does not correctly identify the account number of the oldest female client. It incorrectly joins `client` and `account` on `district_id`, which is not a valid relationship between these tabl"}
+{"question_id": 95, "db_id": "financial", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query does not correctly identify the youngest client. It orders by birth_date ASC and then by average salary DESC, which means it prioritizes older clients with higher average salaries over young"}
+{"question_id": 125, "db_id": "financial", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query does not correctly join the 'loan' table with the 'district' table. The 'account_id' in the 'loan' table should be linked to the 'district_id' through the 'client' and 'disp' tables."}
+{"question_id": 128, "db_id": "financial", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": ""}
+{"question_id": 129, "db_id": "financial", "outcome": "correct", "says_correct": true, "confidence": 95.0, "problem": ""}
+{"question_id": 145, "db_id": "financial", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query does not correctly identify account holder identification numbers (account_id) based on the given criteria. It also incorrectly uses 'VYBER KARTOU' as the operation type for credit card tran"}
+{"question_id": 152, "db_id": "financial", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query does not correctly filter districts based on the number of accounts opened starting from 1997. It only checks if any account in the district was opened in or after 1997."}
+{"question_id": 169, "db_id": "financial", "outcome": "wrong", "says_correct": true, "confidence": 95.0, "problem": ""}

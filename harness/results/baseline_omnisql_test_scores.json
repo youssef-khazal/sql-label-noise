@@ -1,0 +1,35 @@
+{
+ "model": "omnisql-7b",
+ "reasoning": false,
+ "split": "test",
+ "questions": 232,
+ "answered": 231,
+ "unscorable": 1,
+ "correct": 0.5108,
+ "silent_errors": 0.381,
+ "visible_errors": 0.1082,
+ "by_difficulty": {
+  "moderate": {
+   "correct": 0.5124,
+   "error": 0.0992,
+   "wrong": 0.3884
+  },
+  "simple": {
+   "correct": 0.661,
+   "wrong": 0.3051,
+   "error": 0.0339
+  },
+  "challenging": {
+   "error": 0.2115,
+   "correct": 0.3269,
+   "wrong": 0.4423,
+   "unscorable": 0.0192
+  }
+ },
+ "median_seconds": 3.6,
+ "vs_main_baseline": {
+  "main_correct": 0.3853,
+  "fixed": 41,
+  "broken": 12
+ }
+}
