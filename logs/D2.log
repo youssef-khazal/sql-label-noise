@@ -1,0 +1,13 @@
+Python 3.12.16 at C:\Users\Youssef\miniconda3\envs\sqlft\python.exe
+args {"data": "data\\train_D_bird_full.jsonl", "run": "D2", "base": "unsloth/Qwen3-4B", "max_len": 8192, "max_steps": -1, "epochs": 2.0, "lr": 0.0002, "rank": 16, "batch": 1, "accum": 16, "seed": 1, "splits": "train", "no_heldout": false, "save_steps": 50, "longest_first": false, "count_only": false}
+Python 3.12.16 at C:\Users\Youssef\miniconda3\envs\sqlft\python.exe
+args {"data": "data\\train_D_bird_full.jsonl", "run": "D2", "base": "unsloth/Qwen3-4B", "max_len": 8192, "max_steps": -1, "epochs": 2.0, "lr": 0.0002, "rank": 16, "batch": 1, "accum": 16, "seed": 1, "splits": "train", "no_heldout": false, "save_steps": 50, "longest_first": false, "count_only": false}
+held-out sets: heldout_original 374, heldout_corrected 374
+examples 8580 | tokens median 1664, 90th pct 4049, max 7823
+  longer than 2048: 3590
+  longer than 4096: 802
+  longer than 6144: 203
+  longer than 8192: 0
+  longer than 12288: 0
+dropped (> 8192): 0 {}
+first example prompt ends with: '<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{"sql": "SELECT movie_title FROM movies WHERE movie_release_year = 1945 ORDER BY movie_popularity DESC LIMIT 1"}<|im_end|>\n'

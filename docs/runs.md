@@ -81,3 +81,8 @@ harness/results/.
   development databases (checkers fitted there), then on the test databases (`fit_abstention --apply` reads the
   development checker unchanged), then the held-out check of D1, then the agent runs. The order is visible in
   `logs/evaluate_dev.log`, `logs/evaluate_test.log` and the file times; the results are committed together.
+- **23 Nov, 23:00. D2 and D3 added (seeds 1 and 2), decided after D1's test results were known.** Reason: D1
+  is one run, B's seeds differ by up to 4 points, and D's silent-error difference with C is borderline
+  (+5.8, CI 0.1 to 11.3). Planning three seeds for D from the start would have been better. PD1-PD5 stay
+  judged on D1 as registered; D2 and D3 are reported as a check of how much of D1's result is run-to-run
+  variation, not as new tests of those predictions.
