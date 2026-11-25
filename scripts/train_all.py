@@ -39,7 +39,7 @@ def main() -> None:
             log(f"{run}: adapter exists, skipped")
             continue
         cmd = [sys.executable, str(ROOT / "scripts" / "train_sft.py"), "--data", DATA[arm], "--run", run,
-               "--seed", str(SEEDS[k])]
+               "--seed", str(SEEDS[k]), "--save-steps", "50"]   # resumable after an interruption (same result)
         log(f"{run}: start (seed {SEEDS[k]})")
         t = time.time()
         code = subprocess.call(cmd, cwd=ROOT)
