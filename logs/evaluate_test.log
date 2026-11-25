@@ -188,3 +188,34 @@
 2026-11-23 16:17:02     scripts/run_agent.py --version 2 --split test -> ok in 12.5 min
 2026-11-23 16:17:02 qwen3-4b-b1: done in 1.22 h
 2026-11-23 16:17:02 all models finished
+2026-11-25 08:42:34 qwen3-4b-d2: start
+2026-11-25 08:42:34   qwen3-4b-d2, original key (files *_d2_test*)
+2026-11-25 09:00:58     scripts/run_baseline.py --split test -> ok in 18.4 min
+2026-11-25 10:10:01     scripts/run_samples.py --split test -> ok in 69.1 min
+2026-11-25 10:19:21     scripts/run_judge.py --source baseline_d2 --split test -> ok in 9.3 min
+2026-11-25 10:19:39     scripts/extract_features.py --split test --sources baseline_d2 -> ok in 0.3 min
+2026-11-25 10:19:39     scripts/fit_abstention.py --source baseline_d2 --apply -> ok in 0.0 min
+2026-11-25 10:19:39   qwen3-4b-d2, fixed key (files *_d2_fix_test*)
+2026-11-25 10:25:40     stored answers carried over to the corrected key (unchanged text only)
+2026-11-25 10:28:48     scripts/run_baseline.py --split test -> ok in 3.1 min
+2026-11-25 10:43:39     scripts/run_samples.py --split test -> ok in 14.8 min
+2026-11-25 10:46:05     scripts/run_judge.py --source baseline_d2_fix --split test -> ok in 2.4 min
+2026-11-25 10:46:12     scripts/extract_features.py --split test --sources baseline_d2_fix -> ok in 0.1 min
+2026-11-25 10:46:13     scripts/fit_abstention.py --source baseline_d2_fix --apply -> ok in 0.0 min
+2026-11-25 10:46:13 qwen3-4b-d2: done in 2.06 h
+2026-11-25 10:46:13 qwen3-4b-d3: start
+2026-11-25 10:46:13   qwen3-4b-d3, original key (files *_d3_test*)
+2026-11-25 11:04:11     scripts/run_baseline.py --split test -> ok in 18.0 min
+2026-11-25 12:11:41     scripts/run_samples.py --split test -> ok in 67.5 min
+2026-11-25 12:21:24     scripts/run_judge.py --source baseline_d3 --split test -> ok in 9.7 min
+2026-11-25 12:21:31     scripts/extract_features.py --split test --sources baseline_d3 -> ok in 0.1 min
+2026-11-25 12:21:31     scripts/fit_abstention.py --source baseline_d3 --apply -> ok in 0.0 min
+2026-11-25 12:21:31   qwen3-4b-d3, fixed key (files *_d3_fix_test*)
+2026-11-25 12:26:58     stored answers carried over to the corrected key (unchanged text only)
+2026-11-25 12:30:08     scripts/run_baseline.py --split test -> ok in 3.2 min
+2026-11-25 12:45:04     scripts/run_samples.py --split test -> ok in 14.9 min
+2026-11-25 12:47:16     scripts/run_judge.py --source baseline_d3_fix --split test -> ok in 2.2 min
+2026-11-25 12:47:23     scripts/extract_features.py --split test --sources baseline_d3_fix -> ok in 0.1 min
+2026-11-25 12:47:24     scripts/fit_abstention.py --source baseline_d3_fix --apply -> ok in 0.0 min
+2026-11-25 12:47:24 qwen3-4b-d3: done in 2.02 h
+2026-11-25 12:47:24 all models finished

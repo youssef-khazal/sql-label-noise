@@ -1,0 +1,250 @@
+Python 3.12.16 at C:\Users\Youssef\miniconda3\envs\sqlft\python.exe
+args {"data": "data\\train_D_bird_full.jsonl", "run": "D3", "base": "unsloth/Qwen3-4B", "max_len": 8192, "max_steps": -1, "epochs": 2.0, "lr": 0.0002, "rank": 16, "batch": 1, "accum": 16, "seed": 2, "splits": "train", "no_heldout": false, "save_steps": 50, "longest_first": false, "count_only": false}
+held-out sets: heldout_original 374, heldout_corrected 374
+examples 8580 | tokens median 1664, 90th pct 4049, max 7823
+  longer than 2048: 3590
+  longer than 4096: 802
+  longer than 6144: 203
+  longer than 8192: 0
+  longer than 12288: 0
+dropped (> 8192): 0 {}
+first example prompt ends with: '<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{"sql": "SELECT movie_title FROM movies WHERE movie_release_year = 1945 ORDER BY movie_popularity DESC LIMIT 1"}<|im_end|>\n'
+step 0/1074 {"eval_heldout_original_loss": 1.31332, "eval_heldout_original_runtime": 245.8586, "eval_heldout_original_samples_per_second": 1.521, "eval_heldout_original_steps_per_second": 1.521, "epoch": 0} | peak GPU 4.11 GB | 247 s
+step 0/1074 {"eval_heldout_corrected_loss": 1.27146, "eval_heldout_corrected_runtime": 244.583, "eval_heldout_corrected_samples_per_second": 1.529, "eval_heldout_corrected_steps_per_second": 1.529, "epoch": 0} | peak GPU 4.12 GB | 492 s
+step 5/1074 {"loss": 1.28011, "grad_norm": 2.0506, "learning_rate": 1e-05, "epoch": 0.00932} | peak GPU 5.18 GB | 833 s
+step 10/1074 {"loss": 1.02825, "grad_norm": 1.58025, "learning_rate": 3e-05, "epoch": 0.01865} | peak GPU 5.18 GB | 1008 s
+step 15/1074 {"loss": 0.69923, "grad_norm": 0.95019, "learning_rate": 5e-05, "epoch": 0.02797} | peak GPU 5.18 GB | 1221 s
+step 20/1074 {"loss": 0.43807, "grad_norm": 0.48619, "learning_rate": 7e-05, "epoch": 0.0373} | peak GPU 5.18 GB | 1424 s
+step 25/1074 {"loss": 0.35831, "grad_norm": 0.35687, "learning_rate": 9e-05, "epoch": 0.04662} | peak GPU 5.18 GB | 1645 s
+step 30/1074 {"loss": 0.30891, "grad_norm": 0.26708, "learning_rate": 0.00011, "epoch": 0.05594} | peak GPU 5.18 GB | 1850 s
+step 35/1074 {"loss": 0.25031, "grad_norm": 0.31, "learning_rate": 0.00013, "epoch": 0.06527} | peak GPU 5.20 GB | 2059 s
+step 40/1074 {"loss": 0.27257, "grad_norm": 0.25029, "learning_rate": 0.00014, "epoch": 0.07459} | peak GPU 5.20 GB | 2260 s
+step 45/1074 {"loss": 0.20351, "grad_norm": 0.24275, "learning_rate": 0.00016, "epoch": 0.08392} | peak GPU 5.20 GB | 2462 s
+step 50/1074 {"loss": 0.20239, "grad_norm": 0.19874, "learning_rate": 0.00018, "epoch": 0.09324} | peak GPU 5.20 GB | 2680 s
+step 55/1074 {"loss": 0.20121, "grad_norm": 0.24114, "learning_rate": 0.0002, "epoch": 0.10256} | peak GPU 5.20 GB | 2886 s
+step 60/1074 {"loss": 0.18116, "grad_norm": 0.24414, "learning_rate": 0.0002, "epoch": 0.11189} | peak GPU 5.20 GB | 3075 s
+step 65/1074 {"loss": 0.2098, "grad_norm": 0.27151, "learning_rate": 0.0002, "epoch": 0.12121} | peak GPU 5.22 GB | 3281 s
+step 70/1074 {"loss": 0.17122, "grad_norm": 0.26164, "learning_rate": 0.0002, "epoch": 0.13054} | peak GPU 5.22 GB | 3489 s
+step 75/1074 {"loss": 0.18713, "grad_norm": 0.22089, "learning_rate": 0.0002, "epoch": 0.13986} | peak GPU 5.22 GB | 3712 s
+step 80/1074 {"loss": 0.20138, "grad_norm": 0.2907, "learning_rate": 0.0002, "epoch": 0.14918} | peak GPU 5.22 GB | 3911 s
+step 85/1074 {"loss": 0.16807, "grad_norm": 0.2995, "learning_rate": 0.0002, "epoch": 0.15851} | peak GPU 5.22 GB | 4097 s
+step 90/1074 {"loss": 0.1983, "grad_norm": 0.37048, "learning_rate": 0.0002, "epoch": 0.16783} | peak GPU 5.22 GB | 4265 s
+step 95/1074 {"loss": 0.1955, "grad_norm": 0.27984, "learning_rate": 0.0002, "epoch": 0.17716} | peak GPU 5.22 GB | 4494 s
+step 100/1074 {"loss": 0.15979, "grad_norm": 0.22198, "learning_rate": 0.0002, "epoch": 0.18648} | peak GPU 5.22 GB | 4715 s
+step 105/1074 {"loss": 0.17572, "grad_norm": 0.32482, "learning_rate": 0.0002, "epoch": 0.1958} | peak GPU 5.22 GB | 4932 s
+step 110/1074 {"loss": 0.16106, "grad_norm": 0.2914, "learning_rate": 0.0002, "epoch": 0.20513} | peak GPU 5.22 GB | 5119 s
+step 115/1074 {"loss": 0.16375, "grad_norm": 0.25696, "learning_rate": 0.0002, "epoch": 0.21445} | peak GPU 5.22 GB | 5329 s
+step 120/1074 {"loss": 0.1712, "grad_norm": 0.31808, "learning_rate": 0.0002, "epoch": 0.22378} | peak GPU 5.22 GB | 5530 s
+step 125/1074 {"loss": 0.16631, "grad_norm": 0.20073, "learning_rate": 0.0002, "epoch": 0.2331} | peak GPU 5.22 GB | 5778 s
+step 130/1074 {"loss": 0.16575, "grad_norm": 0.28233, "learning_rate": 0.0002, "epoch": 0.24242} | peak GPU 5.22 GB | 5981 s
+step 135/1074 {"loss": 0.17607, "grad_norm": 0.21106, "learning_rate": 0.0002, "epoch": 0.25175} | peak GPU 5.22 GB | 6169 s
+step 140/1074 {"loss": 0.12549, "grad_norm": 0.2045, "learning_rate": 0.0002, "epoch": 0.26107} | peak GPU 5.22 GB | 6371 s
+step 145/1074 {"loss": 0.13585, "grad_norm": 0.21501, "learning_rate": 0.0002, "epoch": 0.2704} | peak GPU 5.22 GB | 6576 s
+step 150/1074 {"loss": 0.1547, "grad_norm": 0.4013, "learning_rate": 0.0002, "epoch": 0.27972} | peak GPU 5.22 GB | 6764 s
+step 155/1074 {"loss": 0.1328, "grad_norm": 0.20594, "learning_rate": 0.0002, "epoch": 0.28904} | peak GPU 5.22 GB | 6964 s
+step 160/1074 {"loss": 0.1644, "grad_norm": 0.33221, "learning_rate": 0.00019, "epoch": 0.29837} | peak GPU 5.22 GB | 7176 s
+step 165/1074 {"loss": 0.16538, "grad_norm": 0.31066, "learning_rate": 0.00019, "epoch": 0.30769} | peak GPU 5.22 GB | 7396 s
+step 170/1074 {"loss": 0.15026, "grad_norm": 0.30346, "learning_rate": 0.00019, "epoch": 0.31702} | peak GPU 5.22 GB | 7582 s
+step 175/1074 {"loss": 0.15482, "grad_norm": 0.22534, "learning_rate": 0.00019, "epoch": 0.32634} | peak GPU 5.22 GB | 7793 s
+step 180/1074 {"loss": 0.16065, "grad_norm": 0.19745, "learning_rate": 0.00019, "epoch": 0.33566} | peak GPU 5.22 GB | 8012 s
+step 185/1074 {"loss": 0.17254, "grad_norm": 0.25757, "learning_rate": 0.00019, "epoch": 0.34499} | peak GPU 5.22 GB | 8232 s
+step 190/1074 {"loss": 0.16072, "grad_norm": 0.22699, "learning_rate": 0.00019, "epoch": 0.35431} | peak GPU 5.22 GB | 8417 s
+step 195/1074 {"loss": 0.14866, "grad_norm": 0.2257, "learning_rate": 0.00019, "epoch": 0.36364} | peak GPU 5.22 GB | 8572 s
+step 200/1074 {"loss": 0.14213, "grad_norm": 0.21834, "learning_rate": 0.00019, "epoch": 0.37296} | peak GPU 5.22 GB | 8770 s
+step 205/1074 {"loss": 0.15685, "grad_norm": 0.2693, "learning_rate": 0.00019, "epoch": 0.38228} | peak GPU 5.22 GB | 8974 s
+step 210/1074 {"loss": 0.1477, "grad_norm": 0.28065, "learning_rate": 0.00019, "epoch": 0.39161} | peak GPU 5.22 GB | 9152 s
+step 215/1074 {"loss": 0.14258, "grad_norm": 0.24898, "learning_rate": 0.00019, "epoch": 0.40093} | peak GPU 5.22 GB | 9376 s
+step 220/1074 {"loss": 0.14135, "grad_norm": 0.22611, "learning_rate": 0.00019, "epoch": 0.41026} | peak GPU 5.22 GB | 9574 s
+step 225/1074 {"loss": 0.15159, "grad_norm": 0.23746, "learning_rate": 0.00019, "epoch": 0.41958} | peak GPU 5.22 GB | 9754 s
+step 230/1074 {"loss": 0.16036, "grad_norm": 0.23229, "learning_rate": 0.00019, "epoch": 0.4289} | peak GPU 5.22 GB | 9933 s
+step 235/1074 {"loss": 0.16193, "grad_norm": 0.28141, "learning_rate": 0.00019, "epoch": 0.43823} | peak GPU 5.22 GB | 10122 s
+step 240/1074 {"loss": 0.16342, "grad_norm": 0.27862, "learning_rate": 0.00018, "epoch": 0.44755} | peak GPU 5.22 GB | 10295 s
+step 245/1074 {"loss": 0.15492, "grad_norm": 0.29165, "learning_rate": 0.00018, "epoch": 0.45688} | peak GPU 5.22 GB | 10481 s
+step 250/1074 {"loss": 0.16434, "grad_norm": 0.30781, "learning_rate": 0.00018, "epoch": 0.4662} | peak GPU 5.22 GB | 10669 s
+step 255/1074 {"loss": 0.14891, "grad_norm": 0.51695, "learning_rate": 0.00018, "epoch": 0.47552} | peak GPU 5.22 GB | 10864 s
+step 260/1074 {"loss": 0.14854, "grad_norm": 0.26614, "learning_rate": 0.00018, "epoch": 0.48485} | peak GPU 5.22 GB | 11121 s
+step 265/1074 {"loss": 0.15281, "grad_norm": 0.19832, "learning_rate": 0.00018, "epoch": 0.49417} | peak GPU 5.22 GB | 11349 s
+step 270/1074 {"loss": 0.13371, "grad_norm": 0.23612, "learning_rate": 0.00018, "epoch": 0.5035} | peak GPU 5.22 GB | 11548 s
+step 275/1074 {"loss": 0.15762, "grad_norm": 0.43444, "learning_rate": 0.00018, "epoch": 0.51282} | peak GPU 5.22 GB | 11747 s
+step 280/1074 {"loss": 0.16236, "grad_norm": 0.21829, "learning_rate": 0.00018, "epoch": 0.52214} | peak GPU 5.22 GB | 11960 s
+step 285/1074 {"loss": 0.16157, "grad_norm": 0.21564, "learning_rate": 0.00018, "epoch": 0.53147} | peak GPU 5.22 GB | 12169 s
+step 290/1074 {"loss": 0.13988, "grad_norm": 0.25647, "learning_rate": 0.00017, "epoch": 0.54079} | peak GPU 5.22 GB | 12385 s
+step 295/1074 {"loss": 0.1363, "grad_norm": 0.22134, "learning_rate": 0.00017, "epoch": 0.55012} | peak GPU 5.22 GB | 12573 s
+step 300/1074 {"loss": 0.15013, "grad_norm": 0.23597, "learning_rate": 0.00017, "epoch": 0.55944} | peak GPU 5.22 GB | 12780 s
+step 305/1074 {"loss": 0.1265, "grad_norm": 0.21275, "learning_rate": 0.00017, "epoch": 0.56876} | peak GPU 5.22 GB | 12990 s
+step 310/1074 {"loss": 0.15893, "grad_norm": 0.28389, "learning_rate": 0.00017, "epoch": 0.57809} | peak GPU 5.22 GB | 13204 s
+step 315/1074 {"loss": 0.14706, "grad_norm": 0.2415, "learning_rate": 0.00017, "epoch": 0.58741} | peak GPU 5.22 GB | 13405 s
+step 320/1074 {"loss": 0.14445, "grad_norm": 0.22383, "learning_rate": 0.00017, "epoch": 0.59674} | peak GPU 5.22 GB | 13600 s
+step 325/1074 {"loss": 0.12848, "grad_norm": 0.17992, "learning_rate": 0.00017, "epoch": 0.60606} | peak GPU 5.22 GB | 13789 s
+step 330/1074 {"loss": 0.13341, "grad_norm": 0.24458, "learning_rate": 0.00017, "epoch": 0.61538} | peak GPU 5.22 GB | 13953 s
+step 335/1074 {"loss": 0.18099, "grad_norm": 0.30508, "learning_rate": 0.00017, "epoch": 0.62471} | peak GPU 5.22 GB | 14114 s
+step 340/1074 {"loss": 0.13084, "grad_norm": 0.39057, "learning_rate": 0.00016, "epoch": 0.63403} | peak GPU 5.22 GB | 14300 s
+step 345/1074 {"loss": 0.15126, "grad_norm": 0.19241, "learning_rate": 0.00016, "epoch": 0.64336} | peak GPU 5.22 GB | 14529 s
+step 350/1074 {"loss": 0.13795, "grad_norm": 0.19387, "learning_rate": 0.00016, "epoch": 0.65268} | peak GPU 5.22 GB | 14731 s
+step 355/1074 {"loss": 0.14656, "grad_norm": 0.27646, "learning_rate": 0.00016, "epoch": 0.662} | peak GPU 5.22 GB | 14934 s
+step 360/1074 {"loss": 0.12095, "grad_norm": 0.23597, "learning_rate": 0.00016, "epoch": 0.67133} | peak GPU 5.22 GB | 15128 s
+step 365/1074 {"loss": 0.14267, "grad_norm": 0.24058, "learning_rate": 0.00016, "epoch": 0.68065} | peak GPU 5.22 GB | 15328 s
+step 370/1074 {"loss": 0.14055, "grad_norm": 0.24023, "learning_rate": 0.00016, "epoch": 0.68998} | peak GPU 5.22 GB | 15488 s
+step 375/1074 {"loss": 0.1452, "grad_norm": 0.19462, "learning_rate": 0.00016, "epoch": 0.6993} | peak GPU 5.22 GB | 15684 s
+step 380/1074 {"loss": 0.11745, "grad_norm": 0.29334, "learning_rate": 0.00015, "epoch": 0.70862} | peak GPU 5.22 GB | 15871 s
+step 385/1074 {"loss": 0.12897, "grad_norm": 0.30839, "learning_rate": 0.00015, "epoch": 0.71795} | peak GPU 5.22 GB | 16035 s
+step 390/1074 {"loss": 0.11005, "grad_norm": 0.24622, "learning_rate": 0.00015, "epoch": 0.72727} | peak GPU 5.22 GB | 16214 s
+step 395/1074 {"loss": 0.14132, "grad_norm": 0.2294, "learning_rate": 0.00015, "epoch": 0.7366} | peak GPU 5.22 GB | 16413 s
+step 400/1074 {"loss": 0.14848, "grad_norm": 0.2028, "learning_rate": 0.00015, "epoch": 0.74592} | peak GPU 5.22 GB | 16648 s
+step 405/1074 {"loss": 0.12024, "grad_norm": 0.21211, "learning_rate": 0.00015, "epoch": 0.75524} | peak GPU 5.22 GB | 16838 s
+step 410/1074 {"loss": 0.13449, "grad_norm": 0.23808, "learning_rate": 0.00015, "epoch": 0.76457} | peak GPU 5.22 GB | 16996 s
+step 415/1074 {"loss": 0.12331, "grad_norm": 0.25541, "learning_rate": 0.00014, "epoch": 0.77389} | peak GPU 5.22 GB | 17177 s
+step 420/1074 {"loss": 0.12814, "grad_norm": 0.20639, "learning_rate": 0.00014, "epoch": 0.78322} | peak GPU 5.22 GB | 17372 s
+step 425/1074 {"loss": 0.13534, "grad_norm": 0.21407, "learning_rate": 0.00014, "epoch": 0.79254} | peak GPU 5.22 GB | 17572 s
+step 430/1074 {"loss": 0.13109, "grad_norm": 0.20124, "learning_rate": 0.00014, "epoch": 0.80186} | peak GPU 5.22 GB | 17780 s
+step 435/1074 {"loss": 0.15595, "grad_norm": 0.30641, "learning_rate": 0.00014, "epoch": 0.81119} | peak GPU 5.22 GB | 18014 s
+step 440/1074 {"loss": 0.12073, "grad_norm": 0.25323, "learning_rate": 0.00014, "epoch": 0.82051} | peak GPU 5.22 GB | 18226 s
+step 445/1074 {"loss": 0.14935, "grad_norm": 0.25447, "learning_rate": 0.00014, "epoch": 0.82984} | peak GPU 5.22 GB | 18399 s
+step 450/1074 {"loss": 0.13306, "grad_norm": 0.37186, "learning_rate": 0.00013, "epoch": 0.83916} | peak GPU 5.22 GB | 18586 s
+step 455/1074 {"loss": 0.13842, "grad_norm": 0.2812, "learning_rate": 0.00013, "epoch": 0.84848} | peak GPU 5.22 GB | 18791 s
+step 460/1074 {"loss": 0.13122, "grad_norm": 0.15006, "learning_rate": 0.00013, "epoch": 0.85781} | peak GPU 5.22 GB | 19009 s
+step 465/1074 {"loss": 0.11622, "grad_norm": 0.20007, "learning_rate": 0.00013, "epoch": 0.86713} | peak GPU 5.22 GB | 19226 s
+step 470/1074 {"loss": 0.14625, "grad_norm": 0.24071, "learning_rate": 0.00013, "epoch": 0.87646} | peak GPU 5.22 GB | 19412 s
+step 475/1074 {"loss": 0.13474, "grad_norm": 0.22072, "learning_rate": 0.00013, "epoch": 0.88578} | peak GPU 5.22 GB | 19614 s
+step 480/1074 {"loss": 0.15091, "grad_norm": 0.19589, "learning_rate": 0.00013, "epoch": 0.8951} | peak GPU 5.22 GB | 19847 s
+step 485/1074 {"loss": 0.12789, "grad_norm": 0.25724, "learning_rate": 0.00012, "epoch": 0.90443} | peak GPU 5.22 GB | 20056 s
+step 490/1074 {"loss": 0.10186, "grad_norm": 0.26563, "learning_rate": 0.00012, "epoch": 0.91375} | peak GPU 5.22 GB | 20271 s
+step 495/1074 {"loss": 0.11291, "grad_norm": 0.20183, "learning_rate": 0.00012, "epoch": 0.92308} | peak GPU 5.22 GB | 20491 s
+step 500/1074 {"loss": 0.11978, "grad_norm": 0.15333, "learning_rate": 0.00012, "epoch": 0.9324} | peak GPU 5.22 GB | 20678 s
+step 505/1074 {"loss": 0.13254, "grad_norm": 0.22646, "learning_rate": 0.00012, "epoch": 0.94172} | peak GPU 5.22 GB | 20907 s
+step 510/1074 {"loss": 0.11395, "grad_norm": 0.2004, "learning_rate": 0.00012, "epoch": 0.95105} | peak GPU 5.22 GB | 21111 s
+step 515/1074 {"loss": 0.12737, "grad_norm": 0.29488, "learning_rate": 0.00012, "epoch": 0.96037} | peak GPU 5.22 GB | 21315 s
+step 520/1074 {"loss": 0.14691, "grad_norm": 0.30402, "learning_rate": 0.00011, "epoch": 0.9697} | peak GPU 5.22 GB | 21503 s
+step 525/1074 {"loss": 0.12723, "grad_norm": 0.25546, "learning_rate": 0.00011, "epoch": 0.97902} | peak GPU 5.22 GB | 21716 s
+step 530/1074 {"loss": 0.11568, "grad_norm": 0.18801, "learning_rate": 0.00011, "epoch": 0.98834} | peak GPU 5.22 GB | 21947 s
+step 535/1074 {"loss": 0.1278, "grad_norm": 0.2087, "learning_rate": 0.00011, "epoch": 0.99767} | peak GPU 5.22 GB | 22129 s
+step 537/1074 {"eval_heldout_original_loss": 0.1214, "eval_heldout_original_runtime": 243.5565, "eval_heldout_original_samples_per_second": 1.536, "eval_heldout_original_steps_per_second": 1.536, "epoch": 1.0} | peak GPU 5.22 GB | 22420 s
+step 537/1074 {"eval_heldout_corrected_loss": 0.36553, "eval_heldout_corrected_runtime": 244.6628, "eval_heldout_corrected_samples_per_second": 1.529, "eval_heldout_corrected_steps_per_second": 1.529, "epoch": 1.0} | peak GPU 5.22 GB | 22665 s
+step 540/1074 {"loss": 0.12989, "grad_norm": 0.2376, "learning_rate": 0.00011, "epoch": 1.00559} | peak GPU 5.22 GB | 22786 s
+step 545/1074 {"loss": 0.1175, "grad_norm": 0.2398, "learning_rate": 0.00011, "epoch": 1.01492} | peak GPU 5.22 GB | 22985 s
+step 550/1074 {"loss": 0.09527, "grad_norm": 0.19184, "learning_rate": 0.0001, "epoch": 1.02424} | peak GPU 5.22 GB | 23184 s
+step 555/1074 {"loss": 0.08408, "grad_norm": 0.17297, "learning_rate": 0.0001, "epoch": 1.03357} | peak GPU 5.22 GB | 23387 s
+step 560/1074 {"loss": 0.08186, "grad_norm": 0.21177, "learning_rate": 0.0001, "epoch": 1.04289} | peak GPU 5.22 GB | 23602 s
+step 565/1074 {"loss": 0.10323, "grad_norm": 0.176, "learning_rate": 0.0001, "epoch": 1.05221} | peak GPU 5.22 GB | 23793 s
+step 570/1074 {"loss": 0.11419, "grad_norm": 0.22173, "learning_rate": 0.0001, "epoch": 1.06154} | peak GPU 5.22 GB | 24019 s
+step 575/1074 {"loss": 0.11402, "grad_norm": 0.22891, "learning_rate": 0.0001, "epoch": 1.07086} | peak GPU 5.22 GB | 24226 s
+step 580/1074 {"loss": 0.10012, "grad_norm": 0.18568, "learning_rate": 0.0001, "epoch": 1.08019} | peak GPU 5.22 GB | 24420 s
+step 585/1074 {"loss": 0.10318, "grad_norm": 0.22166, "learning_rate": 9e-05, "epoch": 1.08951} | peak GPU 5.22 GB | 24615 s
+step 590/1074 {"loss": 0.08351, "grad_norm": 0.17218, "learning_rate": 9e-05, "epoch": 1.09883} | peak GPU 5.22 GB | 24798 s
+step 595/1074 {"loss": 0.0968, "grad_norm": 0.25143, "learning_rate": 9e-05, "epoch": 1.10816} | peak GPU 5.22 GB | 25003 s
+step 600/1074 {"loss": 0.08005, "grad_norm": 0.14348, "learning_rate": 9e-05, "epoch": 1.11748} | peak GPU 5.22 GB | 25213 s
+step 605/1074 {"loss": 0.10643, "grad_norm": 0.24159, "learning_rate": 9e-05, "epoch": 1.12681} | peak GPU 5.22 GB | 25444 s
+step 610/1074 {"loss": 0.09223, "grad_norm": 0.25004, "learning_rate": 9e-05, "epoch": 1.13613} | peak GPU 5.22 GB | 25670 s
+step 615/1074 {"loss": 0.12085, "grad_norm": 0.18736, "learning_rate": 8e-05, "epoch": 1.14545} | peak GPU 5.22 GB | 25871 s
+step 620/1074 {"loss": 0.08946, "grad_norm": 0.22166, "learning_rate": 8e-05, "epoch": 1.15478} | peak GPU 5.22 GB | 26055 s
+step 625/1074 {"loss": 0.08571, "grad_norm": 0.16096, "learning_rate": 8e-05, "epoch": 1.1641} | peak GPU 5.22 GB | 26262 s
+step 630/1074 {"loss": 0.10978, "grad_norm": 0.28588, "learning_rate": 8e-05, "epoch": 1.17343} | peak GPU 5.22 GB | 26464 s
+step 635/1074 {"loss": 0.09469, "grad_norm": 0.27698, "learning_rate": 8e-05, "epoch": 1.18275} | peak GPU 5.22 GB | 26660 s
+step 640/1074 {"loss": 0.08272, "grad_norm": 0.24231, "learning_rate": 8e-05, "epoch": 1.19207} | peak GPU 5.22 GB | 26866 s
+step 645/1074 {"loss": 0.09024, "grad_norm": 0.23051, "learning_rate": 8e-05, "epoch": 1.2014} | peak GPU 5.22 GB | 27059 s
+step 650/1074 {"loss": 0.10046, "grad_norm": 0.23149, "learning_rate": 7e-05, "epoch": 1.21072} | peak GPU 5.22 GB | 27257 s
+Python 3.12.16 at C:\Users\Youssef\miniconda3\envs\sqlft\python.exe
+args {"data": "data\\train_D_bird_full.jsonl", "run": "D3", "base": "unsloth/Qwen3-4B", "max_len": 8192, "max_steps": -1, "epochs": 2.0, "lr": 0.0002, "rank": 16, "batch": 1, "accum": 16, "seed": 2, "splits": "train", "no_heldout": false, "save_steps": 50, "longest_first": false, "count_only": false}
+Python 3.12.16 at C:\Users\Youssef\miniconda3\envs\sqlft\python.exe
+args {"data": "data\\train_D_bird_full.jsonl", "run": "D3", "base": "unsloth/Qwen3-4B", "max_len": 8192, "max_steps": -1, "epochs": 2.0, "lr": 0.0002, "rank": 16, "batch": 1, "accum": 16, "seed": 2, "splits": "train", "no_heldout": false, "save_steps": 50, "longest_first": false, "count_only": false}
+held-out sets: heldout_original 374, heldout_corrected 374
+examples 8580 | tokens median 1664, 90th pct 4049, max 7823
+  longer than 2048: 3590
+  longer than 4096: 802
+  longer than 6144: 203
+  longer than 8192: 0
+  longer than 12288: 0
+dropped (> 8192): 0 {}
+first example prompt ends with: '<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{"sql": "SELECT movie_title FROM movies WHERE movie_release_year = 1945 ORDER BY movie_popularity DESC LIMIT 1"}<|im_end|>\n'
+resuming from the last checkpoint in C:\Youssef\GitHub\sql-label-noise\outputs\D3
+step 650/1074 {"eval_heldout_original_loss": 0.12064, "eval_heldout_original_runtime": 252.8928, "eval_heldout_original_samples_per_second": 1.479, "eval_heldout_original_steps_per_second": 1.479, "epoch": 1.21072} | peak GPU 4.18 GB | 255 s
+step 650/1074 {"eval_heldout_corrected_loss": 0.38361, "eval_heldout_corrected_runtime": 251.5949, "eval_heldout_corrected_samples_per_second": 1.487, "eval_heldout_corrected_steps_per_second": 1.487, "epoch": 1.21072} | peak GPU 4.18 GB | 507 s
+step 655/1074 {"loss": 0.08227, "grad_norm": 0.21485, "learning_rate": 7e-05, "epoch": 1.22005} | peak GPU 5.20 GB | 714 s
+step 660/1074 {"loss": 0.12658, "grad_norm": 0.23083, "learning_rate": 7e-05, "epoch": 1.22937} | peak GPU 5.20 GB | 922 s
+step 665/1074 {"loss": 0.10153, "grad_norm": 0.22217, "learning_rate": 7e-05, "epoch": 1.23869} | peak GPU 5.20 GB | 1129 s
+step 670/1074 {"loss": 0.08568, "grad_norm": 0.21001, "learning_rate": 7e-05, "epoch": 1.24802} | peak GPU 5.20 GB | 1367 s
+step 675/1074 {"loss": 0.09945, "grad_norm": 0.22254, "learning_rate": 7e-05, "epoch": 1.25734} | peak GPU 5.20 GB | 1574 s
+step 680/1074 {"loss": 0.1005, "grad_norm": 0.22132, "learning_rate": 7e-05, "epoch": 1.26667} | peak GPU 5.20 GB | 1767 s
+step 685/1074 {"loss": 0.06801, "grad_norm": 0.24708, "learning_rate": 6e-05, "epoch": 1.27599} | peak GPU 5.20 GB | 1969 s
+step 690/1074 {"loss": 0.12112, "grad_norm": 0.27864, "learning_rate": 6e-05, "epoch": 1.28531} | peak GPU 5.20 GB | 2167 s
+step 695/1074 {"loss": 0.08387, "grad_norm": 0.24272, "learning_rate": 6e-05, "epoch": 1.29464} | peak GPU 5.20 GB | 2350 s
+step 700/1074 {"loss": 0.10192, "grad_norm": 0.23852, "learning_rate": 6e-05, "epoch": 1.30396} | peak GPU 5.20 GB | 2559 s
+step 705/1074 {"loss": 0.09894, "grad_norm": 0.27216, "learning_rate": 6e-05, "epoch": 1.31329} | peak GPU 5.20 GB | 2750 s
+step 710/1074 {"loss": 0.09564, "grad_norm": 0.25998, "learning_rate": 6e-05, "epoch": 1.32261} | peak GPU 5.20 GB | 2963 s
+step 715/1074 {"loss": 0.09416, "grad_norm": 0.22592, "learning_rate": 6e-05, "epoch": 1.33193} | peak GPU 5.20 GB | 3156 s
+step 720/1074 {"loss": 0.09276, "grad_norm": 0.23944, "learning_rate": 5e-05, "epoch": 1.34126} | peak GPU 5.20 GB | 3365 s
+step 725/1074 {"loss": 0.09819, "grad_norm": 0.21412, "learning_rate": 5e-05, "epoch": 1.35058} | peak GPU 5.20 GB | 3580 s
+step 730/1074 {"loss": 0.08175, "grad_norm": 0.22322, "learning_rate": 5e-05, "epoch": 1.35991} | peak GPU 5.20 GB | 3769 s
+step 735/1074 {"loss": 0.10629, "grad_norm": 0.25296, "learning_rate": 5e-05, "epoch": 1.36923} | peak GPU 5.20 GB | 3975 s
+step 740/1074 {"loss": 0.09498, "grad_norm": 0.21105, "learning_rate": 5e-05, "epoch": 1.37855} | peak GPU 5.20 GB | 4214 s
+step 745/1074 {"loss": 0.08084, "grad_norm": 0.22795, "learning_rate": 5e-05, "epoch": 1.38788} | peak GPU 5.20 GB | 4402 s
+step 750/1074 {"loss": 0.11676, "grad_norm": 0.23643, "learning_rate": 5e-05, "epoch": 1.3972} | peak GPU 5.20 GB | 4596 s
+step 755/1074 {"loss": 0.08236, "grad_norm": 0.19443, "learning_rate": 4e-05, "epoch": 1.40653} | peak GPU 5.20 GB | 4792 s
+step 760/1074 {"loss": 0.10981, "grad_norm": 0.27414, "learning_rate": 4e-05, "epoch": 1.41585} | peak GPU 5.20 GB | 4980 s
+step 765/1074 {"loss": 0.10277, "grad_norm": 0.32893, "learning_rate": 4e-05, "epoch": 1.42517} | peak GPU 5.20 GB | 5234 s
+step 770/1074 {"loss": 0.08684, "grad_norm": 0.2049, "learning_rate": 4e-05, "epoch": 1.4345} | peak GPU 5.20 GB | 5447 s
+step 775/1074 {"loss": 0.09139, "grad_norm": 0.2476, "learning_rate": 4e-05, "epoch": 1.44382} | peak GPU 5.20 GB | 5678 s
+step 780/1074 {"loss": 0.0961, "grad_norm": 0.23371, "learning_rate": 4e-05, "epoch": 1.45315} | peak GPU 5.20 GB | 5917 s
+step 785/1074 {"loss": 0.104, "grad_norm": 0.21701, "learning_rate": 4e-05, "epoch": 1.46247} | peak GPU 5.20 GB | 6125 s
+step 790/1074 {"loss": 0.08532, "grad_norm": 0.2207, "learning_rate": 4e-05, "epoch": 1.47179} | peak GPU 5.20 GB | 6351 s
+step 795/1074 {"loss": 0.109, "grad_norm": 0.27438, "learning_rate": 3e-05, "epoch": 1.48112} | peak GPU 5.20 GB | 6574 s
+step 800/1074 {"loss": 0.09889, "grad_norm": 0.24451, "learning_rate": 3e-05, "epoch": 1.49044} | peak GPU 5.20 GB | 6783 s
+step 805/1074 {"loss": 0.09897, "grad_norm": 0.28191, "learning_rate": 3e-05, "epoch": 1.49977} | peak GPU 5.20 GB | 6969 s
+step 810/1074 {"loss": 0.08976, "grad_norm": 0.26038, "learning_rate": 3e-05, "epoch": 1.50909} | peak GPU 5.20 GB | 7182 s
+step 815/1074 {"loss": 0.09495, "grad_norm": 0.19917, "learning_rate": 3e-05, "epoch": 1.51841} | peak GPU 5.20 GB | 7393 s
+step 820/1074 {"loss": 0.09709, "grad_norm": 0.25959, "learning_rate": 3e-05, "epoch": 1.52774} | peak GPU 5.20 GB | 7592 s
+step 825/1074 {"loss": 0.10675, "grad_norm": 0.26032, "learning_rate": 3e-05, "epoch": 1.53706} | peak GPU 5.20 GB | 7802 s
+step 830/1074 {"loss": 0.1, "grad_norm": 0.23135, "learning_rate": 3e-05, "epoch": 1.54639} | peak GPU 5.20 GB | 7989 s
+step 835/1074 {"loss": 0.08161, "grad_norm": 0.26231, "learning_rate": 3e-05, "epoch": 1.55571} | peak GPU 5.20 GB | 8187 s
+step 840/1074 {"loss": 0.08794, "grad_norm": 0.21275, "learning_rate": 3e-05, "epoch": 1.56503} | peak GPU 5.20 GB | 8405 s
+step 845/1074 {"loss": 0.09094, "grad_norm": 0.27553, "learning_rate": 2e-05, "epoch": 1.57436} | peak GPU 5.20 GB | 8609 s
+step 850/1074 {"loss": 0.09297, "grad_norm": 0.15358, "learning_rate": 2e-05, "epoch": 1.58368} | peak GPU 5.20 GB | 8843 s
+step 855/1074 {"loss": 0.08766, "grad_norm": 0.29364, "learning_rate": 2e-05, "epoch": 1.59301} | peak GPU 5.20 GB | 9078 s
+step 860/1074 {"loss": 0.09153, "grad_norm": 0.25063, "learning_rate": 2e-05, "epoch": 1.60233} | peak GPU 5.20 GB | 9265 s
+step 865/1074 {"loss": 0.09047, "grad_norm": 0.25159, "learning_rate": 2e-05, "epoch": 1.61166} | peak GPU 5.20 GB | 9488 s
+step 870/1074 {"loss": 0.11189, "grad_norm": 0.25625, "learning_rate": 2e-05, "epoch": 1.62098} | peak GPU 5.20 GB | 9658 s
+step 875/1074 {"loss": 0.09612, "grad_norm": 0.27926, "learning_rate": 2e-05, "epoch": 1.6303} | peak GPU 5.20 GB | 9864 s
+step 880/1074 {"loss": 0.08323, "grad_norm": 0.27377, "learning_rate": 2e-05, "epoch": 1.63963} | peak GPU 5.20 GB | 10081 s
+step 885/1074 {"loss": 0.08776, "grad_norm": 0.28792, "learning_rate": 2e-05, "epoch": 1.64895} | peak GPU 5.20 GB | 10332 s
+step 890/1074 {"loss": 0.08523, "grad_norm": 0.23771, "learning_rate": 2e-05, "epoch": 1.65828} | peak GPU 5.20 GB | 10494 s
+step 895/1074 {"loss": 0.07817, "grad_norm": 0.23964, "learning_rate": 1e-05, "epoch": 1.6676} | peak GPU 5.20 GB | 10687 s
+step 900/1074 {"loss": 0.08613, "grad_norm": 0.37761, "learning_rate": 1e-05, "epoch": 1.67692} | peak GPU 5.20 GB | 10895 s
+step 905/1074 {"loss": 0.0833, "grad_norm": 0.23855, "learning_rate": 1e-05, "epoch": 1.68625} | peak GPU 5.20 GB | 11076 s
+step 910/1074 {"loss": 0.08547, "grad_norm": 0.22781, "learning_rate": 1e-05, "epoch": 1.69557} | peak GPU 5.20 GB | 11254 s
+step 915/1074 {"loss": 0.10352, "grad_norm": 0.21916, "learning_rate": 1e-05, "epoch": 1.7049} | peak GPU 5.20 GB | 11484 s
+step 920/1074 {"loss": 0.11285, "grad_norm": 0.31286, "learning_rate": 1e-05, "epoch": 1.71422} | peak GPU 5.20 GB | 11701 s
+step 925/1074 {"loss": 0.10701, "grad_norm": 0.26656, "learning_rate": 1e-05, "epoch": 1.72354} | peak GPU 5.20 GB | 11905 s
+step 930/1074 {"loss": 0.08717, "grad_norm": 0.26238, "learning_rate": 1e-05, "epoch": 1.73287} | peak GPU 5.20 GB | 12107 s
+step 935/1074 {"loss": 0.08339, "grad_norm": 0.22712, "learning_rate": 1e-05, "epoch": 1.74219} | peak GPU 5.20 GB | 12289 s
+step 940/1074 {"loss": 0.10411, "grad_norm": 0.33642, "learning_rate": 1e-05, "epoch": 1.75152} | peak GPU 5.20 GB | 12514 s
+step 945/1074 {"loss": 0.07786, "grad_norm": 0.18284, "learning_rate": 1e-05, "epoch": 1.76084} | peak GPU 5.20 GB | 12697 s
+step 950/1074 {"loss": 0.095, "grad_norm": 0.24052, "learning_rate": 1e-05, "epoch": 1.77016} | peak GPU 5.20 GB | 12909 s
+step 955/1074 {"loss": 0.09378, "grad_norm": 0.23436, "learning_rate": 1e-05, "epoch": 1.77949} | peak GPU 5.20 GB | 13104 s
+step 960/1074 {"loss": 0.07668, "grad_norm": 0.24457, "learning_rate": 1e-05, "epoch": 1.78881} | peak GPU 5.20 GB | 13332 s
+step 965/1074 {"loss": 0.08232, "grad_norm": 0.19165, "learning_rate": 1e-05, "epoch": 1.79814} | peak GPU 5.20 GB | 13512 s
+step 970/1074 {"loss": 0.10032, "grad_norm": 0.34898, "learning_rate": 1e-05, "epoch": 1.80746} | peak GPU 5.20 GB | 13702 s
+step 975/1074 {"loss": 0.10125, "grad_norm": 0.19897, "learning_rate": 0.0, "epoch": 1.81678} | peak GPU 5.20 GB | 13916 s
+step 980/1074 {"loss": 0.08936, "grad_norm": 0.23402, "learning_rate": 0.0, "epoch": 1.82611} | peak GPU 5.20 GB | 14131 s
+step 985/1074 {"loss": 0.11103, "grad_norm": 0.26049, "learning_rate": 0.0, "epoch": 1.83543} | peak GPU 5.20 GB | 14335 s
+step 990/1074 {"loss": 0.09352, "grad_norm": 0.26308, "learning_rate": 0.0, "epoch": 1.84476} | peak GPU 5.20 GB | 14571 s
+step 995/1074 {"loss": 0.08451, "grad_norm": 0.21602, "learning_rate": 0.0, "epoch": 1.85408} | peak GPU 5.20 GB | 14761 s
+step 1000/1074 {"loss": 0.08064, "grad_norm": 0.2018, "learning_rate": 0.0, "epoch": 1.8634} | peak GPU 5.20 GB | 14984 s
+step 1005/1074 {"loss": 0.10333, "grad_norm": 0.29094, "learning_rate": 0.0, "epoch": 1.87273} | peak GPU 5.20 GB | 15213 s
+step 1010/1074 {"loss": 0.09863, "grad_norm": 0.26533, "learning_rate": 0.0, "epoch": 1.88205} | peak GPU 5.20 GB | 15422 s
+step 1015/1074 {"loss": 0.08312, "grad_norm": 0.23413, "learning_rate": 0.0, "epoch": 1.89138} | peak GPU 5.20 GB | 15643 s
+step 1020/1074 {"loss": 0.07731, "grad_norm": 0.1901, "learning_rate": 0.0, "epoch": 1.9007} | peak GPU 5.20 GB | 15839 s
+step 1025/1074 {"loss": 0.08569, "grad_norm": 0.2447, "learning_rate": 0.0, "epoch": 1.91002} | peak GPU 5.20 GB | 16056 s
+step 1030/1074 {"loss": 0.10911, "grad_norm": 0.29007, "learning_rate": 0.0, "epoch": 1.91935} | peak GPU 5.20 GB | 16288 s
+step 1035/1074 {"loss": 0.08454, "grad_norm": 0.23492, "learning_rate": 0.0, "epoch": 1.92867} | peak GPU 5.20 GB | 16499 s
+step 1040/1074 {"loss": 0.08189, "grad_norm": 0.25483, "learning_rate": 0.0, "epoch": 1.938} | peak GPU 5.20 GB | 16683 s
+step 1045/1074 {"loss": 0.07424, "grad_norm": 0.24597, "learning_rate": 0.0, "epoch": 1.94732} | peak GPU 5.20 GB | 16877 s
+step 1050/1074 {"loss": 0.08357, "grad_norm": 0.20738, "learning_rate": 0.0, "epoch": 1.95664} | peak GPU 5.20 GB | 17075 s
+step 1055/1074 {"loss": 0.06949, "grad_norm": 0.26225, "learning_rate": 0.0, "epoch": 1.96597} | peak GPU 5.20 GB | 17285 s
+step 1060/1074 {"loss": 0.08209, "grad_norm": 0.20971, "learning_rate": 0.0, "epoch": 1.97529} | peak GPU 5.20 GB | 17489 s
+step 1065/1074 {"loss": 0.09022, "grad_norm": 0.26848, "learning_rate": 0.0, "epoch": 1.98462} | peak GPU 5.20 GB | 17683 s
+step 1070/1074 {"loss": 0.09234, "grad_norm": 0.25702, "learning_rate": 0.0, "epoch": 1.99394} | peak GPU 5.20 GB | 17881 s
+step 1074/1074 {"eval_heldout_original_loss": 0.11422, "eval_heldout_original_runtime": 250.6611, "eval_heldout_original_samples_per_second": 1.492, "eval_heldout_original_steps_per_second": 1.492, "epoch": 2.0} | peak GPU 5.20 GB | 18271 s
+step 1074/1074 {"eval_heldout_corrected_loss": 0.39722, "eval_heldout_corrected_runtime": 251.8593, "eval_heldout_corrected_samples_per_second": 1.485, "eval_heldout_corrected_steps_per_second": 1.485, "epoch": 2.0} | peak GPU 5.20 GB | 18523 s
+step 1074/1074 {"train_runtime": 18520.2399, "train_samples_per_second": 0.927, "train_steps_per_second": 0.058, "total_flos": 7.580151311488819e+17, "train_loss": 0.03669, "epoch": 2.0} | peak GPU 5.20 GB | 18523 s
+trained 1074 steps in 308.7 min, peak GPU 5.2 GB, loss 0.0367
+saved adapter to C:\Youssef\GitHub\sql-label-noise\outputs\D3\adapter

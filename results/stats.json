@@ -1627,6 +1627,330 @@
   }
  },
  {
+  "label": "D(3 runs) minus B",
+  "key": "fixed",
+  "splits": [
+   "test"
+  ],
+  "questions": 231,
+  "databases": 5,
+  "correct": {
+   "difference": 6.1,
+   "ci_questions": [
+    2.3,
+    9.8
+   ],
+   "ci_databases": [
+    3.3,
+    8.9
+   ],
+   "by_database": {
+    "codebase_community": 4.2,
+    "european_football_2": 2.0,
+    "financial": 7.8,
+    "superhero": 6.4,
+    "thrombosis_prediction": 10.7
+   },
+   "databases_same_sign": 5,
+   "seed_pairs_same_sign": 9,
+   "seed_pairs_range": [
+    3.0,
+    10.0
+   ]
+  },
+  "silent": {
+   "difference": 1.2,
+   "ci_questions": [
+    -3.0,
+    5.2
+   ],
+   "ci_databases": [
+    -4.7,
+    5.9
+   ],
+   "by_database": {
+    "codebase_community": 0.7,
+    "european_football_2": 9.2,
+    "financial": -11.1,
+    "superhero": 4.5,
+    "thrombosis_prediction": -2.7
+   },
+   "databases_same_sign": 3,
+   "seed_pairs_same_sign": 6,
+   "seed_pairs_range": [
+    -0.4,
+    2.6
+   ]
+  },
+  "visible": {
+   "difference": -7.2,
+   "ci_questions": [
+    -11.0,
+    -3.6
+   ],
+   "ci_databases": [
+    -10.4,
+    -2.6
+   ],
+   "by_database": {
+    "codebase_community": -4.9,
+    "european_football_2": -11.1,
+    "financial": 3.3,
+    "superhero": -10.9,
+    "thrombosis_prediction": -8.0
+   },
+   "databases_same_sign": 4,
+   "seed_pairs_same_sign": 9,
+   "seed_pairs_range": [
+    -12.1,
+    -2.6
+   ]
+  }
+ },
+ {
+  "label": "D(3 runs) minus C",
+  "key": "fixed",
+  "splits": [
+   "test"
+  ],
+  "questions": 231,
+  "databases": 5,
+  "correct": {
+   "difference": 5.9,
+   "ci_questions": [
+    1.0,
+    10.8
+   ],
+   "ci_databases": [
+    3.8,
+    7.9
+   ],
+   "by_database": {
+    "codebase_community": 6.9,
+    "european_football_2": 5.2,
+    "financial": 3.3,
+    "superhero": 9.6,
+    "thrombosis_prediction": 3.3
+   },
+   "databases_same_sign": 5,
+   "seed_pairs_same_sign": 9,
+   "seed_pairs_range": [
+    3.5,
+    8.2
+   ]
+  },
+  "silent": {
+   "difference": 5.9,
+   "ci_questions": [
+    1.2,
+    10.7
+   ],
+   "ci_databases": [
+    1.4,
+    9.6
+   ],
+   "by_database": {
+    "codebase_community": 11.1,
+    "european_football_2": 4.6,
+    "financial": -5.6,
+    "superhero": 4.5,
+    "thrombosis_prediction": 10.7
+   },
+   "databases_same_sign": 4,
+   "seed_pairs_same_sign": 9,
+   "seed_pairs_range": [
+    3.9,
+    8.2
+   ]
+  },
+  "visible": {
+   "difference": -11.8,
+   "ci_questions": [
+    -16.5,
+    -7.1
+   ],
+   "ci_databases": [
+    -15.6,
+    -6.2
+   ],
+   "by_database": {
+    "codebase_community": -18.1,
+    "european_football_2": -9.8,
+    "financial": 2.2,
+    "superhero": -14.1,
+    "thrombosis_prediction": -14.0
+   },
+   "databases_same_sign": 4,
+   "seed_pairs_same_sign": 9,
+   "seed_pairs_range": [
+    -15.2,
+    -9.1
+   ]
+  }
+ },
+ {
+  "label": "D(3 runs) minus B",
+  "key": "original",
+  "splits": [
+   "test"
+  ],
+  "questions": 231,
+  "databases": 5,
+  "correct": {
+   "difference": 3.6,
+   "ci_questions": [
+    0.1,
+    7.2
+   ],
+   "ci_databases": [
+    1.8,
+    4.8
+   ],
+   "by_database": {
+    "codebase_community": -0.0,
+    "european_football_2": 3.9,
+    "financial": 4.4,
+    "superhero": 5.1,
+    "thrombosis_prediction": 4.7
+   },
+   "databases_same_sign": 4,
+   "seed_pairs_same_sign": 8,
+   "seed_pairs_range": [
+    0.0,
+    6.5
+   ]
+  },
+  "silent": {
+   "difference": 3.3,
+   "ci_questions": [
+    -0.4,
+    7.2
+   ],
+   "ci_databases": [
+    -1.4,
+    6.1
+   ],
+   "by_database": {
+    "codebase_community": 6.2,
+    "european_football_2": 7.2,
+    "financial": -7.8,
+    "superhero": 3.8,
+    "thrombosis_prediction": 2.7
+   },
+   "databases_same_sign": 4,
+   "seed_pairs_same_sign": 9,
+   "seed_pairs_range": [
+    1.7,
+    6.1
+   ]
+  },
+  "visible": {
+   "difference": -6.9,
+   "ci_questions": [
+    -10.4,
+    -3.5
+   ],
+   "ci_databases": [
+    -9.6,
+    -2.8
+   ],
+   "by_database": {
+    "codebase_community": -6.2,
+    "european_football_2": -11.1,
+    "financial": 3.3,
+    "superhero": -9.0,
+    "thrombosis_prediction": -7.3
+   },
+   "databases_same_sign": 4,
+   "seed_pairs_same_sign": 9,
+   "seed_pairs_range": [
+    -12.6,
+    -1.7
+   ]
+  }
+ },
+ {
+  "label": "D(3 runs) minus C",
+  "key": "original",
+  "splits": [
+   "test"
+  ],
+  "questions": 231,
+  "databases": 5,
+  "correct": {
+   "difference": 7.4,
+   "ci_questions": [
+    2.5,
+    12.1
+   ],
+   "ci_databases": [
+    2.4,
+    11.6
+   ],
+   "by_database": {
+    "codebase_community": 10.4,
+    "european_football_2": 9.8,
+    "financial": 0.0,
+    "superhero": 13.5,
+    "thrombosis_prediction": 0.0
+   },
+   "databases_same_sign": 5,
+   "seed_pairs_same_sign": 9,
+   "seed_pairs_range": [
+    4.8,
+    9.5
+   ]
+  },
+  "silent": {
+   "difference": 4.5,
+   "ci_questions": [
+    -0.4,
+    9.2
+   ],
+   "ci_databases": [
+    -0.6,
+    10.4
+   ],
+   "by_database": {
+    "codebase_community": 6.2,
+    "european_football_2": 0.0,
+    "financial": -3.3,
+    "superhero": 1.3,
+    "thrombosis_prediction": 15.3
+   },
+   "databases_same_sign": 4,
+   "seed_pairs_same_sign": 9,
+   "seed_pairs_range": [
+    2.6,
+    6.9
+   ]
+  },
+  "visible": {
+   "difference": -11.8,
+   "ci_questions": [
+    -16.2,
+    -7.5
+   ],
+   "ci_databases": [
+    -15.7,
+    -5.3
+   ],
+   "by_database": {
+    "codebase_community": -16.7,
+    "european_football_2": -9.8,
+    "financial": 3.3,
+    "superhero": -14.7,
+    "thrombosis_prediction": -15.3
+   },
+   "databases_same_sign": 4,
+   "seed_pairs_same_sign": 9,
+   "seed_pairs_range": [
+    -16.5,
+    -8.2
+   ]
+  }
+ },
+ {
   "label": "D minus B",
   "key": "fixed",
   "splits": [
@@ -1637,11 +1961,11 @@
   "correct": {
    "difference": 7.5,
    "ci_questions": [
-    2.6,
+    2.5,
     12.6
    ],
    "ci_databases": [
-    1.1,
+    1.4,
     13.2
    ],
    "by_database": {
@@ -1656,12 +1980,12 @@
   "silent": {
    "difference": 1.0,
    "ci_questions": [
-    -4.3,
+    -4.2,
     6.2
    ],
    "ci_databases": [
     -7.4,
-    10.3
+    10.1
    ],
    "by_database": {
     "codebase_community": -5.6,
@@ -1676,10 +2000,10 @@
    "difference": -8.5,
    "ci_questions": [
     -13.6,
-    -3.6
+    -3.5
    ],
    "ci_databases": [
-    -13.2,
+    -13.4,
     -2.4
    ],
    "by_database": {
@@ -1703,11 +2027,11 @@
   "correct": {
    "difference": 7.4,
    "ci_questions": [
-    1.7,
-    13.1
+    1.9,
+    12.8
    ],
    "ci_databases": [
-    2.7,
+    3.1,
     11.1
    ],
    "by_database": {
@@ -1722,11 +2046,11 @@
   "silent": {
    "difference": 5.8,
    "ci_questions": [
-    0.1,
-    11.3
+    0.3,
+    11.4
    ],
    "ci_databases": [
-    0.2,
+    0.7,
     9.5
    ],
    "by_database": {
@@ -1741,12 +2065,12 @@
   "visible": {
    "difference": -13.1,
    "ci_questions": [
-    -18.8,
+    -18.6,
     -7.6
    ],
    "ci_databases": [
     -16.4,
-    -8.0
+    -8.2
    ],
    "by_database": {
     "codebase_community": -13.2,
@@ -1769,7 +2093,7 @@
   "correct": {
    "difference": 9.1,
    "ci_questions": [
-    2.5,
+    2.6,
     15.9
    ],
    "ci_databases": [
@@ -1788,12 +2112,12 @@
   "silent": {
    "difference": 6.2,
    "ci_questions": [
-    -0.1,
+    -0.3,
     12.8
    ],
    "ci_databases": [
     3.9,
-    8.7
+    8.9
    ],
    "by_database": {
     "codebase_community": 11.1,
@@ -1807,12 +2131,12 @@
   "visible": {
    "difference": -15.3,
    "ci_questions": [
-    -21.1,
+    -20.9,
     -9.8
    ],
    "ci_databases": [
     -16.1,
-    -13.6
+    -13.7
    ],
    "by_database": {
     "codebase_community": -15.3,
@@ -1836,7 +2160,7 @@
    "difference": 5.1,
    "ci_questions": [
     0.4,
-    9.8
+    9.7
    ],
    "ci_databases": [
     1.6,
@@ -1854,8 +2178,8 @@
   "silent": {
    "difference": 4.3,
    "ci_questions": [
-    -1.0,
-    9.7
+    -0.9,
+    9.8
    ],
    "ci_databases": [
     0.0,
@@ -1873,11 +2197,11 @@
   "visible": {
    "difference": -9.4,
    "ci_questions": [
-    -14.0,
-    -4.6
+    -14.1,
+    -4.8
    ],
    "ci_databases": [
-    -12.7,
+    -12.4,
     -5.0
    ],
    "by_database": {
@@ -1901,11 +2225,11 @@
   "correct": {
    "difference": 8.8,
    "ci_questions": [
-    3.3,
-    14.1
+    3.6,
+    14.3
    ],
    "ci_databases": [
-    4.5,
+    4.4,
     13.2
    ],
    "by_database": {
@@ -1920,12 +2244,12 @@
   "silent": {
    "difference": 5.5,
    "ci_questions": [
-    -0.3,
-    11.3
+    0.0,
+    11.0
    ],
    "ci_databases": [
-    0.1,
-    11.3
+    0.3,
+    11.4
    ],
    "by_database": {
     "codebase_community": -0.7,
@@ -1939,11 +2263,11 @@
   "visible": {
    "difference": -14.3,
    "ci_questions": [
-    -19.3,
+    -19.5,
     -9.4
    ],
    "ci_databases": [
-    -17.7,
+    -17.6,
     -11.1
    ],
    "by_database": {
@@ -1967,8 +2291,8 @@
   "correct": {
    "difference": 7.1,
    "ci_questions": [
-    0.7,
-    13.3
+    0.9,
+    13.4
    ],
    "ci_databases": [
     2.2,
@@ -1986,12 +2310,12 @@
   "silent": {
    "difference": 8.9,
    "ci_questions": [
-    2.5,
-    15.7
+    2.3,
+    15.3
    ],
    "ci_databases": [
     5.3,
-    12.1
+    12.2
    ],
    "by_database": {
     "codebase_community": 13.9,
@@ -2006,7 +2330,7 @@
    "difference": -16.0,
    "ci_questions": [
     -21.4,
-    -10.5
+    -10.7
    ],
    "ci_databases": [
     -18.1,

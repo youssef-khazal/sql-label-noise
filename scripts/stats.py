@@ -118,6 +118,11 @@ def main() -> None:
             out.append(compare([""], C_RUNS, key, splits, "C minus 8B"))
             out.append(compare([""], B_RUNS, key, splits, "B minus 8B"))
         out.append(gap_compare(splits))
+    # D with its three runs (D2 and D3 added after D1's results, docs/runs.md 23 Nov)
+    D_RUNS = ["d1", "d2", "d3"]
+    for key in ("fixed", "original"):
+        out.append(compare(B_RUNS, D_RUNS, key, ["test"], "D(3 runs) minus B"))
+        out.append(compare(C_RUNS, D_RUNS, key, ["test"], "D(3 runs) minus C"))
     # extension (docs/extension_plan.md): one run each, so no seed pairs
     for key in ("fixed", "original"):
         out.append(compare(B_RUNS, ["d1"], key, ["test"], "D minus B"))

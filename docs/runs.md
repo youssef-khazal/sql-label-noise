@@ -86,3 +86,10 @@ harness/results/.
   (+5.8, CI 0.1 to 11.3). Planning three seeds for D from the start would have been better. PD1-PD5 stay
   judged on D1 as registered; D2 and D3 are reported as a check of how much of D1's result is run-to-run
   variation, not as new tests of those predictions.
+- **25 Nov.** D2 and D3 trained (D3 interrupted at step 650 for about 3 hours and resumed from its
+  checkpoint; its logged "loss 0.0367" is the Trainer's average over the resumed session divided by all
+  steps, not comparable with the other runs' averages), converted, evaluated (development, test) and
+  held-out checked. Test, corrected key, D1/D2/D3: correct 54.1/52.8/51.1, silent 32.9/33.3/32.9,
+  visible 13.0/13.9/16.0. D minus C, silent errors, three runs each: +5.9 points (CI over questions 1.2 to
+  10.7, over databases 1.4 to 9.6, all 9 run pairs positive). Held-out, references differ (153): D matches the
+  original reference 39/38/40 times, the corrected one 57/61/53.
