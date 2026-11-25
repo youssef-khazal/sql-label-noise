@@ -25,6 +25,7 @@
     "thrombosis_prediction": 7.3
    },
    "databases_same_sign": 2,
+   "databases_tied": 0,
    "seed_pairs_same_sign": 3,
    "seed_pairs_range": [
     -2.2,
@@ -48,7 +49,8 @@
     "superhero": -0.0,
     "thrombosis_prediction": -13.3
    },
-   "databases_same_sign": 4,
+   "databases_same_sign": 3,
+   "databases_tied": 1,
    "seed_pairs_same_sign": 9,
    "seed_pairs_range": [
     -8.2,
@@ -73,6 +75,7 @@
     "thrombosis_prediction": 6.0
    },
    "databases_same_sign": 4,
+   "databases_tied": 0,
    "seed_pairs_same_sign": 7,
    "seed_pairs_range": [
     0.0,
@@ -105,7 +108,8 @@
     "superhero": 9.6,
     "thrombosis_prediction": 2.0
    },
-   "databases_same_sign": 5
+   "databases_same_sign": 5,
+   "databases_tied": 0
   },
   "silent": {
    "difference": -3.6,
@@ -124,7 +128,8 @@
     "superhero": -3.2,
     "thrombosis_prediction": 16.0
    },
-   "databases_same_sign": 4
+   "databases_same_sign": 4,
+   "databases_tied": 0
   },
   "visible": {
    "difference": -7.5,
@@ -143,7 +148,8 @@
     "superhero": -6.4,
     "thrombosis_prediction": -18.0
    },
-   "databases_same_sign": 4
+   "databases_same_sign": 4,
+   "databases_tied": 0
   }
  },
  {
@@ -171,7 +177,8 @@
     "superhero": 6.4,
     "thrombosis_prediction": 9.3
    },
-   "databases_same_sign": 5
+   "databases_same_sign": 5,
+   "databases_tied": 0
   },
   "silent": {
    "difference": -8.4,
@@ -190,7 +197,8 @@
     "superhero": -3.2,
     "thrombosis_prediction": 2.7
    },
-   "databases_same_sign": 4
+   "databases_same_sign": 4,
+   "databases_tied": 0
   },
   "visible": {
    "difference": -2.9,
@@ -209,7 +217,8 @@
     "superhero": -3.2,
     "thrombosis_prediction": -12.0
    },
-   "databases_same_sign": 3
+   "databases_same_sign": 3,
+   "databases_tied": 0
   }
  },
  {
@@ -237,7 +246,8 @@
     "superhero": -1.3,
     "thrombosis_prediction": 1.3
    },
-   "databases_same_sign": 3
+   "databases_same_sign": 3,
+   "databases_tied": 0
   },
   "silent": {
    "difference": -12.3,
@@ -256,7 +266,8 @@
     "superhero": -14.7,
     "thrombosis_prediction": -3.3
    },
-   "databases_same_sign": 5
+   "databases_same_sign": 5,
+   "databases_tied": 0
   },
   "visible": {
    "difference": 6.6,
@@ -275,7 +286,8 @@
     "superhero": 16.0,
     "thrombosis_prediction": 2.0
    },
-   "databases_same_sign": 5
+   "databases_same_sign": 5,
+   "databases_tied": 0
   }
  },
  {
@@ -303,7 +315,8 @@
     "superhero": 1.9,
     "thrombosis_prediction": -6.0
    },
-   "databases_same_sign": 3
+   "databases_same_sign": 3,
+   "databases_tied": 0
   },
   "silent": {
    "difference": -7.5,
@@ -322,7 +335,8 @@
     "superhero": -14.7,
     "thrombosis_prediction": 10.0
    },
-   "databases_same_sign": 4
+   "databases_same_sign": 4,
+   "databases_tied": 0
   },
   "visible": {
    "difference": 2.0,
@@ -341,7 +355,8 @@
     "superhero": 12.8,
     "thrombosis_prediction": -4.0
    },
-   "databases_same_sign": 3
+   "databases_same_sign": 3,
+   "databases_tied": 0
   }
  },
  {
@@ -370,6 +385,7 @@
     "thrombosis_prediction": 4.7
    },
    "databases_same_sign": 3,
+   "databases_tied": 0,
    "seed_pairs_same_sign": 9,
    "seed_pairs_range": [
     -6.5,
@@ -393,7 +409,8 @@
     "superhero": 2.6,
     "thrombosis_prediction": -12.7
    },
-   "databases_same_sign": 3,
+   "databases_same_sign": 2,
+   "databases_tied": 1,
    "seed_pairs_same_sign": 7,
    "seed_pairs_range": [
     -3.5,
@@ -418,6 +435,7 @@
     "thrombosis_prediction": 8.0
    },
    "databases_same_sign": 3,
+   "databases_tied": 1,
    "seed_pairs_same_sign": 9,
    "seed_pairs_range": [
     0.4,
@@ -450,7 +468,8 @@
     "superhero": 15.4,
     "thrombosis_prediction": 2.0
    },
-   "databases_same_sign": 4
+   "databases_same_sign": 4,
+   "databases_tied": 1
   },
   "silent": {
    "difference": -5.2,
@@ -469,7 +488,8 @@
     "superhero": -10.3,
     "thrombosis_prediction": 20.0
    },
-   "databases_same_sign": 3
+   "databases_same_sign": 3,
+   "databases_tied": 0
   },
   "visible": {
    "difference": -7.9,
@@ -488,7 +508,8 @@
     "superhero": -5.1,
     "thrombosis_prediction": -22.0
    },
-   "databases_same_sign": 5
+   "databases_same_sign": 5,
+   "databases_tied": 0
   }
  },
  {
@@ -516,7 +537,8 @@
     "superhero": 7.1,
     "thrombosis_prediction": 6.7
    },
-   "databases_same_sign": 5
+   "databases_same_sign": 5,
+   "databases_tied": 0
   },
   "silent": {
    "difference": -6.3,
@@ -535,7 +557,8 @@
     "superhero": -7.7,
     "thrombosis_prediction": 7.3
    },
-   "databases_same_sign": 4
+   "databases_same_sign": 4,
+   "databases_tied": 0
   },
   "visible": {
    "difference": -3.0,
@@ -554,7 +577,8 @@
     "superhero": 0.6,
     "thrombosis_prediction": -14.0
    },
-   "databases_same_sign": 3
+   "databases_same_sign": 3,
+   "databases_tied": 0
   }
  },
  {
@@ -582,7 +606,8 @@
     "superhero": -0.6,
     "thrombosis_prediction": 4.7
    },
-   "databases_same_sign": 4
+   "databases_same_sign": 4,
+   "databases_tied": 0
   },
   "silent": {
    "difference": -13.3,
@@ -601,7 +626,8 @@
     "superhero": -17.3,
     "thrombosis_prediction": -6.7
    },
-   "databases_same_sign": 5
+   "databases_same_sign": 5,
+   "databases_tied": 0
   },
   "visible": {
    "difference": 7.8,
@@ -620,7 +646,8 @@
     "superhero": 17.9,
     "thrombosis_prediction": 2.0
    },
-   "databases_same_sign": 5
+   "databases_same_sign": 5,
+   "databases_tied": 0
   }
  },
  {
@@ -648,7 +675,8 @@
     "superhero": 7.7,
     "thrombosis_prediction": -0.0
    },
-   "databases_same_sign": 3
+   "databases_same_sign": 3,
+   "databases_tied": 1
   },
   "silent": {
    "difference": -12.1,
@@ -667,7 +695,8 @@
     "superhero": -19.9,
     "thrombosis_prediction": 6.0
    },
-   "databases_same_sign": 4
+   "databases_same_sign": 4,
+   "databases_tied": 0
   },
   "visible": {
    "difference": 2.9,
@@ -686,7 +715,8 @@
     "superhero": 12.2,
     "thrombosis_prediction": -6.0
    },
-   "databases_same_sign": 3
+   "databases_same_sign": 3,
+   "databases_tied": 0
   }
  },
  {
@@ -747,6 +777,7 @@
     "toxicology": 2.5
    },
    "databases_same_sign": 8,
+   "databases_tied": 0,
    "seed_pairs_same_sign": 9,
    "seed_pairs_range": [
     1.6,
@@ -776,7 +807,8 @@
     "thrombosis_prediction": -13.3,
     "toxicology": -7.5
    },
-   "databases_same_sign": 10,
+   "databases_same_sign": 9,
+   "databases_tied": 1,
    "seed_pairs_same_sign": 9,
    "seed_pairs_range": [
     -9.3,
@@ -807,6 +839,7 @@
     "toxicology": 5.0
    },
    "databases_same_sign": 9,
+   "databases_tied": 0,
    "seed_pairs_same_sign": 9,
    "seed_pairs_range": [
     1.0,
@@ -846,7 +879,8 @@
     "thrombosis_prediction": 2.0,
     "toxicology": 10.8
    },
-   "databases_same_sign": 9
+   "databases_same_sign": 9,
+   "databases_tied": 0
   },
   "silent": {
    "difference": -2.8,
@@ -871,7 +905,8 @@
     "thrombosis_prediction": 16.0,
     "toxicology": -4.2
    },
-   "databases_same_sign": 8
+   "databases_same_sign": 8,
+   "databases_tied": 0
   },
   "visible": {
    "difference": -5.5,
@@ -896,7 +931,8 @@
     "thrombosis_prediction": -18.0,
     "toxicology": -6.7
    },
-   "databases_same_sign": 9
+   "databases_same_sign": 9,
+   "databases_tied": 0
   }
  },
  {
@@ -931,7 +967,8 @@
     "thrombosis_prediction": 9.3,
     "toxicology": 13.3
    },
-   "databases_same_sign": 9
+   "databases_same_sign": 9,
+   "databases_tied": 0
   },
   "silent": {
    "difference": -9.0,
@@ -956,7 +993,8 @@
     "thrombosis_prediction": 2.7,
     "toxicology": -11.7
    },
-   "databases_same_sign": 8
+   "databases_same_sign": 8,
+   "databases_tied": 0
   },
   "visible": {
    "difference": -2.3,
@@ -981,7 +1019,8 @@
     "thrombosis_prediction": -12.0,
     "toxicology": -1.7
    },
-   "databases_same_sign": 8
+   "databases_same_sign": 7,
+   "databases_tied": 1
   }
  },
  {
@@ -1016,7 +1055,8 @@
     "thrombosis_prediction": 1.3,
     "toxicology": 0.8
    },
-   "databases_same_sign": 8
+   "databases_same_sign": 8,
+   "databases_tied": 0
   },
   "silent": {
    "difference": -10.6,
@@ -1041,7 +1081,8 @@
     "thrombosis_prediction": -3.3,
     "toxicology": 3.3
    },
-   "databases_same_sign": 9
+   "databases_same_sign": 9,
+   "databases_tied": 0
   },
   "visible": {
    "difference": 5.8,
@@ -1066,7 +1107,8 @@
     "thrombosis_prediction": 2.0,
     "toxicology": -4.2
    },
-   "databases_same_sign": 8
+   "databases_same_sign": 8,
+   "databases_tied": 1
   }
  },
  {
@@ -1101,7 +1143,8 @@
     "thrombosis_prediction": -6.0,
     "toxicology": -1.7
    },
-   "databases_same_sign": 5
+   "databases_same_sign": 5,
+   "databases_tied": 0
   },
   "silent": {
    "difference": -4.4,
@@ -1126,7 +1169,8 @@
     "thrombosis_prediction": 10.0,
     "toxicology": 10.8
    },
-   "databases_same_sign": 8
+   "databases_same_sign": 8,
+   "databases_tied": 0
   },
   "visible": {
    "difference": 2.5,
@@ -1151,7 +1195,8 @@
     "thrombosis_prediction": -4.0,
     "toxicology": -9.2
    },
-   "databases_same_sign": 7
+   "databases_same_sign": 7,
+   "databases_tied": 0
   }
  },
  {
@@ -1187,6 +1232,7 @@
     "toxicology": -8.3
    },
    "databases_same_sign": 6,
+   "databases_tied": 1,
    "seed_pairs_same_sign": 9,
    "seed_pairs_range": [
     -3.0,
@@ -1216,7 +1262,8 @@
     "thrombosis_prediction": -12.7,
     "toxicology": -3.3
    },
-   "databases_same_sign": 8,
+   "databases_same_sign": 7,
+   "databases_tied": 1,
    "seed_pairs_same_sign": 8,
    "seed_pairs_range": [
     -4.6,
@@ -1247,6 +1294,7 @@
     "toxicology": 11.7
    },
    "databases_same_sign": 8,
+   "databases_tied": 1,
    "seed_pairs_same_sign": 9,
    "seed_pairs_range": [
     2.2,
@@ -1286,7 +1334,8 @@
     "thrombosis_prediction": 2.0,
     "toxicology": 11.7
    },
-   "databases_same_sign": 9
+   "databases_same_sign": 9,
+   "databases_tied": 1
   },
   "silent": {
    "difference": -7.0,
@@ -1311,7 +1360,8 @@
     "thrombosis_prediction": 20.0,
     "toxicology": -5.8
    },
-   "databases_same_sign": 8
+   "databases_same_sign": 8,
+   "databases_tied": 0
   },
   "visible": {
    "difference": -3.9,
@@ -1336,7 +1386,8 @@
     "thrombosis_prediction": -22.0,
     "toxicology": -5.8
    },
-   "databases_same_sign": 8
+   "databases_same_sign": 8,
+   "databases_tied": 0
   }
  },
  {
@@ -1371,7 +1422,8 @@
     "thrombosis_prediction": 6.7,
     "toxicology": 3.3
    },
-   "databases_same_sign": 10
+   "databases_same_sign": 10,
+   "databases_tied": 0
   },
   "silent": {
    "difference": -9.3,
@@ -1396,7 +1448,8 @@
     "thrombosis_prediction": 7.3,
     "toxicology": -9.2
    },
-   "databases_same_sign": 9
+   "databases_same_sign": 9,
+   "databases_tied": 0
   },
   "visible": {
    "difference": 0.5,
@@ -1421,7 +1474,8 @@
     "thrombosis_prediction": -14.0,
     "toxicology": 5.8
    },
-   "databases_same_sign": 6
+   "databases_same_sign": 6,
+   "databases_tied": 0
   }
  },
  {
@@ -1456,7 +1510,8 @@
     "thrombosis_prediction": 4.7,
     "toxicology": -6.7
    },
-   "databases_same_sign": 7
+   "databases_same_sign": 7,
+   "databases_tied": 0
   },
   "silent": {
    "difference": -10.9,
@@ -1481,7 +1536,8 @@
     "thrombosis_prediction": -6.7,
     "toxicology": 8.3
    },
-   "databases_same_sign": 9
+   "databases_same_sign": 9,
+   "databases_tied": 0
   },
   "visible": {
    "difference": 7.3,
@@ -1506,7 +1562,8 @@
     "thrombosis_prediction": 2.0,
     "toxicology": -1.7
    },
-   "databases_same_sign": 8
+   "databases_same_sign": 8,
+   "databases_tied": 0
   }
  },
  {
@@ -1541,7 +1598,8 @@
     "thrombosis_prediction": -0.0,
     "toxicology": 1.7
    },
-   "databases_same_sign": 6
+   "databases_same_sign": 6,
+   "databases_tied": 1
   },
   "silent": {
    "difference": -8.7,
@@ -1566,7 +1624,8 @@
     "thrombosis_prediction": 6.0,
     "toxicology": 11.7
    },
-   "databases_same_sign": 9
+   "databases_same_sign": 9,
+   "databases_tied": 0
   },
   "visible": {
    "difference": 3.0,
@@ -1591,7 +1650,8 @@
     "thrombosis_prediction": -6.0,
     "toxicology": -13.3
    },
-   "databases_same_sign": 7
+   "databases_same_sign": 7,
+   "databases_tied": 0
   }
  },
  {
@@ -1652,6 +1712,7 @@
     "thrombosis_prediction": 10.7
    },
    "databases_same_sign": 5,
+   "databases_tied": 0,
    "seed_pairs_same_sign": 9,
    "seed_pairs_range": [
     3.0,
@@ -1676,6 +1737,7 @@
     "thrombosis_prediction": -2.7
    },
    "databases_same_sign": 3,
+   "databases_tied": 0,
    "seed_pairs_same_sign": 6,
    "seed_pairs_range": [
     -0.4,
@@ -1700,6 +1762,7 @@
     "thrombosis_prediction": -8.0
    },
    "databases_same_sign": 4,
+   "databases_tied": 0,
    "seed_pairs_same_sign": 9,
    "seed_pairs_range": [
     -12.1,
@@ -1733,6 +1796,7 @@
     "thrombosis_prediction": 3.3
    },
    "databases_same_sign": 5,
+   "databases_tied": 0,
    "seed_pairs_same_sign": 9,
    "seed_pairs_range": [
     3.5,
@@ -1757,6 +1821,7 @@
     "thrombosis_prediction": 10.7
    },
    "databases_same_sign": 4,
+   "databases_tied": 0,
    "seed_pairs_same_sign": 9,
    "seed_pairs_range": [
     3.9,
@@ -1781,6 +1846,7 @@
     "thrombosis_prediction": -14.0
    },
    "databases_same_sign": 4,
+   "databases_tied": 0,
    "seed_pairs_same_sign": 9,
    "seed_pairs_range": [
     -15.2,
@@ -1814,6 +1880,7 @@
     "thrombosis_prediction": 4.7
    },
    "databases_same_sign": 4,
+   "databases_tied": 1,
    "seed_pairs_same_sign": 8,
    "seed_pairs_range": [
     0.0,
@@ -1838,6 +1905,7 @@
     "thrombosis_prediction": 2.7
    },
    "databases_same_sign": 4,
+   "databases_tied": 0,
    "seed_pairs_same_sign": 9,
    "seed_pairs_range": [
     1.7,
@@ -1862,6 +1930,7 @@
     "thrombosis_prediction": -7.3
    },
    "databases_same_sign": 4,
+   "databases_tied": 0,
    "seed_pairs_same_sign": 9,
    "seed_pairs_range": [
     -12.6,
@@ -1894,7 +1963,8 @@
     "superhero": 13.5,
     "thrombosis_prediction": 0.0
    },
-   "databases_same_sign": 5,
+   "databases_same_sign": 3,
+   "databases_tied": 2,
    "seed_pairs_same_sign": 9,
    "seed_pairs_range": [
     4.8,
@@ -1918,7 +1988,8 @@
     "superhero": 1.3,
     "thrombosis_prediction": 15.3
    },
-   "databases_same_sign": 4,
+   "databases_same_sign": 3,
+   "databases_tied": 1,
    "seed_pairs_same_sign": 9,
    "seed_pairs_range": [
     2.6,
@@ -1943,6 +2014,7 @@
     "thrombosis_prediction": -15.3
    },
    "databases_same_sign": 4,
+   "databases_tied": 0,
    "seed_pairs_same_sign": 9,
    "seed_pairs_range": [
     -16.5,
@@ -1975,7 +2047,8 @@
     "superhero": 9.6,
     "thrombosis_prediction": 16.0
    },
-   "databases_same_sign": 4
+   "databases_same_sign": 4,
+   "databases_tied": 0
   },
   "silent": {
    "difference": 1.0,
@@ -1994,7 +2067,8 @@
     "superhero": 5.1,
     "thrombosis_prediction": -6.0
    },
-   "databases_same_sign": 2
+   "databases_same_sign": 2,
+   "databases_tied": 0
   },
   "visible": {
    "difference": -8.5,
@@ -2013,7 +2087,8 @@
     "superhero": -14.7,
     "thrombosis_prediction": -10.0
    },
-   "databases_same_sign": 3
+   "databases_same_sign": 3,
+   "databases_tied": 2
   }
  },
  {
@@ -2041,7 +2116,8 @@
     "superhero": 12.8,
     "thrombosis_prediction": 8.7
    },
-   "databases_same_sign": 5
+   "databases_same_sign": 4,
+   "databases_tied": 1
   },
   "silent": {
    "difference": 5.8,
@@ -2060,7 +2136,8 @@
     "superhero": 5.1,
     "thrombosis_prediction": 7.3
    },
-   "databases_same_sign": 4
+   "databases_same_sign": 4,
+   "databases_tied": 0
   },
   "visible": {
    "difference": -13.1,
@@ -2079,7 +2156,8 @@
     "superhero": -17.9,
     "thrombosis_prediction": -16.0
    },
-   "databases_same_sign": 5
+   "databases_same_sign": 5,
+   "databases_tied": 0
   }
  },
  {
@@ -2107,7 +2185,8 @@
     "superhero": 9.0,
     "thrombosis_prediction": 12.7
    },
-   "databases_same_sign": 5
+   "databases_same_sign": 5,
+   "databases_tied": 0
   },
   "silent": {
    "difference": 6.2,
@@ -2126,7 +2205,8 @@
     "superhero": 7.1,
     "thrombosis_prediction": 3.3
    },
-   "databases_same_sign": 5
+   "databases_same_sign": 5,
+   "databases_tied": 0
   },
   "visible": {
    "difference": -15.3,
@@ -2145,7 +2225,8 @@
     "superhero": -16.0,
     "thrombosis_prediction": -16.0
    },
-   "databases_same_sign": 5
+   "databases_same_sign": 5,
+   "databases_tied": 0
   }
  },
  {
@@ -2173,7 +2254,8 @@
     "superhero": 7.7,
     "thrombosis_prediction": 8.0
    },
-   "databases_same_sign": 4
+   "databases_same_sign": 4,
+   "databases_tied": 0
   },
   "silent": {
    "difference": 4.3,
@@ -2192,7 +2274,8 @@
     "superhero": 2.6,
     "thrombosis_prediction": 4.0
    },
-   "databases_same_sign": 3
+   "databases_same_sign": 3,
+   "databases_tied": 0
   },
   "visible": {
    "difference": -9.4,
@@ -2211,7 +2294,8 @@
     "superhero": -10.3,
     "thrombosis_prediction": -12.0
    },
-   "databases_same_sign": 5
+   "databases_same_sign": 5,
+   "databases_tied": 0
   }
  },
  {
@@ -2239,7 +2323,8 @@
     "superhero": 16.0,
     "thrombosis_prediction": 3.3
    },
-   "databases_same_sign": 5
+   "databases_same_sign": 5,
+   "databases_tied": 0
   },
   "silent": {
    "difference": 5.5,
@@ -2258,7 +2343,8 @@
     "superhero": 0.0,
     "thrombosis_prediction": 16.7
    },
-   "databases_same_sign": 4
+   "databases_same_sign": 3,
+   "databases_tied": 1
   },
   "visible": {
    "difference": -14.3,
@@ -2277,7 +2363,8 @@
     "superhero": -16.0,
     "thrombosis_prediction": -20.0
    },
-   "databases_same_sign": 5
+   "databases_same_sign": 5,
+   "databases_tied": 0
   }
  },
  {
@@ -2305,7 +2392,8 @@
     "superhero": 12.2,
     "thrombosis_prediction": 1.3
    },
-   "databases_same_sign": 5
+   "databases_same_sign": 4,
+   "databases_tied": 1
   },
   "silent": {
    "difference": 8.9,
@@ -2324,7 +2412,8 @@
     "superhero": 7.7,
     "thrombosis_prediction": 12.7
    },
-   "databases_same_sign": 5
+   "databases_same_sign": 5,
+   "databases_tied": 0
   },
   "visible": {
    "difference": -16.0,
@@ -2343,7 +2432,8 @@
     "superhero": -19.9,
     "thrombosis_prediction": -14.0
    },
-   "databases_same_sign": 5
+   "databases_same_sign": 5,
+   "databases_tied": 0
   }
  }
 ]

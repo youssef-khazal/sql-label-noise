@@ -70,7 +70,9 @@ def compare(x_runs, y_runs, key, splits, label):
                      "ci_questions": [round(float(np.percentile(bq, 2.5)), 1), round(float(np.percentile(bq, 97.5)), 1)],
                      "ci_databases": [round(float(np.percentile(bd, 2.5)), 1), round(float(np.percentile(bd, 97.5)), 1)],
                      "by_database": {db: round(float(v), 1) for db, v in by_db.items()},
-                     "databases_same_sign": int(sum(np.sign(v) == np.sign(est) for v in by_db.values()))}
+                     # rounded first: an exact tie computed in floating point (e.g. -0.0000001) is a tie, not agreement
+                     "databases_same_sign": int(sum(np.sign(round(float(v), 6)) == np.sign(round(float(est), 6)) and round(float(v), 6) != 0 for v in by_db.values())),
+                     "databases_tied": int(sum(round(float(v), 6) == 0 for v in by_db.values()))}
         if len(x_runs) == 3 and len(y_runs) == 3:
             pair = []
             for xr in x_runs:
@@ -78,7 +80,7 @@ def compare(x_runs, y_runs, key, splits, label):
                     _, _, Xi = rates([xr], key, splits)
                     _, _, Yi = rates([yr], key, splits)
                     pair.append(100 * (Yi[o] - Xi[o]).mean())
-            res[name]["seed_pairs_same_sign"] = int(sum(np.sign(p) == np.sign(est) for p in pair))
+            res[name]["seed_pairs_same_sign"] = int(sum(np.sign(round(p, 6)) == np.sign(round(float(est), 6)) and round(p, 6) != 0 for p in pair))
             res[name]["seed_pairs_range"] = [round(float(min(pair)), 1), round(float(max(pair)), 1)]
     return res
 

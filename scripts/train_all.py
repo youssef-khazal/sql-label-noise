@@ -14,9 +14,11 @@ import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SEEDS = {1: 3407, 2: 1, 3: 2}
-DATA = {"B": "data/train_B_original.jsonl", "C": "data/train_C_corrected.jsonl"}
-ORDER = [("C", 1), ("B", 1), ("C", 2), ("B", 2), ("C", 3), ("B", 3)]
+SEEDS = {1: 3407, 2: 1, 3: 2, 4: 3, 5: 4, 6: 5}
+DATA = {"B": "data/train_B_original.jsonl", "C": "data/train_C_corrected.jsonl", "E": "data/train_E_correctness.jsonl"}
+ORDER = [("C", 1), ("B", 1), ("C", 2), ("B", 2), ("C", 3), ("B", 3),
+         # extension 2 (docs/extension2_plan.md): control arm E, then three more runs of B and C
+         ("E", 1), ("E", 2), ("E", 3), ("B", 4), ("C", 4), ("B", 5), ("C", 5), ("B", 6), ("C", 6)]
 
 
 def log(msg: str) -> None:
