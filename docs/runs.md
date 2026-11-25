@@ -93,3 +93,7 @@ harness/results/.
   visible 13.0/13.9/16.0. D minus C, silent errors, three runs each: +5.9 points (CI over questions 1.2 to
   10.7, over databases 1.4 to 9.6, all 9 run pairs positive). Held-out, references differ (153): D matches the
   original reference 39/38/40 times, the corrected one 57/61/53.
+- **25 Nov.** Git history rewritten before publication to remove assistant co-author lines from commit
+  messages (contents and dates of every commit unchanged; 24 commits). Commit references updated: plan
+  `8fa8dbe`, predictions `02a5c85`, development results and frozen checkers `baf4089`, extension plan
+  `a91c49a`.

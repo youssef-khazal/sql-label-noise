@@ -1,6 +1,6 @@
 # Predictions: results
 
-Judged 19 November 2026 against `docs/predictions.md` (registered at commit `75627ee`, before any
+Judged 19 November 2026 against `docs/predictions.md` (registered at commit `02a5c85`, before any
 fine-tuned model was evaluated), with the rule written in each prediction. Numbers: test databases,
 `results/summary_test.json`, `results/stats.json`, `logs/heldout.log`. "B", "C" = mean of three seeds.
 **Held 5, failed 8, mixed 1.**
@@ -36,7 +36,7 @@ fine-tuned model was evaluated), with the rule written in each prediction. Numbe
   A, and finds the corrected answer less often) but smaller than predicted. The models were given the
   corrected wording of each question, which favours the corrected answer for every model.
 
-## Extension (registered in `docs/extension_plan.md`, commit `d20f005`, before its runs)
+## Extension (registered in `docs/extension_plan.md`, commit `a91c49a`, before its runs)
 
 Judged 23 November 2026. Test databases; D and OmniSQL are one run each. **Held 5, failed 4.**
 

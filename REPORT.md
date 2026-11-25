@@ -269,8 +269,8 @@ measured on both counts. B1 gains nothing (-1.7 points). One run each, so this c
 
 ## 12. Predictions
 
-Registered before the runs (`docs/predictions.md`, commit 75627ee; `docs/extension_plan.md`, commit
-d20f005), judged in `docs/predictions_results.md`.
+Registered before the runs (`docs/predictions.md`, commit 02a5c85; `docs/extension_plan.md`, commit
+a91c49a), judged in `docs/predictions_results.md`.
 
 - **Main (14): 5 held, 8 failed, 1 mixed.** Held: fine-tuning helps both arms by at least 4 to 8 points (P2);
   B has at least 2 points more silent errors than C (P5); the answer-key alignment (P6); C reaches the 8B
