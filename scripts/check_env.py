@@ -3,7 +3,7 @@ import os
 import sys
 import time
 
-# Everything printed is also saved to logs/check_env.log, so the result can be read directly.
+# Everything printed is also saved to logs/check_env.log, so the result can be read from the log.
 os.makedirs(os.path.join(os.path.dirname(__file__), "..", "logs"), exist_ok=True)
 _log = open(os.path.join(os.path.dirname(__file__), "..", "logs", "check_env.log"), "w", encoding="utf-8")
 

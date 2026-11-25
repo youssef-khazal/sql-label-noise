@@ -1,7 +1,6 @@
 # Training on wrong answers: label noise and silent errors in a small text-to-SQL model
 
-Youssef Khazal, November 2026. Follow-up to
-[sql-agent-reliability](../sql-agent-reliability), which measured how often a small local model answers
+Follow-up to [sql-agent-reliability](../sql-agent-reliability), which measured how often a small local model answers
 database questions wrongly without any warning.
 
 ## Summary
@@ -321,7 +320,7 @@ search done in November 2026 and should be read as "not found", not "does not ex
 - Qwen3 may have seen BIRD questions in pre-training; this affects all 4B models equally.
 - "Silent error" uses BIRD's strict rule: an answer with an extra column counts as wrong. The previous project
   found that about a quarter of silent errors are of this kind (extra columns, rounding).
-- Not reviewed by a human expert in text-to-SQL; audited before publication.
+- Not reviewed by a human expert in text-to-SQL.
 
 ## 15. Costs
 

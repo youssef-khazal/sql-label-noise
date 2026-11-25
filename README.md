@@ -89,7 +89,7 @@ python scripts/summary.py test; python scripts/stats.py
 | `results/` | Summaries and statistics |
 | `logs/` | Every training, conversion and evaluation log |
 
-## Credits and licences
+## Licences
 
 Code: MIT. Benchmark-derived files:
 CC BY-SA 4.0 ([DATA_LICENSE.md](DATA_LICENSE.md)). BIRD-Platinum (ReViSQL, arXiv 2603.20004) is used but not
