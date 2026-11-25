@@ -1,0 +1,10 @@
+# Training and conversion (Windows, Python 3.12, CUDA 12.8; versions used for every run)
+torch==2.11.0
+unsloth==2026.11.5
+transformers==5.17.0
+peft
+datasets
+huggingface_hub
+# Evaluation harness (harness/requirements.txt) and analysis
+numpy
+# Also needed: Ollama 0.40.13, llama.cpp b12466 (scripts/setup_llamacpp.py downloads it)
