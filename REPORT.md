@@ -1,6 +1,6 @@
 # Training on wrong answers: label noise and silent errors in a small text-to-SQL model
 
-Follow-up to [sql-agent-reliability](../sql-agent-reliability) (link to update at publication), which measured how
+Follow-up to [sql-agent-reliability](https://github.com/youssef-khazal/sql-agent-reliability), which measured how
 often a small local model answers database questions wrongly without any warning.
 
 ## Summary
@@ -281,7 +281,7 @@ The agent's trial queries catch the alias crashes of section 6: C1 gains 8.2 poi
 
 Registered before the runs they concern: `docs/predictions.md` (commit bbc33e8), `docs/extension_plan.md`
 (7c65d93), `docs/extension2_plan.md` (77b6453); judged in `docs/predictions_results.md`. Commit times are local to
-the author's machine; the repository was first made public on (date of publication).
+the author's machine; the repository was first made public on 29 November 2026.
 
 - **Main (14): 5 held, 8 failed, 1 mixed** (judged on runs 1-3). Held: fine-tuning helps both arms (P2); B at least
   2 points more silent errors than C (P5); the answer-key gap (P6); C reaches the 8B (P12); runs within 4 points

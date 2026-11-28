@@ -7,7 +7,7 @@ same questions with the original answers (B) and with the corrected ones (C), si
 answers, **silent errors** (the query runs and returns a wrong result), visible errors (the query fails), and
 whether a checker can still tell right from wrong.
 
-Follow-up to [sql-agent-reliability](../sql-agent-reliability) (link to update at publication), which measured
+Follow-up to [sql-agent-reliability](https://github.com/youssef-khazal/sql-agent-reliability), which measured
 silent errors of untrained local models. Full write-up: [REPORT.md](REPORT.md).
 
 ## Results
