@@ -305,12 +305,13 @@ The intervals in this report are descriptive and not corrected for the many comp
   difference with supervised fine-tuning of a 4B model; plausible reasons: RL from an execution reward versus
   imitation of the label, model size, and a short fine-tuning on 2,000 examples that mostly teaches format. On the
   reworded questions, C is more accurate than B (+6.9, 0.7 to 13.5).
-- **ReViSQL** (Zhu, Jin, Choi, Kang; arXiv 2603.20004): created BIRD-Platinum; RL on it improves large models by
-  8-16% over BIRD Train. Among other error types, it notes BIRD Train's missing `DISTINCT` in counts, a pattern
+- **ReViSQL** (Zhu, Jin, Choi, Kang; arXiv 2603.20004): created BIRD-Platinum; RL on it improves Qwen3-235B by
+  11-16% over training on BIRD Train. Among other error types, it notes BIRD Train's missing `DISTINCT` in counts, a pattern
   visible here too (walkthrough).
 - **Annotation errors in BIRD:** Wretblad et al. (arXiv 2402.12243, 2024) on noise in BIRD's questions and gold
-  queries; Jin et al. (arXiv 2601.08778; CIDR 2026) corrected Mini-Dev (Arcwise-Plat-SQL) and showed rankings
-  change.
+  queries; Jin et al. (PVLDB 19(5), 2026, arXiv 2601.08778; and CIDR 2026, "Text-to-SQL Benchmarks are
+  Broken") found high error rates in BIRD and Spider 2.0, corrected Mini-Dev (Arcwise-Plat-SQL) and showed that
+  rankings change.
 - **Label noise in LLM fine-tuning:** Li and Sen (arXiv 2604.12469, 2026): label noise is the most harmful kind of
   noise in fine-tuning, measured on accuracy. Gekhman et al. (arXiv 2405.05904): fine-tuning on unknown facts
   encourages hallucination.
