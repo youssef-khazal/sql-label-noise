@@ -11,3 +11,28 @@
 2026-11-17 14:35:39 B3: start (seed 2)
 2026-11-17 17:36:15 B3: done after 3.01 h
 2026-11-17 17:36:15 all runs finished
+2026-11-25 18:54:50 C1: adapter exists, skipped
+2026-11-25 18:54:50 B1: adapter exists, skipped
+2026-11-25 18:54:50 C2: adapter exists, skipped
+2026-11-25 18:54:50 B2: adapter exists, skipped
+2026-11-25 18:54:50 C3: adapter exists, skipped
+2026-11-25 18:54:50 B3: adapter exists, skipped
+2026-11-25 18:54:50 E1: start (seed 3407)
+2026-11-25 22:04:15 E1: done after 3.16 h
+2026-11-25 22:04:15 E2: start (seed 1)
+2026-11-26 01:09:10 E2: done after 3.08 h
+2026-11-26 01:09:10 E3: start (seed 2)
+2026-11-26 04:14:01 E3: done after 3.08 h
+2026-11-26 04:14:01 B4: start (seed 3)
+2026-11-26 07:18:11 B4: done after 3.07 h
+2026-11-26 07:18:11 C4: start (seed 3)
+2026-11-26 10:23:08 C4: done after 3.08 h
+2026-11-26 10:23:08 B5: start (seed 4)
+2026-11-26 13:27:15 B5: done after 3.07 h
+2026-11-26 13:27:15 C5: start (seed 4)
+2026-11-26 16:32:20 C5: done after 3.08 h
+2026-11-26 16:32:20 B6: start (seed 5)
+2026-11-26 19:36:31 B6: done after 3.07 h
+2026-11-26 19:36:31 C6: start (seed 5)
+2026-11-26 22:42:46 C6: done after 3.10 h
+2026-11-26 22:42:46 all runs finished

@@ -1,0 +1,4 @@
+B1: removed 2 template lines
+2026-11-25 18:35 B1: with /no_think {'wrong': 72, 'correct': 115, 'error': 44} | without {'wrong': 71, 'correct': 111, 'error': 49} | identical query 186/231 | 1082 s
+C1: removed 2 template lines
+2026-11-25 18:54 C1: with /no_think {'wrong': 70, 'correct': 101, 'error': 60} | without {'wrong': 65, 'correct': 101, 'error': 65} | identical query 173/231 | 1128 s

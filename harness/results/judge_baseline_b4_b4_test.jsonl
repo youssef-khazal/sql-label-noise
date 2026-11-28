@@ -1,0 +1,171 @@
+{"question_id": 1149, "db_id": "thrombosis_prediction", "outcome": "wrong", "says_correct": false, "confidence": 70.0, "problem": "The query is not correct because it is not considering the count of in-patients and out-patients separately, but instead it is calculating the difference between the number of in-patients and out-pati"}
+{"question_id": 1150, "db_id": "thrombosis_prediction", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1152, "db_id": "thrombosis_prediction", "outcome": "wrong", "says_correct": false, "confidence": 60.0, "problem": "The query is not correct because the 'Admission' field in the Patient table is not the same as the 'Diagnosis' field in the Examination table. The Admission field in the Patient table is either '+' or"}
+{"question_id": 1153, "db_id": "thrombosis_prediction", "outcome": "correct", "says_correct": false, "confidence": 90.0, "problem": "The query is joining the Patient and Laboratory tables on ID, but the question asks for the diagnosis of patient ID 30609, which is in the Examination table, not the Patient table."}
+{"question_id": 1155, "db_id": "thrombosis_prediction", "outcome": "correct", "says_correct": false, "confidence": 80.0, "problem": "The query is joining the Patient and Laboratory tables on ID, but the question is about patients with LDH beyond normal range, which is in the Laboratory table. However, the query is correct in that i"}
+{"question_id": 1156, "db_id": "thrombosis_prediction", "outcome": "correct", "says_correct": false, "confidence": 80.0, "problem": "The query is using the wrong column for the age calculation. The age is calculated as SUBTRACT(year(current_timestamp), year(Birthday)), but the query is using CAST(CURRENT_DATE AS TEXT) - CAST(T1.Bir"}
+{"question_id": 1157, "db_id": "thrombosis_prediction", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1164, "db_id": "thrombosis_prediction", "outcome": "correct", "says_correct": false, "confidence": 60.0, "problem": "Thrombosis is an integer, not a string"}
+{"question_id": 1169, "db_id": "thrombosis_prediction", "outcome": "correct", "says_correct": false, "confidence": 60.0, "problem": "Wrong filter value"}
+{"question_id": 1171, "db_id": "thrombosis_prediction", "outcome": "wrong", "says_correct": false, "confidence": 80.0, "problem": "The query is incorrect because the 'Examination Date' is not a column in the Patient table, and the join condition is incorrect."}
+{"question_id": 1187, "db_id": "thrombosis_prediction", "outcome": "correct", "says_correct": false, "confidence": 80.0, "problem": "The query is not correct because the 'Date' column in the Laboratory table is a primary key, and the same ID can have multiple entries for different dates. So, the query may return multiple IDs for th"}
+{"question_id": 1195, "db_id": "thrombosis_prediction", "outcome": "correct", "says_correct": false, "confidence": 80.0, "problem": "The query is joining Patient and Laboratory tables, but the Diagnosis in the Patient table is not the same as in the Examination table. The question refers to the Diagnosis in the Examination table, b"}
+{"question_id": 1198, "db_id": "thrombosis_prediction", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The table 'Examination' has a column named 'Diagnosis', but the 'Patient' table also has a column named 'Diagnosis'. The query is joining the two tables on 'ID', but the 'Diagnosis' column in the 'Pat"}
+{"question_id": 1201, "db_id": "thrombosis_prediction", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is missing the condition that the diagnosis is 'RA susp.'"}
+{"question_id": 1205, "db_id": "thrombosis_prediction", "outcome": "wrong", "says_correct": false, "confidence": 60.0, "problem": "The query is checking for UA > 6.5 and SEX = 'F' but the question is about whether the patient's uric acid is within the normal range, which depends on the sex. The query is missing the condition for "}
+{"question_id": 1208, "db_id": "thrombosis_prediction", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The query is wrong because the column name in the Laboratory table is 'GPT' but the question says 'ALT glutamic pylvic transaminase (GPT)' which is not correct"}
+{"question_id": 1209, "db_id": "thrombosis_prediction", "outcome": "correct", "says_correct": false, "confidence": 80.0, "problem": "The query is joining the wrong tables. The correct table to join is 'Examination' instead of 'Patient'."}
+{"question_id": 1220, "db_id": "thrombosis_prediction", "outcome": "correct", "says_correct": false, "confidence": 80.0, "problem": "The query is wrong because the column name is UN, but the question says urea nitrogen (UN) is 29, which is correct. However, the problem is that the same ID is repeated in the result, which is due to "}
+{"question_id": 1229, "db_id": "thrombosis_prediction", "outcome": "correct", "says_correct": false, "confidence": 60.0, "problem": "The query is wrong because the birthday is not in the correct format to calculate age"}
+{"question_id": 1231, "db_id": "thrombosis_prediction", "outcome": "correct", "says_correct": false, "confidence": 60.0, "problem": "The query is incorrect because the 'Birthday' column is a DATE type, and the condition strftime('%Y', T1.Birthday) BETWEEN '1936' AND '1956' is not correct. The correct condition should be strftime('%"}
+{"question_id": 1238, "db_id": "thrombosis_prediction", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The HGB column is not in the Patient table, but in the Laboratory table"}
+{"question_id": 1241, "db_id": "thrombosis_prediction", "outcome": "wrong", "says_correct": false, "confidence": 70.0, "problem": "The query is not correct because the table name is wrong. The correct table name is 'Laboratory'."}
+{"question_id": 1242, "db_id": "thrombosis_prediction", "outcome": "wrong", "says_correct": false, "confidence": 80.0, "problem": "The query is incorrect because it uses T1.SEX = 'F' to filter for female patients, but the question does not specify gender. Also, the condition T1.Birthday LIKE '1984%' is incorrect because it filter"}
+{"question_id": 1247, "db_id": "thrombosis_prediction", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is wrong because the FG column is not in the Laboratory table"}
+{"question_id": 1251, "db_id": "thrombosis_prediction", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1255, "db_id": "thrombosis_prediction", "outcome": "correct", "says_correct": false, "confidence": 60.0, "problem": "The query is joining the wrong tables. The correct table to use is 'Examination' instead of 'Laboratory'."}
+{"question_id": 1256, "db_id": "thrombosis_prediction", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "CRP is not a column in the Patient table"}
+{"question_id": 1275, "db_id": "thrombosis_prediction", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is incorrect because the 'CENTROMEA' and 'SSB' columns are not in the 'Patient' table, but in the 'Laboratory' table."}
+{"question_id": 1281, "db_id": "thrombosis_prediction", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1028, "db_id": "european_football_2", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1029, "db_id": "european_football_2", "outcome": "wrong", "says_correct": false, "confidence": 70.0, "problem": "The query is not correct because the Team_Attributes table is not joined with the Team table, so the team names are not included in the result."}
+{"question_id": 1030, "db_id": "european_football_2", "outcome": "correct", "says_correct": false, "confidence": 60.0, "problem": "The query is wrong because the 'season' is not '2015/2016' but '2016/2017'"}
+{"question_id": 1032, "db_id": "european_football_2", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1035, "db_id": "european_football_2", "outcome": "correct", "says_correct": false, "confidence": 70.0, "problem": "The query is not correct because the Team_Attributes table is not joined with the Team table, so the team_fifa_api_id is not unique."}
+{"question_id": 1036, "db_id": "european_football_2", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The query is wrong because the SUM(buildUpPlayPassing) is not correct. The SUM is not needed, and the AVG is not correct. The AVG is not of buildUpPlayPassing, but of buildUpPlayPassingClass."}
+{"question_id": 1039, "db_id": "european_football_2", "outcome": "correct", "says_correct": false, "confidence": 70.0, "problem": "The query is wrong because the player name is not Ahmed Samir Farag but Aaron Appindangoye"}
+{"question_id": 1044, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1048, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1068, "db_id": "european_football_2", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is wrong because the Player_Attributes table has a column called 'date' which is not the same as the date in the Match table. The date in the Player_Attributes table is the date of the playe"}
+{"question_id": 1078, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1079, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1080, "db_id": "european_football_2", "outcome": "correct", "says_correct": false, "confidence": 60.0, "problem": "The table name is wrong, it should be Player_Attributes"}
+{"question_id": 1091, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1092, "db_id": "european_football_2", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1094, "db_id": "european_football_2", "outcome": "wrong", "says_correct": false, "confidence": 60.0, "problem": "The query is wrong because the player names are not in the Player_Attributes table"}
+{"question_id": 1096, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1098, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1102, "db_id": "european_football_2", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1103, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1105, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1107, "db_id": "european_football_2", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1110, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1113, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1114, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1116, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1122, "db_id": "european_football_2", "outcome": "correct", "says_correct": false, "confidence": 60.0, "problem": "The query is wrong because the player_api_id is not the same as the player_fifa_api_id in the Player table"}
+{"question_id": 1130, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1133, "db_id": "european_football_2", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1135, "db_id": "european_football_2", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is wrong because the Player_Attributes table is not connected to the Player table, so the player_api_id is not unique. Also, the player_api_id is not the ID of the player, but the FIFA API I"}
+{"question_id": 1136, "db_id": "european_football_2", "outcome": "correct", "says_correct": false, "confidence": 60.0, "problem": "The query is not correct. The question asks for players who have the highest potential score for crossing, but the query is filtering for the highest value of crossing, not the highest potential score"}
+{"question_id": 1139, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1141, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1145, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 1146, "db_id": "european_football_2", "outcome": "correct", "says_correct": false, "confidence": 60.0, "problem": "The 'Match' table has a column called 'away_team_goal', but the 'Team' table does not have a column that contains the full name of the away team. The correct table to join on is the 'Team' table, whic"}
+{"question_id": 1147, "db_id": "european_football_2", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 719, "db_id": "superhero", "outcome": "correct", "says_correct": false, "confidence": 90.0, "problem": "The query counts the number of superheroes with the power 'Super Strength' and height over 200cm, but the problem is that the same superhero can have multiple powers, so the count may be incorrect"}
+{"question_id": 723, "db_id": "superhero", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The query counts the number of superheroes with blue eyes and the power of agility, but the problem is that the eye_colour_id is not the same as the colour.id. The eye_colour_id is a foreign key to th"}
+{"question_id": 724, "db_id": "superhero", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The query is missing the hair_colour_id = colour.id condition"}
+{"question_id": 726, "db_id": "superhero", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 728, "db_id": "superhero", "outcome": "wrong", "says_correct": false, "confidence": 70.0, "problem": "The query is not correct. The eye_colour_id is not the same as the eye_colour_id in the superhero table. The eye_colour_id is a foreign key in the superhero table, but the query is using the eye_colou"}
+{"question_id": 730, "db_id": "superhero", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The query is missing the 'superpower' table"}
+{"question_id": 732, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 90.0, "problem": ""}
+{"question_id": 733, "db_id": "superhero", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The query counts the number of gold-eyed superheroes published by Marvel Comics, but the problem says 'gold-eyed' refers to eye_colour_id = colour.id, which is not the case here."}
+{"question_id": 736, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 90.0, "problem": "The query is correct"}
+{"question_id": 737, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 738, "db_id": "superhero", "outcome": "correct", "says_correct": false, "confidence": 90.0, "problem": "The attribute_name is not 'Durability' in the attribute table"}
+{"question_id": 739, "db_id": "superhero", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The query is missing the 'power_name' = 'Death Touch' condition in the WHERE clause"}
+{"question_id": 740, "db_id": "superhero", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The query counts the number of female superheroes with strength value 100, but the problem says 'how many female superheroes have a strength value of 100' which is the same as the query. However, the "}
+{"question_id": 743, "db_id": "superhero", "outcome": "wrong", "says_correct": false, "confidence": 60.0, "problem": "The query is missing the count of superheroes published by Marvel Comics"}
+{"question_id": 744, "db_id": "superhero", "outcome": "wrong", "says_correct": false, "confidence": 70.0, "problem": "The query is using the wrong table name. The correct table name is 'publisher'."}
+{"question_id": 747, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 750, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 751, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 753, "db_id": "superhero", "outcome": "correct", "says_correct": false, "confidence": 80.0, "problem": "The query is joining the 'superhero' and 'colour' tables, but the 'eye_colour_id' is a foreign key to the 'colour' table. However, the 'eye_colour_id' is not necessarily a foreign key to the 'colour' "}
+{"question_id": 761, "db_id": "superhero", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The query is not correct because the inner join is not properly filtering the male superheroes. The inner join is not correctly filtering the male superheroes, and the WHERE clause is not properly fil"}
+{"question_id": 764, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 765, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 766, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 90.0, "problem": "None"}
+{"question_id": 769, "db_id": "superhero", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The attribute_name is not 'durability' in the attribute table"}
+{"question_id": 772, "db_id": "superhero", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The query is missing the join with the colour table"}
+{"question_id": 773, "db_id": "superhero", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The query is missing the condition that hair_colour_id = skin_colour_id"}
+{"question_id": 779, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 781, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 90.0, "problem": ""}
+{"question_id": 785, "db_id": "superhero", "outcome": "correct", "says_correct": false, "confidence": 90.0, "problem": "The alignment table is not connected to the superhero table correctly"}
+{"question_id": 786, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 790, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 791, "db_id": "superhero", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 794, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 90.0, "problem": ""}
+{"question_id": 796, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 90.0, "problem": ""}
+{"question_id": 797, "db_id": "superhero", "outcome": "correct", "says_correct": false, "confidence": 90.0, "problem": "The query is joining the colour table twice, but the hair_colour_id and eye_colour_id are in the superhero table, so the correct query should be to join the colour table once for eye_colour_id and onc"}
+{"question_id": 798, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 800, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 801, "db_id": "superhero", "outcome": "correct", "says_correct": false, "confidence": 60.0, "problem": "The query is wrong because the gender_id = 1 is female, and gender_id = 2 is male, but the question says the ratio is male / female"}
+{"question_id": 806, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 819, "db_id": "superhero", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The query is missing the condition that the weight_kg is NULL or 0, and the eye_colour_id is 7 or 1"}
+{"question_id": 822, "db_id": "superhero", "outcome": "correct", "says_correct": false, "confidence": 70.0, "problem": "The query is missing the 'alignment' table"}
+{"question_id": 824, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 825, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 829, "db_id": "superhero", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 531, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 532, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 533, "db_id": "codebase_community", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 539, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 537, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 544, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 547, "db_id": "codebase_community", "outcome": "correct", "says_correct": false, "confidence": 60.0, "problem": "The score is not in the posts table"}
+{"question_id": 549, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 555, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 557, "db_id": "codebase_community", "outcome": "correct", "says_correct": false, "confidence": 60.0, "problem": "The query is using the wrong table for the age condition. The users table has the Age column, but the query is using the posts table's Score column, which is not correct."}
+{"question_id": 563, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 565, "db_id": "codebase_community", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 567, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 568, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 571, "db_id": "codebase_community", "outcome": "wrong", "says_correct": false, "confidence": 60.0, "problem": "The query is wrong because the join condition is wrong. The correct join condition is T1.OwnerUserId = 24, not T1.Id = T2.PostId."}
+{"question_id": 572, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 573, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 576, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 584, "db_id": "codebase_community", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 586, "db_id": "codebase_community", "outcome": "wrong", "says_correct": false, "confidence": 80.0, "problem": "The query is incorrect because the 'Title' column is not in the 'posts' table. The correct column is 'Title' in the 'posts' table."}
+{"question_id": 587, "db_id": "codebase_community", "outcome": "wrong", "says_correct": false, "confidence": 80.0, "problem": "The tags table is not joined with the posts table correctly. The tags are stored as a string in the Tags column of the posts table, so the Tags column should be split into individual tags, and then jo"}
+{"question_id": 592, "db_id": "codebase_community", "outcome": "wrong", "says_correct": false, "confidence": 70.0, "problem": "The query counts the number of users who have more than 5 badges, but the question asks for the number of users who have more than 5 badges. However, the query is incorrect because it counts the numbe"}
+{"question_id": 598, "db_id": "codebase_community", "outcome": "wrong", "says_correct": false, "confidence": 80.0, "problem": "The query is wrong because it is trying to calculate the percentage difference between the number of 'Student' badges given in 2010 and 2011, but the query is not correct. The query is trying to calcu"}
+{"question_id": 604, "db_id": "codebase_community", "outcome": "wrong", "says_correct": false, "confidence": 60.0, "problem": "The query is not correct because the COUNT(T1.Id) is not the count of posts per user, but the count of all posts in the table"}
+{"question_id": 629, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 633, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 634, "db_id": "codebase_community", "outcome": "wrong", "says_correct": false, "confidence": 70.0, "problem": "The query is not correct because the table name is wrong. The correct table name is 'users' not 'users'"}
+{"question_id": 639, "db_id": "codebase_community", "outcome": "wrong", "says_correct": false, "confidence": 60.0, "problem": "Tags is a TEXT field, not a column name"}
+{"question_id": 669, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 671, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 672, "db_id": "codebase_community", "outcome": "correct", "says_correct": false, "confidence": 70.0, "problem": "The query is incorrect because the FavoriteCount is not the same as the favorite amount of the post. The FavoriteCount is the number of favorites for the post, but the question is about the total favo"}
+{"question_id": 678, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 687, "db_id": "codebase_community", "outcome": "correct", "says_correct": false, "confidence": 70.0, "problem": "The Score column in the posts table is not the same as the Score column in the comments table"}
+{"question_id": 694, "db_id": "codebase_community", "outcome": "wrong", "says_correct": false, "confidence": 80.0, "problem": "The query is incorrect because the title 'Analysing wind data with R' is not present in the posts table"}
+{"question_id": 704, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 705, "db_id": "codebase_community", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 707, "db_id": "codebase_community", "outcome": "correct", "says_correct": false, "confidence": 70.0, "problem": "The posts table has a column named CreaionDate, but the query uses CreationDate, which is a typo"}
+{"question_id": 710, "db_id": "codebase_community", "outcome": "correct", "says_correct": false, "confidence": 80.0, "problem": "The query is wrong because the table name is 'comments' but the column name is 'Score' which is not correct. The correct column name is 'Score' in the comments table, but the problem is that the query"}
+{"question_id": 716, "db_id": "codebase_community", "outcome": "wrong", "says_correct": false, "confidence": 70.0, "problem": "The query is joining the comments and users tables, but the UpVotes column is not in the comments table. It is in the users table, so the query is incorrect."}
+{"question_id": 89, "db_id": "financial", "outcome": "wrong", "says_correct": false, "confidence": 80.0, "problem": "The query is wrong because the 'East Bohemia' is not in the A3 column of the district table"}
+{"question_id": 92, "db_id": "financial", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The table 'district' does not have a column 'salary' or 'A11' is not the average salary"}
+{"question_id": 93, "db_id": "financial", "outcome": "wrong", "says_correct": false, "confidence": 60.0, "problem": "A3 is not 'North Bohemia' but 'Prague'"}
+{"question_id": 94, "db_id": "financial", "outcome": "wrong", "says_correct": false, "confidence": 60.0, "problem": "The query is not correct. The question asks for the account numbers of female clients who are the oldest and have the lowest average salary. The query only selects the oldest female client, but the qu"}
+{"question_id": 95, "db_id": "financial", "outcome": "wrong", "says_correct": false, "confidence": 80.0, "problem": "The question is about the youngest client and highest average salary, but the query is not using the A11 column from the district table, and the tables are not joined correctly"}
+{"question_id": 98, "db_id": "financial", "outcome": "wrong", "says_correct": false, "confidence": 80.0, "problem": "The query is missing the condition that the account has the lowest approved amount"}
+{"question_id": 99, "db_id": "financial", "outcome": "correct", "says_correct": false, "confidence": 80.0, "problem": "The query is missing the condition that the account opening date is in 1993"}
+{"question_id": 100, "db_id": "financial", "outcome": "wrong", "says_correct": false, "confidence": 50.0, "problem": "The query is missing the condition that the account was opened"}
+{"question_id": 115, "db_id": "financial", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 116, "db_id": "financial", "outcome": "wrong", "says_correct": false, "confidence": 80.0, "problem": "The query is not correct because it is not filtering for the client whose loan was approved first on 1993/7/5"}
+{"question_id": 117, "db_id": "financial", "outcome": "correct", "says_correct": false, "confidence": 50.0, "problem": "The query is not correct because the loan table has no 'amount' column, but the 'amount' column is in the 'loan' table."}
+{"question_id": 118, "db_id": "financial", "outcome": "wrong", "says_correct": false, "confidence": 60.0, "problem": "The query is wrong because the loan table has a status field, but the question is about the account table's status."}
+{"question_id": 125, "db_id": "financial", "outcome": "wrong", "says_correct": false, "confidence": 90.0, "problem": "The query is not correct. The unemployment rate is not from 1995 to 1996, but from A12 and A13, which are 2015 and 2016. Also, the query is not filtering for the correct status of the loan, which is '"}
+{"question_id": 128, "db_id": "financial", "outcome": "wrong", "says_correct": true, "confidence": 90.0, "problem": ""}
+{"question_id": 136, "db_id": "financial", "outcome": "wrong", "says_correct": false, "confidence": 80.0, "problem": "The query is wrong because the 'date' column is in the account table, but the question is about the loan date."}
+{"question_id": 137, "db_id": "financial", "outcome": "wrong", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 152, "db_id": "financial", "outcome": "wrong", "says_correct": false, "confidence": 80.0, "problem": "The query is incorrect because the 'A3' column is not the region name, but the 'A2' column is. Also, the 'A15' column is the average number of crimes committed in 1995, but the query is not filtering "}
+{"question_id": 159, "db_id": "financial", "outcome": "wrong", "says_correct": false, "confidence": 80.0, "problem": "The client_id is not in the client table"}
+{"question_id": 168, "db_id": "financial", "outcome": "correct", "says_correct": true, "confidence": 100.0, "problem": ""}
+{"question_id": 169, "db_id": "financial", "outcome": "wrong", "says_correct": false, "confidence": 60.0, "problem": "The query is not correct because it is joining the tables in a way that may not be correct. For example, the 'disp' table is joined with 'account' and 'client' tables, but the 'disp' table may not hav"}
+{"question_id": 173, "db_id": "financial", "outcome": "wrong", "says_correct": false, "confidence": 60.0, "problem": "The query is not correct. The 'k_symbol' column is not the same as the 'purpose' of the payment. The 'k_symbol' is the name of the payment, not the purpose."}
+{"question_id": 186, "db_id": "financial", "outcome": "wrong", "says_correct": true, "confidence": 90.0, "problem": ""}
+{"question_id": 192, "db_id": "financial", "outcome": "wrong", "says_correct": false, "confidence": 90.0, "problem": "The status 'C' is not the correct filter for running contract. 'C' is for OK so far, 'D' is for running contract, client in debt."}

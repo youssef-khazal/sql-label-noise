@@ -1,0 +1,35 @@
+{
+ "source": "baseline_e3",
+ "model_fitted_on": "baseline_e3",
+ "split": "test",
+ "questions": 232,
+ "answers_that_ran": 169,
+ "wrong_among_all_that_ran": 0.426,
+ "auroc": 0.861,
+ "at_frozen_cutoffs": {
+  "answer_20pct": {
+   "cutoff": 0.7876,
+   "answered": 0.237,
+   "wrong_among_answered": 0.091,
+   "n": 55
+  },
+  "answer_30pct": {
+   "cutoff": 0.6966,
+   "answered": 0.332,
+   "wrong_among_answered": 0.143,
+   "n": 77
+  },
+  "answer_40pct": {
+   "cutoff": 0.6098,
+   "answered": 0.414,
+   "wrong_among_answered": 0.198,
+   "n": 96
+  },
+  "answer_50pct": {
+   "cutoff": 0.466,
+   "answered": 0.474,
+   "wrong_among_answered": 0.218,
+   "n": 110
+  }
+ }
+}

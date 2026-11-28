@@ -1,15 +1,26 @@
-NAME                  ID              SIZE      MODIFIED               
-qwen3-4b-d3:latest    475604726853    2.5 GB    Less than a second ago    
-qwen3-4b-d2:latest    29074ad8a172    2.5 GB    About a minute ago        
-qwen3-4b-d1:latest    f3189b14186a    2.5 GB    2 days ago                
-omnisql-7b:latest     7165d27e7add    4.7 GB    5 days ago                
-qwen3:4b              359d7dd4bcda    2.5 GB    7 days ago                
-qwen3-4b-b3:latest    bd1941ca1aa0    2.5 GB    7 days ago                
-qwen3-4b-c3:latest    8ef73834f96e    2.5 GB    7 days ago                
-qwen3-4b-b2:latest    4112312c77a3    2.5 GB    7 days ago                
-qwen3-4b-c2:latest    b551037c6811    2.5 GB    7 days ago                
-qwen3-4b-b1:latest    3fb0e0ce0b7c    2.5 GB    7 days ago                
-qwen3-4b-c1:latest    f4866b286d83    2.5 GB    7 days ago                
-qwen3-4b-a:latest     aa87f9619888    2.5 GB    7 days ago                
-qwen2.5-coder:7b      dae161e27b0e    4.7 GB    13 days ago               
-qwen3:8b              500a1f067a9f    5.2 GB    4 weeks ago               
+NAME                      ID              SIZE      MODIFIED               
+qwen3-4b-c6:latest        2691bbbdd1a1    2.5 GB    Less than a second ago    
+qwen3-4b-c5:latest        37a3cdfbe354    2.5 GB    2 minutes ago             
+qwen3-4b-c4:latest        df13d4ef33c0    2.5 GB    4 minutes ago             
+qwen3-4b-b6:latest        65140be72424    2.5 GB    7 minutes ago             
+qwen3-4b-b5:latest        55aff6515a91    2.5 GB    9 minutes ago             
+qwen3-4b-b4:latest        70f68d3ba0b4    2.5 GB    11 minutes ago            
+qwen3-4b-e3:latest        2f4c3b8bb7c4    2.5 GB    14 minutes ago            
+qwen3-4b-e2:latest        50c3ae5be011    2.5 GB    16 minutes ago            
+qwen3-4b-e1:latest        24392c3aae92    2.5 GB    19 minutes ago            
+qwen3-4b-c1-nnt:latest    dd0787c0e88b    2.5 GB    28 hours ago              
+qwen3-4b-b1-nnt:latest    c7521147ab05    2.5 GB    29 hours ago              
+qwen3-4b-d3:latest        475604726853    2.5 GB    43 hours ago              
+qwen3-4b-d2:latest        29074ad8a172    2.5 GB    43 hours ago              
+qwen3-4b-d1:latest        f3189b14186a    2.5 GB    4 days ago                
+omnisql-7b:latest         7165d27e7add    4.7 GB    6 days ago                
+qwen3:4b                  359d7dd4bcda    2.5 GB    9 days ago                
+qwen3-4b-b3:latest        bd1941ca1aa0    2.5 GB    9 days ago                
+qwen3-4b-c3:latest        8ef73834f96e    2.5 GB    9 days ago                
+qwen3-4b-b2:latest        4112312c77a3    2.5 GB    9 days ago                
+qwen3-4b-c2:latest        b551037c6811    2.5 GB    9 days ago                
+qwen3-4b-b1:latest        3fb0e0ce0b7c    2.5 GB    9 days ago                
+qwen3-4b-c1:latest        f4866b286d83    2.5 GB    9 days ago                
+qwen3-4b-a:latest         aa87f9619888    2.5 GB    9 days ago                
+qwen2.5-coder:7b          dae161e27b0e    4.7 GB    2 weeks ago               
+qwen3:8b                  500a1f067a9f    5.2 GB    4 weeks ago               
