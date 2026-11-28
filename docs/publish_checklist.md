@@ -1,4 +1,4 @@
-# Before publishing (done 29 November 2026)
+# Before publishing (done 28 November 2026)
 
 - [x] Audit, findings fixed or stated as limits.
 - [x] Walkthrough written and checked against REPORT.md.
