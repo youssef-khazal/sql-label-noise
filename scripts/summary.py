@@ -16,7 +16,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 R = ROOT / "harness" / "results"
-MODELS = ["a", "b1", "b2", "b3", "c1", "c2", "c3", "d1", "d2", "d3", "omnisql"]
+MODELS = ["a", "b1", "b2", "b3", "b4", "b5", "b6", "c1", "c2", "c3", "c4", "c5", "c6", "e1", "e2", "e3", "d1", "d2", "d3", "omnisql"]
 
 
 def lines(name):
@@ -78,8 +78,8 @@ def main() -> None:
     res = {}
     for key in ("original", "fixed"):
         res[key] = {m: one(m, key, split) for m in MODELS}
-        for arm in ("b", "c", "d"):
-            ms = [res[key][f"{arm}{i}"] for i in (1, 2, 3) if res[key].get(f"{arm}{i}")]
+        for arm in ("b", "c", "d", "e"):
+            ms = [res[key][f"{arm}{i}"] for i in range(1, 7) if res[key].get(f"{arm}{i}")]
             if ms:
                 res[key][f"{arm.upper()} mean"] = {k: round(sum(x[k] for x in ms if x.get(k) is not None) / len(ms), 3)
                                                    for k in ms[0] if all(x.get(k) is not None for x in ms)}

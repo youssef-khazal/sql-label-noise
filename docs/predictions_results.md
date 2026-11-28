@@ -63,3 +63,24 @@ What the extension adds:
 - **C1 with the agent** is the best combination measured: 55.8% correct and 25.5% silent errors (corrected
   key), the highest accuracy tied with OmniSQL and the fewest silent errors of any setup. B1 gains nothing
   from the agent (-1.7 points).
+
+## Extension 2 (registered in `docs/extension2_plan.md`, commit `eb439d2`, before its runs)
+
+Judged 28 November 2026 (`results/stats_runs.json`, `results/summary_*.json`, `logs/hf_check.log`,
+`logs/no_think_check.log`). Six runs of B and C, three of E. **Held 5, failed 2.**
+
+| | Prediction | Result | Verdict |
+|---|---|---|---|
+| PX1 | Ollama vs training-time accuracy within 4 points, silent within 6 (B1, C2) | B1: 103 vs 105 correct, 114 vs 118 silent; C2: 110 vs 114, 99 vs 106 (of 266) | **Held** |
+| PX2 | Without " /no_think", one-shot test accuracy of B1 and C1 changes by at most 3 points | B1 -1.7 (115 to 111 of 231); C1 0.0 | **Held** |
+| PX3 | E's silent errors at least 3 points below B's (dev + test, corrected key) | -2.7 (runs and questions CI -6.8 to +1.3) | **Failed** |
+| PX4 | E's silent errors within 2 points of C's | E minus C +2.3 (C minus E -2.3, CI -5.7 to +0.7) | **Failed** |
+| PX5 | Six runs: C minus B silent errors at most -3, CI excluding 0 (dev + test) | -5.0 (CI -8.6 to -1.6; database t-interval -8.4 to -1.6; 10 of 11 databases lower; all 6 C runs below all 6 B runs, one-sided p = 1/924) | **Held** |
+| PX6 | Six runs, test only: C minus B silent between -2 and -8 | -3.9 (CI -8.6 to +0.7) | **Held** |
+| PX7 | Six runs, dev + test: C minus B accuracy within plus or minus 4 | +2.6 (CI -0.9 to +6.1) | **Held** |
+
+What it adds: with six runs per arm the silent-error effect of corrected labels is robust on all 497 questions
+and on the 372 whose wording is unchanged (-4.4, CI -8.2 to -0.6), and suggestive on the test databases alone.
+E splits it roughly in half between the result-changing corrections (E minus B -2.7) and the style-only rewrites
+(C minus E -2.3); neither half is clear on its own, so the effect cannot be attributed to correctness alone.
+On BIRD's original key the silent-error difference disappears (-1.0, CI -4.6 to +2.4).

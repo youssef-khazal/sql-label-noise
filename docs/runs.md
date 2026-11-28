@@ -101,3 +101,6 @@ harness/results/.
   were counted as agreeing (C minus B silent: test 3 of 5 lower, 1 tied, not 4 of 5; development and test 9 of 11,
   1 tied, not 10 of 11); fixed. New `scripts/stats_runs.py` (run-level bootstrap, database t-intervals, same-text
   vs reworded). Extension 2 planned (`docs/extension2_plan.md`, G1-G4) before its runs.
+- **25-28 Nov.** Extension 2 (`docs/extension2_plan.md`): G1 and G2 checks; E1-E3, B4-B6, C4-C6 trained
+  (about 3.1 h each), converted, evaluated on development and test databases, held-out checked; no failure.
+  Judged in `docs/predictions_results.md`: 5 held, 2 failed.
