@@ -26,6 +26,8 @@ silent errors of untrained local models. Full write-up: [REPORT.md](REPORT.md).
 | Qwen2.5-Coder 7B, no training (previous project) | 52.4% | 26.8% | 20.8% |
 | C1 + agent (1 run) | **55.8%** | **25.5%** | 13.9% |
 
+![Silent errors and correct answers for each training run, on all 497 evaluation questions: the six runs trained on expert-corrected answers all have fewer silent errors than the six runs trained on the original answers, while accuracy overlaps](docs/images/label_noise_runs.png)
+
 - **Corrected training answers mean fewer silent errors, at no measurable cost or gain in accuracy.** Over all
   497 evaluation questions, C makes 5.0 points fewer silent errors than B (95% interval including run-to-run
   variation: 1.6 to 8.6; 10 of 11 databases; all six C runs below all six B runs); 4.4 points on the questions
@@ -62,7 +64,7 @@ the result rests on all 497 questions, not on the 231 test questions alone (REPO
    5 test databases once, on both answer keys.
 5. **Analysis**: `scripts/summary.py`, `stats.py`, `stats_runs.py` (bootstrap over runs and questions, database
    t-intervals, run ordering), `run_heldout.py` (374 held-out training questions); `check_numbers.py`
-   recomputes the headline numbers from the raw result files.
+   recomputes the headline numbers from the raw result files; `make_figure.py` draws the figure above.
 
 ## Reproduce
 
