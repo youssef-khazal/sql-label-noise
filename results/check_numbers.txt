@@ -1,12 +1,18 @@
 OK  test corrected A c: recomputed 35.50, stated 35.5
 OK  test corrected A s: recomputed 35.50, stated 35.5
 OK  test corrected A v: recomputed 29.00, stated 29.0
-OK  test corrected B c: recomputed 46.61, stated 46.6
-OK  test corrected B s: recomputed 31.89, stated 31.9
-OK  test corrected B v: recomputed 21.50, stated 21.5
-OK  test corrected C c: recomputed 46.75, stated 46.8
-OK  test corrected C s: recomputed 27.13, stated 27.1
-OK  test corrected C v: recomputed 26.12, stated 26.1
+OK  test corrected B c: recomputed 47.11, stated 47.1
+OK  test corrected B s: recomputed 30.74, stated 30.7
+OK  test corrected B v: recomputed 22.15, stated 22.1
+OK  test corrected C c: recomputed 48.85, stated 48.9
+OK  test corrected C s: recomputed 26.84, stated 26.8
+OK  test corrected C v: recomputed 24.31, stated 24.3
+OK  test corrected E c: recomputed 45.17, stated 45.2
+OK  test corrected E s: recomputed 27.99, stated 28.0
+OK  test corrected E v: recomputed 26.84, stated 26.8
+OK  test corrected Coder 7B c: recomputed 52.38, stated 52.4
+OK  test corrected Coder 7B s: recomputed 26.84, stated 26.8
+OK  test corrected Coder 7B v: recomputed 20.78, stated 20.8
 OK  test corrected D c: recomputed 52.67, stated 52.7
 OK  test corrected D s: recomputed 33.04, stated 33.0
 OK  test corrected D v: recomputed 14.29, stated 14.3
@@ -19,12 +25,12 @@ OK  test corrected 8B v: recomputed 19.48, stated 19.5
 OK  test original A c: recomputed 34.63, stated 34.6
 OK  test original A s: recomputed 35.50, stated 35.5
 OK  test original A v: recomputed 29.87, stated 29.9
-OK  test original B c: recomputed 47.76, stated 47.8
-OK  test original B s: recomputed 30.30, stated 30.3
-OK  test original B v: recomputed 21.93, stated 21.9
-OK  test original C c: recomputed 44.01, stated 44.0
-OK  test original C s: recomputed 29.15, stated 29.1
-OK  test original C v: recomputed 26.84, stated 26.8
+OK  test original B c: recomputed 48.34, stated 48.4
+OK  test original B s: recomputed 29.00, stated 29.0
+OK  test original B v: recomputed 22.66, stated 22.6
+OK  test original C c: recomputed 46.03, stated 46.0
+OK  test original C s: recomputed 29.29, stated 29.3
+OK  test original C v: recomputed 24.68, stated 24.7
 OK  test original D c: recomputed 51.37, stated 51.4
 OK  test original D s: recomputed 33.62, stated 33.6
 OK  test original D v: recomputed 15.01, stated 15.0
@@ -35,17 +41,21 @@ OK  test original 8B c: recomputed 38.53, stated 38.5
 OK  test original 8B s: recomputed 42.42, stated 42.4
 OK  test original 8B v: recomputed 19.05, stated 19.0
 OK  test questions scored: recomputed 231.00, stated 231
-OK  C-B silent, test corrected: recomputed -4.76, stated -4.8
-OK  C-B correct, test corrected: recomputed 0.14, stated 0.1
-OK  B-C correct, original key: recomputed 3.75, stated 3.8
-OK  key gap B: recomputed 1.15, stated 1.2
-OK  key gap C: recomputed -2.74, stated -2.7
-OK  key gap B minus C: recomputed 3.90, stated 3.9
-OK  D-C silent: recomputed 5.92, stated 5.9
-OK  D-B correct: recomputed 6.06, stated 6.1
-OK  C-8B silent: recomputed -12.27, stated -12.3
-OK  C-B silent, dev+test: recomputed -6.17, stated -6.2
-OK  C-B correct, dev+test: recomputed 2.95, stated 3.0
+OK  C-B silent, test corrected: recomputed -3.90, stated -3.9
+OK  C-B correct, test corrected: recomputed 1.73, stated 1.7
+OK  B-C correct, original key, test: recomputed 2.31, stated 2.3
+OK  key gap B minus C, test: recomputed 4.04, stated 4.0
+OK  D-C silent, test: recomputed 6.20, stated 6.2
+OK  D-B correct, test: recomputed 5.56, stated 5.6
+OK  C-8B silent, test: recomputed -12.55, stated -12.6
+OK  C-8B correct, test: recomputed 7.72, stated 7.7
+OK  C-B silent, dev+test: recomputed -5.03, stated -5.0
+OK  C-B correct, dev+test: recomputed 2.58, stated 2.6
+OK  E-B silent, dev+test: recomputed -2.72, stated -2.7
+OK  C-E silent, dev+test: recomputed -2.31, stated -2.3
+OK  D-C silent, dev+test: recomputed 7.41, stated 7.4
+OK  B silent errors, run totals: recomputed 1043.00, stated 1043
+OK  C silent errors, run totals: recomputed 893.00, stated 893
 OK  BIRD-Platinum questions: recomputed 2462.00, stated 2462
 OK  original queries failing: recomputed 41.00, stated 41
 OK  corrected queries failing: recomputed 0.00, stated 0
@@ -64,11 +74,17 @@ OK  held-out c1 matches corrected: recomputed 71.00, stated 71
 OK  held-out d1 differ n: recomputed 153.00, stated 153
 OK  held-out d1 matches original: recomputed 39.00, stated 39
 OK  held-out d1 matches corrected: recomputed 57.00, stated 57
+OK  held-out e1 differ n: recomputed 153.00, stated 153
+OK  held-out e1 matches original: recomputed 31.00, stated 31
+OK  held-out e1 matches corrected: recomputed 68.00, stated 68
+OK  held-out c6 differ n: recomputed 153.00, stated 153
+OK  held-out c6 matches original: recomputed 26.00, stated 26
+OK  held-out c6 matches corrected: recomputed 69.00, stated 69
 OK  agent a correct: recomputed 46.75, stated 46.8
 OK  agent c1 correct: recomputed 55.84, stated 55.8
 OK  agent b1 correct: recomputed 46.32, stated 46.3
 OK  agent c1 silent: recomputed 25.54, stated 25.5
-OK  B T-alias crashes: recomputed 108.00, stated 108
-OK  B visible errors (3 runs): recomputed 149.00, stated 149
+OK  B T-alias crashes: recomputed 212.00, stated 212
+OK  B visible errors (6 runs): recomputed 307.00, stated 307
 
-72 of 72 checks match
+88 of 88 checks match

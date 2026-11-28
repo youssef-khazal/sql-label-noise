@@ -34,22 +34,25 @@ def arm(tags, key, split="test"):
 CHECKS = []
 
 
-def check(label, value, stated, tol=0.05):
+def check(label, value, stated, tol=0.1):
+    # tolerance 0.1: summary.py rounds each run to one decimal before averaging the runs of an arm
     ok = abs(value - stated) <= tol
     CHECKS.append(ok)
     print(f"{'OK ' if ok else 'MISMATCH'} {label}: recomputed {value:.2f}, stated {stated}")
 
 
 def main():
-    B, C, D = ["b1", "b2", "b3"], ["c1", "c2", "c3"], ["d1", "d2", "d3"]
+    B, C, D = [f"b{i}" for i in range(1, 7)], [f"c{i}" for i in range(1, 7)], ["d1", "d2", "d3"]
+    E = ["e1", "e2", "e3"]
     stated = {  # test, corrected key: correct, silent, visible (REPORT section 6, README, walkthrough Part 6)
-        "A": (["a"], (35.5, 35.5, 29.0)), "B": (B, (46.6, 31.9, 21.5)), "C": (C, (46.8, 27.1, 26.1)),
+        "A": (["a"], (35.5, 35.5, 29.0)), "B": (B, (47.1, 30.7, 22.1)), "C": (C, (48.9, 26.8, 24.3)),
+        "E": (E, (45.2, 28.0, 26.8)), "Coder 7B": (["coder"], (52.4, 26.8, 20.8)),
         "D": (D, (52.7, 33.0, 14.3)), "OmniSQL": (["omnisql"], (55.8, 33.3, 10.8)), "8B": ([""], (41.1, 39.4, 19.5))}
     for name, (tags, vals) in stated.items():
         a = arm(tags, "fixed")
         for k, v in zip("csv", vals):
             check(f"test corrected {name} {k}", a[k], v)
-    stated_o = {"A": (["a"], (34.6, 35.5, 29.9)), "B": (B, (47.8, 30.3, 21.9)), "C": (C, (44.0, 29.1, 26.8)),
+    stated_o = {"A": (["a"], (34.6, 35.5, 29.9)), "B": (B, (48.4, 29.0, 22.6)), "C": (C, (46.0, 29.3, 24.7)),
                 "D": (D, (51.4, 33.6, 15.0)), "OmniSQL": (["omnisql"], (51.1, 38.1, 10.8)), "8B": ([""], (38.5, 42.4, 19.0))}
     for name, (tags, vals) in stated_o.items():
         a = arm(tags, "original")
@@ -58,18 +61,17 @@ def main():
     n = rates("a", "fixed")[1]
     check("test questions scored", n, 231, 0)
     b, c = arm(B, "fixed"), arm(C, "fixed")
-    check("C-B silent, test corrected", c["s"] - b["s"], -4.8)
-    check("C-B correct, test corrected", c["c"] - b["c"], 0.1)
+    check("C-B silent, test corrected", c["s"] - b["s"], -3.9)
+    check("C-B correct, test corrected", c["c"] - b["c"], 1.7)
     bo, co = arm(B, "original"), arm(C, "original")
-    check("B-C correct, original key", bo["c"] - co["c"], 3.8)
-    check("key gap B", bo["c"] - b["c"], 1.2)
-    check("key gap C", co["c"] - c["c"], -2.7)
-    check("key gap B minus C", (bo["c"] - b["c"]) - (co["c"] - c["c"]), 3.9)
+    check("B-C correct, original key, test", bo["c"] - co["c"], 2.3)
+    check("key gap B minus C, test", (bo["c"] - b["c"]) - (co["c"] - c["c"]), 4.0)
     d = arm(D, "fixed")
-    check("D-C silent", d["s"] - c["s"], 5.9)
-    check("D-B correct", d["c"] - b["c"], 6.1)
+    check("D-C silent, test", d["s"] - c["s"], 6.2)
+    check("D-B correct, test", d["c"] - b["c"], 5.6)
     e = arm([""], "fixed")
-    check("C-8B silent", c["s"] - e["s"], -12.3)
+    check("C-8B silent, test", c["s"] - e["s"], -12.6)
+    check("C-8B correct, test", c["c"] - e["c"], 7.7)
     # development + test pooled (497 questions)
     def pooled(tags):
         tot = {"s": 0, "c": 0}
@@ -80,8 +82,14 @@ def main():
                 tot["c"] += sum(r["outcome"] == "correct" for r in rs)
         return {k: 100 * v / (497 * len(tags)) for k, v in tot.items()}
     pb, pc = pooled(B), pooled(C)
-    check("C-B silent, dev+test", pc["s"] - pb["s"], -6.2)
-    check("C-B correct, dev+test", pc["c"] - pb["c"], 3.0)
+    check("C-B silent, dev+test", pc["s"] - pb["s"], -5.0)
+    check("C-B correct, dev+test", pc["c"] - pb["c"], 2.6)
+    pe, pd = pooled(E), pooled(D)
+    check("E-B silent, dev+test", pe["s"] - pb["s"], -2.7)
+    check("C-E silent, dev+test", pc["s"] - pe["s"], -2.3)
+    check("D-C silent, dev+test", pd["s"] - pc["s"], 7.4)
+    check("B silent errors, run totals", sum(pooled([t])["s"] * 4.97 for t in B), 1043, 1.5)
+    check("C silent errors, run totals", sum(pooled([t])["s"] * 4.97 for t in C), 893, 1.5)
     # data checks
     L = [json.loads(l) for l in (ROOT / "data" / "labels_check.jsonl").read_text(encoding="utf-8").splitlines()]
     check("BIRD-Platinum questions", len(L), 2462, 0)
@@ -92,7 +100,7 @@ def main():
     tr = [x for x in L if x["platinum_split"] == "train" and x["db_id"] != "works_cycles"]
     check("training questions", len(tr), 1976, 0)
     # held-out: references differ
-    for t, (o, cc) in {"a": (19, 43), "b1": (34, 50), "c1": (29, 71), "d1": (39, 57)}.items():
+    for t, (o, cc) in {"a": (19, 43), "b1": (34, 50), "c1": (29, 71), "d1": (39, 57), "e1": (31, 68), "c6": (26, 69)}.items():
         H = rows(f"heldout_{t}.jsonl")
         dd = [h for h in H if h["references_differ"]]
         check(f"held-out {t} differ n", len(dd), 153, 0)
@@ -111,8 +119,8 @@ def main():
             if r["outcome"] == "error":
                 tot += 1
                 al += bool(re.search(r"no such column: T\d+\.", r["error"] or ""))
-    check("B T-alias crashes", al, 108, 0)
-    check("B visible errors (3 runs)", tot, 149, 0)
+    check("B T-alias crashes", al, 212, 0)
+    check("B visible errors (6 runs)", tot, 307, 0)
     # trainable parameters
     log = (ROOT / "logs" / "smoke_8192.log").read_text(encoding="utf-8")
     m = re.search(r"Trainable parameters = ([\d,]+)", log)

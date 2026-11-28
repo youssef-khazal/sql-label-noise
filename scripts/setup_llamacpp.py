@@ -3,7 +3,8 @@ and its Windows CPU binaries (llama-quantize). Used by to_ollama.py to produce Q
 same format as the qwen3:8b model of the previous project (Ollama's own importer no longer offers
 Q4_K_M from safetensors). Also installs the converter's `gguf` package (from the same release).
 
-    python scripts/setup_llamacpp.py
+    python scripts/setup_llamacpp.py            # b12466, the release used for every model here
+    python scripts/setup_llamacpp.py --latest   # newest release with Windows CPU binaries
 """
 
 from __future__ import annotations
@@ -19,6 +20,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 TOOLS = ROOT / "tools"
+PINNED = "b12466"  # release used for every conversion in this project (logs/llama_cpp_version.txt)
 
 
 def get(url: str) -> bytes:
@@ -31,7 +33,10 @@ def main() -> None:
     TOOLS.mkdir(exist_ok=True)
     # The newest release that ships Windows CPU binaries (some releases have none); converter and
     # binaries are taken from that same release so that they match.
-    releases = json.loads(get("https://api.github.com/repos/ggml-org/llama.cpp/releases?per_page=40"))
+    if "--latest" in sys.argv[1:]:
+        releases = json.loads(get("https://api.github.com/repos/ggml-org/llama.cpp/releases?per_page=40"))
+    else:
+        releases = [json.loads(get(f"https://api.github.com/repos/ggml-org/llama.cpp/releases/tags/{PINNED}"))]
     pattern = re.compile(r"win.*(cpu.*x64|x64.*cpu).*\.zip$", re.I)
     rel = asset = None
     for r in releases:
