@@ -1,7 +1,7 @@
 """The one-shot prompt of the previous project, copied unchanged so that training and evaluation see
 exactly the same input.
 
-Source: sql-agent-reliability, commit 5740794113d30e98d8e0af6550ad0f90d485a000 (16 Nov 2026),
+Source: sql-agent-reliability, commit 27da0dd6dca0fdf92d895483f761d2e8af1ec916 (16 Nov 2026),
 src/sqlagent/oneshot.py (PROMPT) and src/sqlagent/db.py (schema_text, without the data dictionary,
 which the main runs did not use). Only the database location differs: BIRD Train instead of Mini-Dev.
 """

@@ -1,7 +1,7 @@
 # Evaluation harness (copied, not modified)
 
 `src/` and `scripts/` are an exact copy of the previous project, sql-agent-reliability, at commit
-`5740794113d30e98d8e0af6550ad0f90d485a000` (16 November 2026), so that the fine-tuned models are measured
+`27da0dd6dca0fdf92d895483f761d2e8af1ec916` (16 November 2026), so that the fine-tuned models are measured
 by the same code, prompts, scoring, split and abstention method. Nothing in these two folders is edited;
 any change needed is made in a separate file outside `harness/` and recorded in `docs/runs.md`.
 

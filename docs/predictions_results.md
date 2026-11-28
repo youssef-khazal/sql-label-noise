@@ -1,6 +1,6 @@
 # Predictions: results
 
-Judged 19 November 2026 against `docs/predictions.md` (registered at commit `02a5c85`, before any
+Judged 19 November 2026 against `docs/predictions.md` (registered at commit `bbc33e8`, before any
 fine-tuned model was evaluated), with the rule written in each prediction. Numbers: test databases,
 `results/summary_test.json`, `results/stats.json`, `logs/heldout.log`. "B", "C" = mean of three seeds.
 **Held 5, failed 8, mixed 1.**
@@ -36,7 +36,7 @@ fine-tuned model was evaluated), with the rule written in each prediction. Numbe
   A, and finds the corrected answer less often) but smaller than predicted. The models were given the
   corrected wording of each question, which favours the corrected answer for every model.
 
-## Extension (registered in `docs/extension_plan.md`, commit `a91c49a`, before its runs)
+## Extension (registered in `docs/extension_plan.md`, commit `7c65d93`, before its runs)
 
 Judged 23 November 2026. Test databases; D and OmniSQL are one run each. **Held 5, failed 4.**
 
@@ -64,7 +64,7 @@ What the extension adds:
   key), the highest accuracy tied with OmniSQL and the fewest silent errors of any setup. B1 gains nothing
   from the agent (-1.7 points).
 
-## Extension 2 (registered in `docs/extension2_plan.md`, commit `eb439d2`, before its runs)
+## Extension 2 (registered in `docs/extension2_plan.md`, commit `77b6453`, before its runs)
 
 Judged 28 November 2026 (`results/stats_runs.json`, `results/summary_*.json`, `logs/hf_check.log`,
 `logs/no_think_check.log`). Six runs of B and C, three of E. **Held 5, failed 2.**

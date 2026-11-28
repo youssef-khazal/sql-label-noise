@@ -95,8 +95,8 @@ harness/results/.
   original reference 39/38/40 times, the corrected one 57/61/53.
 - **25 Nov.** Git history rewritten before publication to remove assistant co-author lines from commit
   messages (contents and dates of every commit unchanged; 24 commits). Commit references updated: plan
-  `8fa8dbe`, predictions `02a5c85`, development results and frozen checkers `baf4089`, extension plan
-  `a91c49a`.
+  `0598bfb`, predictions `bbc33e8`, development results and frozen checkers `eccd594`, extension plan
+  `7c65d93`.
 - **25 Nov.** Audit (`docs/audit_2026-11.md`). Fixes in progress. `stats.py`: databases with an exact tie
   were counted as agreeing (C minus B silent: test 3 of 5 lower, 1 tied, not 4 of 5; development and test 9 of 11,
   1 tied, not 10 of 11); fixed. New `scripts/stats_runs.py` (run-level bootstrap, database t-intervals, same-text

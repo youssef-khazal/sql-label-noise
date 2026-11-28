@@ -51,7 +51,7 @@ Whole triples are used, because 26% of the questions were reworded: an original 
 corrected query (or the reverse) would be incoherent.
 
 **Prompt:** the previous project's one-shot prompt, copied unchanged (`src/prompt.py`, from its commit
-`5740794`): schema with types, keys and three example values per column, question, hint, and the answer
+`27da0dd`): schema with types, keys and three example values per column, question, hint, and the answer
 as JSON `{"sql": ...}`. Queries in the answers are joined onto one line with comments removed (a bug where
 joining turned the rest of a query into a comment was found by running every query, and fixed; 5 questions).
 

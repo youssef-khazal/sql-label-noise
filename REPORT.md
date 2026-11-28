@@ -123,9 +123,9 @@ Mini-Dev share no database.
 
 ## 5. Evaluation
 
-The previous project's harness, copied byte for byte (`harness/`, from its commit 5740794): for every model, the
+The previous project's harness, copied byte for byte (`harness/`, from its commit 27da0dd): for every model, the
 one-shot answer, five attempts at temperature 0.7, the model's verdict, the 21 features and the checker; checker
-and thresholds fitted on the development databases and committed before any test run (`baf4089` for A, B1-3,
+and thresholds fitted on the development databases and committed before any test run (`eccd594` for A, B1-3,
 C1-3), then the test databases once, both answer keys. The corrected key keeps stored answers for questions whose
 text is unchanged and re-answers reworded ones (`scripts/evaluate.py`, which re-applies the harness's
 `prepare_fixed.py` rule for verdicts). The agent (version 2) was run for A, C1 and B1. Statistics
@@ -279,8 +279,8 @@ The agent's trial queries catch the alias crashes of section 6: C1 gains 8.2 poi
 
 ## 12. Predictions
 
-Registered before the runs they concern: `docs/predictions.md` (commit 02a5c85), `docs/extension_plan.md`
-(a91c49a), `docs/extension2_plan.md` (eb439d2); judged in `docs/predictions_results.md`. Commit times are local to
+Registered before the runs they concern: `docs/predictions.md` (commit bbc33e8), `docs/extension_plan.md`
+(7c65d93), `docs/extension2_plan.md` (77b6453); judged in `docs/predictions_results.md`. Commit times are local to
 the author's machine; the repository was first made public on (date of publication).
 
 - **Main (14): 5 held, 8 failed, 1 mixed** (judged on runs 1-3). Held: fine-tuning helps both arms (P2); B at least
@@ -343,7 +343,7 @@ original key favours training on BIRD's original questions and answers.
   silent errors were of this kind.
 - Qwen3 may have seen BIRD questions in pre-training (all 4B models equally). One D training question is identical
   in text to a held-out question, and 17 D queries equal held-out original queries (negligible).
-- Not reviewed by a human expert in text-to-SQL; audited before publication (`docs/audit_2026-11.md`).
+- Not peer-reviewed: no outside expert has checked this work; it was audited before publication (`docs/audit_2026-11.md`).
 
 ## 15. Costs
 
